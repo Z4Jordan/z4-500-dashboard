@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Z4 500 Stock Indicator Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='25' font-weight='bold' fill='%2358a6ff' text-anchor='middle'%3EZ4%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Z4 500 Stock Indicator Dashboard">
+<meta property="og:description" content="500 stocks graded on evidence: trend, analysts, dividends, steadiness, and the business itself. Home of the Z4 Score.">
+<meta property="og:image" content="https://z4jordan.github.io/z4-500-dashboard/og.png">
+<meta property="og:url" content="https://z4jordan.github.io/z4-500-dashboard/">
 <style>
   :root { color-scheme: dark; }
   body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -43,6 +48,12 @@
   .zb3 { background: #2d333b; color: #adbac7; } .zb4 { background: #4a3a10; color: #f5d67b; }
   .zb5 { background: #4c1d1d; color: #f5a3a3; }
   .bandlegend { font-size: 12.5px; color: #8b949e; margin: 0 0 12px; }
+  th { position: sticky; top: 0; background: #161b22; z-index: 2; }
+  tbody tr:nth-child(even) { background: rgba(255,255,255,.02); }
+  tbody tr:hover { background: rgba(88,166,255,.06); }
+  .heatG { background: rgba(63,185,80,.16); border-radius: 4px; padding: 0 4px; }
+  .heatR { background: rgba(248,81,73,.16); border-radius: 4px; padding: 0 4px; }
+  .heatA { background: rgba(210,153,34,.18); border-radius: 4px; padding: 0 4px; }
   .na { color: #484f58; }
   .foot { color: #8b949e; font-size: 12px; margin-top: 12px; line-height: 1.5; }
 </style>
@@ -147,10 +158,21 @@ function cell(r, key, kind) {
     let ctx = "";
     if (r.pct_volatility != null) ctx += " p" + Math.round(r.pct_volatility) + " board";
     if (r.vol_hist_pct != null) ctx += " / p" + Math.round(r.vol_hist_pct) + " own";
-    return v.toFixed(2) + (ctx ? ' <span class="na">' + ctx + "</span>" : "");
+    const base = v.toFixed(2) + (ctx ? ' <span class="na">' + ctx + "</span>" : "");
+    return (r.pct_volatility != null && r.pct_volatility >= 90) ? '<span class="heatA">' + base + "</span>" : base;
   }
-  if (key === "rsi_14" && r.pct_rsi != null)
-    return v.toFixed(2) + ' <span class="na">p' + Math.round(r.pct_rsi) + "</span>";
+  if (key === "rsi_14") {
+    const base = v.toFixed(2) + (r.pct_rsi != null ? ' <span class="na">p' + Math.round(r.pct_rsi) + "</span>" : "");
+    if (v <= 30) return '<span class="heatG">' + base + "</span>";
+    if (v >= 70) return '<span class="heatR">' + base + "</span>";
+    return base;
+  }
+  if (key === "target_upside_median_pct") {
+    const t = '<span class="' + (v >= 0 ? "pos" : "neg") + '">' + (v >= 0 ? "+" : "") + v.toFixed(2) + "</span>";
+    if (v >= 50) return '<span class="heatG">' + t + "</span>";
+    if (v <= -20) return '<span class="heatR">' + t + "</span>";
+    return t;
+  }
   return fmt(v, 2);
 }
 function val(r, key) {

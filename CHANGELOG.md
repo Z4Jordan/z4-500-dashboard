@@ -1,3 +1,14 @@
+## v0.12 — Dec 2, 2026 (the silk pass)
+- Stock pages: the price chart is now interactive (hover for exact
+  date, price, and both averages; 6M / 1Y / 2Y range buttons), with
+  the static chart kept as the no-JavaScript fallback.
+- Stock pages: Z4 pillar values drawn as bars on the score card.
+- Dashboard: sticky column headers while scrolling, zebra striping,
+  row hover, and subtle heat tinting on extreme RSI, volatility,
+  and target-upside values.
+- Every page: favicon and Open Graph share tags with a branded
+  preview image, so shared links unfurl properly.
+
 ## v0.11 — Dec 2, 2026
 - Fundamentals pages gained "The annual numbers, drawn": a bar
   chart of revenue over the last 10 fiscal years with a switcher

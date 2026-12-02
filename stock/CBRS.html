@@ -2,6 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBRS - Z4 500 stock page</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='25' font-weight='bold' fill='%2358a6ff' text-anchor='middle'%3EZ4%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="CBRS - Z4 500 stock page">
+<meta property="og:description" content="Trend, analysts, dividends, the business itself, and the Z4 Score for CBRS, in plain English.">
+<meta property="og:image" content="https://z4jordan.github.io/z4-500-dashboard/og.png">
 <style>
  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
  a { color: #58a6ff; }
@@ -20,6 +24,14 @@
  .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
  .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
  .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .rbtn { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 5px 12px; margin: 8px 6px 0 0; cursor: pointer; font-size: 13px; }
+ .rbtn.on { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+ #pread { min-height: 18px; margin-bottom: 4px; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 4px 0; }
+ .pill span { width: 86px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 8px; }
+ .pbar i { display: block; height: 8px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
  footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
 </style></head><body>
 <div class="sub"><a href="../index.html">Full dashboard</a> · <a href="../answers.html">Answers page</a> · <a href="../glossary.html">Glossary</a></div>
@@ -29,14 +41,61 @@
 <div class="card"><span class="big">$116.77</span> <span style="color:#3fb950">+17.3% today</span>
 <p>It does not have a 200-day trend yet (not enough trading history). It closed at $116.77. Over the last 3 months it is down 32.4%. Analysts: 5 of 19 call it a strong buy; the typical (median) target is about $205, 76% above today's price.</p></div>
 <div class="card"><h2>Z4 Score</h2><p>Not graded yet. The Z4 Score needs at least two of its four evidence pillars (the business, its trend record, analyst support, and how steadily it moves), and this stock does not have them yet. An absent grade is not a bad grade; it means the evidence is not in.</p></div>
-<div class="card"><h2>Price history so far, with its averages where they exist</h2><svg viewBox="0 0 960 300" style="width:100%;height:auto" role="img">
+<div class="card"><h2>Price history so far, with its averages where they exist</h2><div id="pread" class="mut">Hover the chart for exact values.</div><div id="pchart"><svg viewBox="0 0 960 300" style="width:100%;height:auto" role="img">
   <polyline points="" fill="none" stroke="#f0883e" stroke-width="1.4"/>
   <polyline points="343.2,122.5 350.0,125.1 356.9,127.5 363.7,129.6 370.6,131.9 377.4,133.5 384.2,134.7 391.1,135.6 397.9,136.3 404.8,137.1 411.6,137.4 418.4,137.5 425.3,136.4 432.1,136.5 439.0,136.4 445.8,135.6 452.6,135.2 459.5,135.7 466.3,136.1 473.2,137.0 480.0,137.9 486.8,138.5 493.7,139.3 500.5,139.9 507.4,140.6 514.2,141.8 521.0,142.9 527.9,143.8 534.7,143.6 541.6,142.7 548.4,142.3 555.2,142.8 562.1,143.4 568.9,144.1 575.8,144.6 582.6,144.8 589.4,144.5 596.3,144.2 603.1,144.2 610.0,144.3 616.8,144.2 623.7,144.1 630.5,143.6 637.3,143.1 644.2,142.5 651.0,142.1 657.9,142.8 664.7,143.7 671.5,144.9 678.4,145.3 685.2,145.5 692.1,145.9 698.9,145.9 705.7,146.8 712.6,147.9 719.4,149.5 726.3,151.4 733.1,153.0 739.9,154.8 746.8,157.1 753.6,159.6 760.5,162.2 767.3,165.5 774.1,168.2 781.0,170.6 787.8,173.5 794.7,175.9 801.5,178.1 808.3,180.3 815.2,182.5 822.0,184.4 828.9,186.4 835.7,188.6 842.6,190.8 849.4,192.6 856.2,194.6 863.1,196.1 869.9,198.1 876.8,199.8 883.6,202.2 890.4,204.3 897.3,206.6 904.1,208.9 911.0,211.3 917.8,213.1 924.6,215.2 931.5,217.4 938.3,219.6 945.2,221.8 952.0,223.8" fill="none" stroke="#58a6ff" stroke-width="1.4"/>
   <polyline points="8.0,24.0 14.8,58.4 21.7,39.8 28.5,32.2 35.4,46.4 42.2,56.1 49.0,83.6 55.9,100.2 62.7,72.5 69.6,99.2 76.4,105.4 83.2,131.4 90.1,105.9 96.9,129.6 103.8,129.1 110.6,144.9 117.4,104.5 124.3,116.6 131.1,105.0 138.0,116.9 144.8,130.7 151.7,126.2 158.5,132.6 165.3,131.0 172.2,107.9 179.0,119.2 185.9,116.7 192.7,165.5 199.5,180.6 206.4,166.3 213.2,128.3 220.1,123.0 226.9,122.7 233.7,140.7 240.6,154.8 247.4,171.7 254.3,166.1 261.1,147.6 267.9,129.5 274.8,141.0 281.6,141.8 288.5,163.6 295.3,167.5 302.1,175.9 309.0,171.4 315.8,136.6 322.7,135.3 329.5,124.1 336.3,147.0 343.2,158.5 350.0,154.0 356.9,179.7 363.7,142.7 370.6,147.5 377.4,124.1 384.2,116.2 391.1,130.3 397.9,133.6 404.8,116.7 411.6,113.1 418.4,107.8 425.3,77.8 432.1,112.0 439.0,125.2 445.8,88.9 452.6,124.0 459.5,128.8 466.3,135.3 473.2,150.3 480.0,162.0 486.8,163.7 493.7,165.6 500.5,160.7 507.4,169.0 514.2,163.3 521.0,176.1 527.9,163.0 534.7,156.5 541.6,135.0 548.4,146.3 555.2,150.2 562.1,155.5 568.9,154.9 575.8,166.7 582.6,163.6 589.4,156.5 596.3,152.5 603.1,147.8 610.0,136.7 616.8,132.4 623.7,140.3 630.5,139.0 637.3,138.6 644.2,149.6 651.0,151.6 657.9,170.6 664.7,179.5 671.5,182.9 678.4,166.3 685.2,171.2 692.1,173.4 698.9,181.3 705.7,185.4 712.6,204.7 719.4,202.0 726.3,210.3 733.1,209.6 739.9,226.0 746.8,233.2 753.6,235.9 760.5,236.1 767.3,246.1 774.1,244.0 781.0,246.7 787.8,234.7 794.7,242.1 801.5,239.2 808.3,245.8 815.2,259.9 822.0,258.3 828.9,264.9 835.7,276.0 842.6,267.2 849.4,259.5 856.2,262.9 863.1,254.7 869.9,258.4 876.8,246.3 883.6,254.8 890.4,251.3 897.3,262.3 904.1,270.2 911.0,274.9 917.8,257.5 924.6,268.2 931.5,267.2 938.3,262.2 945.2,256.4 952.0,237.5" fill="none" stroke="#e6edf3" stroke-width="1.8"/>
   <text x="8" y="294" fill="#8b949e" font-size="12">2026-05-14 · $311 high in view</text>
   <text x="952" y="294" fill="#8b949e" font-size="12" text-anchor="end">2026-12-01 · $82 low in view</text>
 </svg>
-<div class="legend"><span style="color:#e6edf3">— Price</span> <span style="color:#58a6ff">— 50-day average</span> <span style="color:#f0883e">— 200-day average</span></div></div>
+<div class="legend"><span style="color:#e6edf3">— Price</span> <span style="color:#58a6ff">— 50-day average</span> <span style="color:#f0883e">— 200-day average</span></div></div><div><button class="rbtn" data-d="126">6M</button><button class="rbtn" data-d="252">1Y</button><button class="rbtn on" data-d="100000">2Y</button></div><script>const HD=[["2026-05-14", 311.07, null, null], ["2026-05-15", 279.72, null, null], ["2026-05-18", 296.65, null, null], ["2026-05-19", 303.63, null, null], ["2026-05-20", 290.69, null, null], ["2026-05-21", 281.86, null, null], ["2026-05-22", 256.78, null, null], ["2026-05-26", 241.71, null, null], ["2026-05-27", 266.9, null, null], ["2026-05-28", 242.59, null, null], ["2026-05-29", 236.99, null, null], ["2026-06-01", 213.28, null, null], ["2026-06-02", 236.52, null, null], ["2026-06-03", 214.94, null, null], ["2026-06-04", 215.4, null, null], ["2026-06-05", 201.01, null, null], ["2026-06-08", 237.83, null, null], ["2026-06-09", 226.815, null, null], ["2026-06-10", 237.33, null, null], ["2026-06-11", 226.55, null, null], ["2026-06-12", 214.0, null, null], ["2026-06-15", 218.03, null, null], ["2026-06-16", 212.25, null, null], ["2026-06-17", 213.67, null, null], ["2026-06-18", 234.71, null, null], ["2026-06-22", 224.43, null, null], ["2026-06-23", 226.72, null, null], ["2026-06-24", 182.26, null, null], ["2026-06-25", 168.52, null, null], ["2026-06-26", 181.59, null, null], ["2026-06-29", 216.16, null, null], ["2026-06-30", 221.0, null, null], ["2026-07-01", 221.27, null, null], ["2026-07-02", 204.86, null, null], ["2026-07-06", 192.01, null, null], ["2026-07-07", 176.61, null, null], ["2026-07-08", 181.72, null, null], ["2026-07-09", 198.53, null, null], ["2026-07-10", 215.08, null, null], ["2026-07-13", 204.62, null, null], ["2026-07-14", 203.81, null, null], ["2026-07-15", 184.01, null, null], ["2026-07-16", 180.46, null, null], ["2026-07-17", 172.86, null, null], ["2026-07-20", 176.88, null, null], ["2026-07-21", 208.57, null, null], ["2026-07-22", 209.8, null, null], ["2026-07-23", 220.0, null, null], ["2026-07-24", 199.12, null, null], ["2026-07-27", 188.61, 221.4085, null], ["2026-07-28", 192.72, 219.0415, null], ["2026-07-29", 169.39, 216.8349, null], ["2026-07-30", 203.07, 214.9633, null], ["2026-07-31", 198.71, 212.8649, null], ["2026-08-03", 219.97, 211.4505, null], ["2026-08-04", 227.15, 210.3563, null], ["2026-08-05", 214.3, 209.5067, null], ["2026-08-06", 211.3, 208.8985, null], ["2026-08-07", 226.73, 208.0951, null], ["2026-08-10", 230.01, 207.8435, null], ["2026-08-11", 234.76, 207.7989, null], ["2026-08-12", 262.06, 208.7745, null], ["2026-08-13", 231.01, 208.6643, null], ["2026-08-14", 218.98, 208.7451, null], ["2026-08-17", 251.98, 209.4767, null], ["2026-08-18", 220.01, 209.8567, null], ["2026-08-19", 215.69, 209.4139, null], ["2026-08-20", 209.76, 209.0728, null], ["2026-08-21", 196.13, 208.2488, null], ["2026-08-24", 185.43, 207.4264, null], ["2026-08-25", 183.915, 206.8247, null], ["2026-08-26", 182.15, 206.1071, null], ["2026-08-27", 186.67, 205.5955, null], ["2026-08-28", 179.08, 204.9037, null], ["2026-08-31", 184.24, 203.8943, null], ["2026-09-01", 172.62, 202.8581, null], ["2026-09-02", 184.52, 202.0141, null], ["2026-09-03", 190.44, 202.1777, null], ["2026-09-04", 210.05, 203.0083, null], ["2026-09-08", 199.77, 203.3719, null], ["2026-09-09", 196.2, 202.9727, null], ["2026-09-10", 191.34, 202.3795, null], ["2026-09-11", 191.93, 201.7927, null], ["2026-09-14", 181.21, 201.3197, null], ["2026-09-15", 184.03, 201.1601, null], ["2026-09-16", 190.47, 201.4373, null], ["2026-09-17", 194.14, 201.6857, null], ["2026-09-18", 198.37, 201.6825, null], ["2026-09-21", 208.49, 201.5507, null], ["2026-09-22", 212.41, 201.7065, null], ["2026-09-23", 205.24, 201.7351, null], ["2026-09-24", 206.41, 202.1831, null], ["2026-09-25", 206.75, 202.7089, null], ["2026-09-28", 196.74, 203.1865, null], ["2026-09-29", 194.95, 203.5479, null], ["2026-09-30", 177.65, 202.9295, null], ["2026-10-01", 169.52, 202.1239, null], ["2026-10-02", 166.43, 201.0525, null], ["2026-10-05", 181.55, 200.7011, null], ["2026-10-06", 177.1, 200.4709, null], ["2026-10-07", 175.05, 200.1175, null], ["2026-10-08", 167.92, 200.0881, null], ["2026-10-09", 164.17, 199.3101, null], ["2026-10-12", 146.62, 198.2683, null], ["2026-10-13", 149.085, 196.8506, null], ["2026-10-14", 141.48, 195.1372, null], ["2026-10-15", 142.17, 193.6946, null], ["2026-10-16", 127.21, 192.0128, null], ["2026-10-19", 120.66, 189.8914, null], ["2026-10-20", 118.24, 187.656, null], ["2026-10-21", 117.98, 185.3204, null], ["2026-10-22", 108.94, 182.258, null], ["2026-10-23", 110.82, 179.8542, null], ["2026-10-26", 108.37, 177.642, null], ["2026-10-27", 119.31, 174.9886, null], ["2026-10-28", 112.56, 172.8396, null], ["2026-10-29", 115.16, 170.829, null], ["2026-10-30", 109.18, 168.8174, null], ["2026-11-02", 96.36, 166.822, null], ["2026-11-03", 97.82, 165.0698, null], ["2026-11-04", 91.85, 163.2285, null], ["2026-11-05", 81.71, 161.2197, null], ["2026-11-06", 89.68, 159.2799, null], ["2026-11-09", 96.7, 157.6323, null], ["2026-11-10", 93.66, 155.8207, null], ["2026-11-11", 101.08, 154.3899, null], ["2026-11-12", 97.75, 152.6545, null], ["2026-11-13", 108.72, 151.0201, null], ["2026-11-16", 100.99, 148.8389, null], ["2026-11-17", 104.18, 146.9271, null], ["2026-11-18", 94.15, 144.8861, null], ["2026-11-19", 86.96, 142.7985, null], ["2026-11-20", 82.67, 140.6133, null], ["2026-11-23", 98.51, 138.9593, null], ["2026-11-24", 88.78, 137.0543, null], ["2026-11-25", 89.68, 135.0385, null], ["2026-11-27", 94.24, 133.0405, null], ["2026-11-30", 99.56, 131.0643, null], ["2026-12-01", 116.77, 129.2299, null]];</script><script>
+(function(){
+const pc=document.getElementById('pchart'),pr=document.getElementById('pread');
+let days=100000,LO=0,HI=1,H=[];
+const W=960,HH=300,PAD=8;
+const X=i=>PAD+i/(H.length-1)*(W-2*PAD);
+const Y=v=>HH-24-(v-LO)/((HI-LO)||1)*(HH-48);
+function pts(idx,color,w){
+  let s=''; H.forEach((r,i)=>{ if(r[idx]==null)return;
+    s+=X(i).toFixed(1)+','+Y(r[idx]).toFixed(1)+' '; });
+  return '<polyline points="'+s+'" fill="none" stroke="'+color+'" stroke-width="'+w+'"/>';
+}
+function draw(){
+  H=HD.slice(-days);
+  let vals=[]; H.forEach(r=>{ vals.push(r[1]); if(r[2])vals.push(r[2]); if(r[3])vals.push(r[3]); });
+  LO=Math.min.apply(null,vals); HI=Math.max.apply(null,vals);
+  let s='<svg id="psvg" viewBox="0 0 '+W+' '+HH+'" style="width:100%;height:auto" role="img">';
+  s+=pts(3,'#f0883e',1.4)+pts(2,'#58a6ff',1.4)+pts(1,'#e6edf3',1.8);
+  s+='<line id="vl" y1="10" y2="'+(HH-24)+'" stroke="#8b949e" stroke-width="1" opacity="0"/>';
+  s+='<circle id="cp" r="4" fill="#e6edf3" opacity="0"/>';
+  s+='<rect id="hov" x="0" y="0" width="'+W+'" height="'+HH+'" fill="transparent"/>';
+  s+='<text x="'+PAD+'" y="'+(HH-6)+'" fill="#8b949e" font-size="12">'+H[0][0]+' \u00B7 $'+HI.toLocaleString(undefined,{maximumFractionDigits:0})+' high in view</text>';
+  s+='<text x="'+(W-PAD)+'" y="'+(HH-6)+'" fill="#8b949e" font-size="12" text-anchor="end">'+H[H.length-1][0]+' \u00B7 $'+LO.toLocaleString(undefined,{maximumFractionDigits:0})+' low in view</text>';
+  s+='</svg><div class="legend"><span style="color:#e6edf3">\u2014 Price</span> <span style="color:#58a6ff">\u2014 50-day average</span> <span style="color:#f0883e">\u2014 200-day average</span></div>';
+  pc.innerHTML=s;
+  const svg=document.getElementById('psvg'),hov=document.getElementById('hov'),
+        vl=document.getElementById('vl'),cp=document.getElementById('cp');
+  hov.addEventListener('mousemove',e=>{
+    const r=svg.getBoundingClientRect();
+    let i=Math.round((e.clientX-r.left)/r.width*(H.length-1));
+    i=Math.max(0,Math.min(H.length-1,i));
+    const row=H[i],x=X(i);
+    vl.setAttribute('x1',x); vl.setAttribute('x2',x); vl.setAttribute('opacity','0.6');
+    cp.setAttribute('cx',x); cp.setAttribute('cy',Y(row[1])); cp.setAttribute('opacity','1');
+    let t=row[0]+' \u00B7 Price $'+row[1].toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+    if(row[2]!=null)t+=' \u00B7 50d $'+row[2].toFixed(2);
+    if(row[3]!=null)t+=' \u00B7 200d $'+row[3].toFixed(2);
+    pr.textContent=t;
+  });
+  hov.addEventListener('mouseleave',()=>{ vl.setAttribute('opacity','0'); cp.setAttribute('opacity','0'); pr.textContent='Hover the chart for exact values.'; });
+}
+document.querySelectorAll('.rbtn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.rbtn').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); days=parseInt(b.dataset.d); draw();
+}));
+draw();
+})();
+</script></div>
 <div class="card"><h2>The numbers</h2><table><tr><td>Trend (50d vs 200d)</td><td class="v">No trend yet</td><td class="mut"></td></tr><tr><td>vs 50-day average</td><td class="v">-9.6%</td><td class="mut"></td></tr><tr><td>vs 200-day average</td><td class="v">—</td><td class="mut"></td></tr><tr><td>vs 52-week high</td><td class="v">—</td><td class="mut"></td></tr><tr><td>RSI (14)</td><td class="v">56</td><td class="mut">p65 of the board</td></tr><tr><td>Volatility (30d)</td><td class="v">128.0%</td><td class="mut">p98 of the board,</td></tr><tr><td>Momentum 1m / 3m / 6m</td><td class="v">+7% / -32% / -51%</td><td class="mut">p2 of the board (3m)</td></tr><tr><td>Relative volume</td><td class="v">2.77x</td><td class="mut">vs its prior 30 sessions</td></tr><tr><td>Beta vs SPY</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Strong buys</td><td class="v">5 of 19</td><td class="mut">p68 of the board by share</td></tr><tr><td>Rating score (1-5)</td><td class="v">4.16</td><td class="mut"></td></tr><tr><td>Median target upside</td><td class="v">+75.6%</td><td class="mut">p97 of the board</td></tr><tr><td>Target spread</td><td class="v">59%</td><td class="mut">how far apart analysts are; wider = more disagreement</td></tr></table></div>
 <div class="card"><h2>Analysts</h2><p>Strong buys went 4 → 5 and holds went 3 → 2 across these months.</p><table><tr><th>Month</th><th style='text-align:right'>Strong buy</th><th style='text-align:right'>Buy</th><th style='text-align:right'>Hold</th><th style='text-align:right'>Sell</th><th style='text-align:right'>Strong sell</th><th style='text-align:right'>Total</th></tr><tr><td>Sep 2026</td><td class='v'>4</td><td class='v'>11</td><td class='v'>3</td><td class='v'>0</td><td class='v'>0</td><td class='v'>18</td></tr><tr><td>Oct 2026</td><td class='v'>4</td><td class='v'>11</td><td class='v'>3</td><td class='v'>0</td><td class='v'>0</td><td class='v'>18</td></tr><tr><td>Nov 2026</td><td class='v'>5</td><td class='v'>12</td><td class='v'>2</td><td class='v'>0</td><td class='v'>0</td><td class='v'>19</td></tr><tr><td>Dec 2026</td><td class='v'>5</td><td class='v'>12</td><td class='v'>2</td><td class='v'>0</td><td class='v'>0</td><td class='v'>19</td></tr></table><p>Price targets: typical (median) <b>$205</b>, average $210, ranging $155 to $280.</p></div>
 <div class="card"><h2>Dividends</h2><p>No dividend was paid in the latest fiscal year.</p></div>

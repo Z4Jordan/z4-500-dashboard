@@ -2,6 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ANT - Z4 500 stock page</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='25' font-weight='bold' fill='%2358a6ff' text-anchor='middle'%3EZ4%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="ANT - Z4 500 stock page">
+<meta property="og:description" content="Trend, analysts, dividends, the business itself, and the Z4 Score for ANT, in plain English.">
+<meta property="og:image" content="https://z4jordan.github.io/z4-500-dashboard/og.png">
 <style>
  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
  a { color: #58a6ff; }
@@ -20,6 +24,14 @@
  .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
  .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
  .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .rbtn { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 5px 12px; margin: 8px 6px 0 0; cursor: pointer; font-size: 13px; }
+ .rbtn.on { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+ #pread { min-height: 18px; margin-bottom: 4px; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 4px 0; }
+ .pill span { width: 86px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 8px; }
+ .pbar i { display: block; height: 8px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
  footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
 </style></head><body>
 <div class="sub"><a href="../index.html">Full dashboard</a> · <a href="../answers.html">Answers page</a> · <a href="../glossary.html">Glossary</a></div>
@@ -29,14 +41,61 @@
 <div class="card"><span class="big">$110.76</span> <span style="color:#3fb950">+4.0% today</span>
 <p>It does not have a 200-day trend yet (not enough trading history). It closed at $110.76. Analysts: 9 of 20 call it a strong buy; the typical (median) target is about $125, 13% above today's price. Targets spread very wide, so analysts disagree a lot on this one.</p></div>
 <div class="card"><h2>Z4 Score</h2><p>Not graded yet. The Z4 Score needs at least two of its four evidence pillars (the business, its trend record, analyst support, and how steadily it moves), and this stock does not have them yet. An absent grade is not a bad grade; it means the evidence is not in.</p></div>
-<div class="card"><h2>Price history so far, with its averages where they exist</h2><svg viewBox="0 0 960 300" style="width:100%;height:auto" role="img">
+<div class="card"><h2>Price history so far, with its averages where they exist</h2><div id="pread" class="mut">Hover the chart for exact values.</div><div id="pchart"><svg viewBox="0 0 960 300" style="width:100%;height:auto" role="img">
   <polyline points="" fill="none" stroke="#f0883e" stroke-width="1.4"/>
   <polyline points="" fill="none" stroke="#58a6ff" stroke-width="1.4"/>
   <polyline points="8.0,142.7 142.9,214.8 277.7,225.9 412.6,276.0 547.4,268.3 682.3,188.9 817.1,61.6 952.0,24.0" fill="none" stroke="#e6edf3" stroke-width="1.8"/>
   <text x="8" y="294" fill="#8b949e" font-size="12">2026-11-19 · $111 high in view</text>
   <text x="952" y="294" fill="#8b949e" font-size="12" text-anchor="end">2026-12-01 · $82 low in view</text>
 </svg>
-<div class="legend"><span style="color:#e6edf3">— Price</span> <span style="color:#58a6ff">— 50-day average</span> <span style="color:#f0883e">— 200-day average</span></div></div>
+<div class="legend"><span style="color:#e6edf3">— Price</span> <span style="color:#58a6ff">— 50-day average</span> <span style="color:#f0883e">— 200-day average</span></div></div><div><button class="rbtn" data-d="126">6M</button><button class="rbtn" data-d="252">1Y</button><button class="rbtn on" data-d="100000">2Y</button></div><script>const HD=[["2026-11-19", 97.17, null, null], ["2026-11-20", 88.91, null, null], ["2026-11-23", 87.64, null, null], ["2026-11-24", 81.905, null, null], ["2026-11-25", 82.79, null, null], ["2026-11-27", 91.88, null, null], ["2026-11-30", 106.45, null, null], ["2026-12-01", 110.76, null, null]];</script><script>
+(function(){
+const pc=document.getElementById('pchart'),pr=document.getElementById('pread');
+let days=100000,LO=0,HI=1,H=[];
+const W=960,HH=300,PAD=8;
+const X=i=>PAD+i/(H.length-1)*(W-2*PAD);
+const Y=v=>HH-24-(v-LO)/((HI-LO)||1)*(HH-48);
+function pts(idx,color,w){
+  let s=''; H.forEach((r,i)=>{ if(r[idx]==null)return;
+    s+=X(i).toFixed(1)+','+Y(r[idx]).toFixed(1)+' '; });
+  return '<polyline points="'+s+'" fill="none" stroke="'+color+'" stroke-width="'+w+'"/>';
+}
+function draw(){
+  H=HD.slice(-days);
+  let vals=[]; H.forEach(r=>{ vals.push(r[1]); if(r[2])vals.push(r[2]); if(r[3])vals.push(r[3]); });
+  LO=Math.min.apply(null,vals); HI=Math.max.apply(null,vals);
+  let s='<svg id="psvg" viewBox="0 0 '+W+' '+HH+'" style="width:100%;height:auto" role="img">';
+  s+=pts(3,'#f0883e',1.4)+pts(2,'#58a6ff',1.4)+pts(1,'#e6edf3',1.8);
+  s+='<line id="vl" y1="10" y2="'+(HH-24)+'" stroke="#8b949e" stroke-width="1" opacity="0"/>';
+  s+='<circle id="cp" r="4" fill="#e6edf3" opacity="0"/>';
+  s+='<rect id="hov" x="0" y="0" width="'+W+'" height="'+HH+'" fill="transparent"/>';
+  s+='<text x="'+PAD+'" y="'+(HH-6)+'" fill="#8b949e" font-size="12">'+H[0][0]+' \u00B7 $'+HI.toLocaleString(undefined,{maximumFractionDigits:0})+' high in view</text>';
+  s+='<text x="'+(W-PAD)+'" y="'+(HH-6)+'" fill="#8b949e" font-size="12" text-anchor="end">'+H[H.length-1][0]+' \u00B7 $'+LO.toLocaleString(undefined,{maximumFractionDigits:0})+' low in view</text>';
+  s+='</svg><div class="legend"><span style="color:#e6edf3">\u2014 Price</span> <span style="color:#58a6ff">\u2014 50-day average</span> <span style="color:#f0883e">\u2014 200-day average</span></div>';
+  pc.innerHTML=s;
+  const svg=document.getElementById('psvg'),hov=document.getElementById('hov'),
+        vl=document.getElementById('vl'),cp=document.getElementById('cp');
+  hov.addEventListener('mousemove',e=>{
+    const r=svg.getBoundingClientRect();
+    let i=Math.round((e.clientX-r.left)/r.width*(H.length-1));
+    i=Math.max(0,Math.min(H.length-1,i));
+    const row=H[i],x=X(i);
+    vl.setAttribute('x1',x); vl.setAttribute('x2',x); vl.setAttribute('opacity','0.6');
+    cp.setAttribute('cx',x); cp.setAttribute('cy',Y(row[1])); cp.setAttribute('opacity','1');
+    let t=row[0]+' \u00B7 Price $'+row[1].toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+    if(row[2]!=null)t+=' \u00B7 50d $'+row[2].toFixed(2);
+    if(row[3]!=null)t+=' \u00B7 200d $'+row[3].toFixed(2);
+    pr.textContent=t;
+  });
+  hov.addEventListener('mouseleave',()=>{ vl.setAttribute('opacity','0'); cp.setAttribute('opacity','0'); pr.textContent='Hover the chart for exact values.'; });
+}
+document.querySelectorAll('.rbtn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.rbtn').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); days=parseInt(b.dataset.d); draw();
+}));
+draw();
+})();
+</script></div>
 <div class="card"><h2>The numbers</h2><table><tr><td>Trend (50d vs 200d)</td><td class="v">No trend yet</td><td class="mut"></td></tr><tr><td>vs 50-day average</td><td class="v">—</td><td class="mut"></td></tr><tr><td>vs 200-day average</td><td class="v">—</td><td class="mut"></td></tr><tr><td>vs 52-week high</td><td class="v">—</td><td class="mut"></td></tr><tr><td>RSI (14)</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Volatility (30d)</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Momentum 1m / 3m / 6m</td><td class="v">— / — / —</td><td class="mut"></td></tr><tr><td>Relative volume</td><td class="v">—</td><td class="mut">vs its prior 30 sessions</td></tr><tr><td>Beta vs SPY</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Strong buys</td><td class="v">9 of 20</td><td class="mut">p100 of the board by share</td></tr><tr><td>Rating score (1-5)</td><td class="v">4.30</td><td class="mut"></td></tr><tr><td>Median target upside</td><td class="v">+12.9%</td><td class="mut">p48 of the board</td></tr><tr><td>Target spread</td><td class="v">160%</td><td class="mut">how far apart analysts are; wider = more disagreement</td></tr></table></div>
 <div class="card"><h2>Analysts</h2><p>Only one month of analyst ratings so far, so there is no trend to show yet.</p><table><tr><th>Month</th><th style='text-align:right'>Strong buy</th><th style='text-align:right'>Buy</th><th style='text-align:right'>Hold</th><th style='text-align:right'>Sell</th><th style='text-align:right'>Strong sell</th><th style='text-align:right'>Total</th></tr><tr><td>Dec 2026</td><td class='v'>9</td><td class='v'>8</td><td class='v'>3</td><td class='v'>0</td><td class='v'>0</td><td class='v'>20</td></tr></table><p>Price targets: typical (median) <b>$125</b>, average $131, ranging $90 to $300.</p></div>
 <div class="card"><h2>Dividends</h2><p>No dividend was paid in the latest fiscal year.</p></div>
