@@ -1,3 +1,19 @@
+## v0.9 — The Z4 Score launches (Dec 2, 2026)
+- The Z4 Score is live: a 0-100 long-term conviction grade from four
+  evidence pillars (Business 40 / Persistence 20 / Agreement 20 /
+  Steadiness 20, Scheme A, chosen by Jordan after the weighting
+  sandbox). It appears as a sortable dashboard column, a card on
+  every stock page, and a "Highest Z4 conviction" card on Answers.
+- Never naked: every score displays with its two strongest pillars
+  and a concrete fact for each. Young stocks with fewer than two
+  pillars show "Not graded yet" instead of a number, and seasoning
+  caps bind listings under a year old.
+- Nightly job now also refreshes EDGAR fundamentals weekly and
+  recomputes metrics, pillar inputs and scores before building pages.
+- Forward test frozen Dec 2, 2026: today's scores under schemes A
+  and B are snapshotted (z4_score_freeze_2026_12_02) so the next
+  quarter grades the weighting choice with real outcomes.
+
 ## v0.8 — Fundamentals pages (Dec 2, 2026)
 - Every stock now has a second page, <SYM>-fundamentals.html, linked
   by an Overview / Fundamentals toggle on both pages: a plain-English
