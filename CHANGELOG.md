@@ -1,3 +1,13 @@
+## v0.10 — Dec 2, 2026
+- Dividends: per-share, yield, and payout-vs-free-cash-flow from SEC
+  filings for 365 payers (split- and unit-guarded), shown as a
+  sortable Div yield % column on the dashboard, a Dividends card on
+  every stock page, and a sentence on every fundamentals page.
+- Z4 Score color bands everywhere the score appears, labeled in
+  board-relative words (Top of this board / Above middle / Middle
+  of the board / Below middle / Bottom of this board) with live
+  band counts, from persona round 3 (Tom and Aisha findings).
+
 ## v0.9 — The Z4 Score launches (Dec 2, 2026)
 - The Z4 Score is live: a 0-100 long-term conviction grade from four
   evidence pillars (Business 40 / Persistence 20 / Agreement 20 /
