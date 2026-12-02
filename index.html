@@ -136,7 +136,7 @@ function cell(r, key, kind) {
   return fmt(v, 2);
 }
 function val(r, key) {
-  if (key === "sb") return r.strong_buy_share_pct;
+  if (key === "sb") return r.strong_buy;
   if (key === "trend_state") return r.ma_gap_pct;
   return r[key];
 }
@@ -163,7 +163,10 @@ function render() {
     const x = val(a, sortKey), y = val(b, sortKey);
     if (x == null && y == null) return 0;
     if (x == null) return 1; if (y == null) return -1;
-    return (typeof x === "string" ? x.localeCompare(y) : x - y) * sortDir;
+    let d = (typeof x === "string" ? x.localeCompare(y) : x - y) * sortDir;
+    if (d === 0 && sortKey === "sb")
+      d = ((a.strong_buy_share_pct ?? -1) - (b.strong_buy_share_pct ?? -1)) * sortDir;
+    return d;
   });
   document.getElementById("body").innerHTML = rows.map(r =>
     "<tr>" + COLS.map(([k, , kind]) => {
