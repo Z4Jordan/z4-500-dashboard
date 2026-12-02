@@ -1,3 +1,12 @@
+## v0.11 — Dec 2, 2026
+- Fundamentals pages gained "The annual numbers, drawn": a bar
+  chart of revenue over the last 10 fiscal years with a switcher
+  for every other annual-table measure the company reports
+  (gross profit, operating income, net income, operating and free
+  cash flow, cash, total debt, equity, dividends). Each measure
+  scales independently; missing measures get no button (banks
+  offer no gross profit); negative years draw below the zero line.
+
 ## v0.10 — Dec 2, 2026
 - Dividends: per-share, yield, and payout-vs-free-cash-flow from SEC
   filings for 365 payers (split- and unit-guarded), shown as a
