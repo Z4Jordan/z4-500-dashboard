@@ -167,7 +167,7 @@ function render() {
   });
   document.getElementById("body").innerHTML = rows.map(r =>
     "<tr>" + COLS.map(([k, , kind]) => {
-      if (k === "symbol") return '<td class="sym">' + r.symbol + "</td>";
+      if (k === "symbol") return '<td class="sym"><a href="stock/' + r.symbol + '.html" style="color:#58a6ff;text-decoration:none">' + r.symbol + "</a></td>";
       if (k === "company_name") return '<td class="name">' + (r.company_name || "") + "</td>";
       if (k === "sector") return '<td class="name">' + (r.sector || "") + "</td>";
       return "<td>" + cell(r, k, kind) + "</td>";
