@@ -1,3 +1,17 @@
+## v0.8 — Fundamentals pages (Dec 2, 2026)
+- Every stock now has a second page, <SYM>-fundamentals.html, linked
+  by an Overview / Fundamentals toggle on both pages: a plain-English
+  summary of the business from its SEC filings (free-cash-flow
+  consistency, margin durability, debt against cash, coverage,
+  dividends), then the 10-year annual record and recent quarters.
+- Financials get bank-appropriate wording (earnings consistency,
+  ROE, capital cushion, dividends). Young filers with no completed
+  fiscal year get an honest short page instead of an empty table.
+- Data: SEC EDGAR pipeline (36,397 period rows, 499 symbols),
+  Business-pillar metrics for 495, XOM predecessor history stitched
+  with provenance. The Z4 Score itself is still in its private
+  weighting sandbox and is not on the public pages yet.
+
 # Changelog
 
 All notable changes to the Z4 500 stock indicator dashboard. Newest first.
