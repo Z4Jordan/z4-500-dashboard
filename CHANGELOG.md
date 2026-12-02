@@ -1,0 +1,60 @@
+# Changelog
+
+All notable changes to the Z4 500 stock indicator dashboard. Newest first.
+The public page is https://z4jordan.github.io/z4-500-dashboard/
+
+## 2026-12-01 (evening) — Context and changes update
+
+- Percentile context: every key factor now carries a cross-sectional
+  percentile (where the stock sits among all 500 today, 0-100), and
+  volatility also carries a percentile against the stock's own last 252
+  sessions. A calm stock having a jumpy year now reads differently from a
+  wild stock being itself.
+- What-changed strip: fresh MA crosses, RSI threshold breaks (crossing
+  into oversold under 30 or overbought over 70), the five biggest movers,
+  and the change in tangled count, all versus the prior session.
+- Sorted-is-not-ranked guard: sorting a column now shows a caption stating
+  that the top of a sorted list is the most extreme value, not a
+  recommendation.
+- This changelog, linked from the dashboard footer and published with the
+  page.
+
+## 2026-12-01 (evening) — Trend column honesty fix
+
+- The binary GOLDEN / DEATH cross label became a three-state trend:
+  GOLDEN / TANGLED / DEATH. Tangled means the 50-day and 200-day averages
+  are within 2% of each other (82 of 500 names on day one, previously
+  stamped with false certainty).
+- Each trend cell now shows the gap % between the averages and how many
+  sessions ago they last crossed, separating fresh crosses (events) from
+  years-old states (background).
+- Column renamed "Trend (50d vs 200d)" with a plain-English explainer:
+  trend context, not a buy or sell signal.
+
+## 2026-12-01 — Tier A: public page
+
+- Dashboard published to GitHub Pages from a public repo that holds only
+  the page: https://z4jordan.github.io/z4-500-dashboard/
+- The nightly job republishes after every successful run, so the link is
+  always the latest close.
+
+## 2026-12-01 — v1: the full pipeline in one day
+
+- Universe: the Z4 500 (S&P 500 minus the 28 smallest by index weight,
+  plus 25 hand-picked extras including SPCX, ANT, SNOW, HIMS and TEM),
+  exactly 500 tickers, plus SPY and QQQ as benchmark-only series.
+- Prices: 361,430 daily bars from Alpaca (split and dividend adjusted),
+  Jan 2024 through Dec 1, 2026.
+- Factors: 50/200-day moving averages and distance %, 30-day volatility,
+  RSI(14), distance from 52-week high, 1/3/6-month momentum, relative
+  volume, golden/death cross state, beta vs SPY.
+- Analyst ratings from Finnhub for 500 of 500 (strong buys displayed as
+  raw counts, "21 of 71", share % kept for sorting, 1-5 weighted score).
+- Analyst price targets from yfinance for 497 of 500 (median upside is
+  the headline, mean kept, spread measures disagreement). ERIE and Loews
+  have no targets anywhere; FOX targets live under FOXA.
+- Nightly job: incremental price pull with a 98% completeness quality
+  gate that refuses to publish a bad day, full indicator recompute,
+  weekly analyst refresh, dashboard regeneration.
+- Dashboard: one self-contained HTML file, sortable, searchable,
+  filterable, no external assets.
