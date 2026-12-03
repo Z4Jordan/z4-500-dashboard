@@ -1,4 +1,36 @@
-### v0.18 - Dec 3, 2026
+### v0.19 - Dec 3, 2026
+
+- Stock pages rebuilt on Jordan's approved layout (was the WST
+  preview): Z4 Score, What it does, price chart, Analysts, The
+  numbers, Value, and one combined Summary card (Summary +
+  Dividends + Recently as subheads). The Z4 card now carries the
+  pillar bars AND a plain-English explanation under each bar.
+- The Value Score is live on every stock page: sector-relative
+  price (P/E, price/sales, FCF yield; financials: P/E, price/book,
+  dividend yield) behind a quality gate (positive trailing
+  earnings, FCF positive in the latest year and 3 of the last 5,
+  debt under 10 years of FCF; financials gated on earnings
+  consistency and ROE). 324 stocks scored, 47 flagged as possible
+  value traps instead of scored, the rest honestly unscored.
+  Glossary gained a Value Score entry.
+- What It Does: a company profile (description, industry, HQ,
+  employees) from yfinance for 499 of 500, plus a customer
+  concentration line extracted from the company's own annual
+  filing where the filing states it in prose (114 of 500: largest
+  customer share, top-N share, or a no-customer-over-10%
+  statement). Named big customers display only after verification
+  against the filing text (13 verified, incl. Skyworks/Apple 61%
+  and Church & Dwight/Walmart 23%); raw extraction produced 23
+  candidates, of which 11 were false matches and several carried
+  combined or threshold percentages misattributed to one name.
+  Unverified names never display; the monthly refresh re-extracts
+  and new candidates wait for verification.
+- Nightly job: value score step added; company profiles and
+  customer concentration refresh monthly. Also fixed a broken
+  indent in the nightly script (from the v0.18 wiring) that would
+  have failed the Dec 3 run.
+
+## v0.18 - Dec 3, 2026
 - P/E ratio across the site: a sortable P/E column on the dashboard and a P/E (trailing) row on every stock page. Trailing EPS is built from SEC filings as a bridge (latest fiscal year, plus the quarters filed since it ended, minus the same quarters a year earlier; fiscal year alone where the bridge cannot be built), split-adjusted, and the basis is stated beside the number. No P/E is shown when trailing EPS is zero or negative. Glossary gains a P/E entry.
 
 ## v0.17 - Dec 2, 2026
