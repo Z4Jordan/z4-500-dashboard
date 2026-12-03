@@ -1,4 +1,18 @@
-### v0.14 — Dec 2, 2026 (EPS actuals)
+### v0.15 - 2026-12-02 - EPS on a split-adjusted basis
+- New eps_diluted_adj column: diluted EPS adjusted for stock splits
+  using official split records (Alpaca corporate actions), applied by
+  the filed date of the EPS value itself, plus an implied-shares
+  repair pass for legacy points carried unrestated (10 repairs).
+  2,938 period rows adjusted across 64 symbols; as-filed values are
+  untouched underneath.
+- Fundamentals pages now display the adjusted series in the EPS
+  chart measure and both tables, with a footnote on every affected
+  page ("adjusted for stock splits... on today's share basis") and a
+  matching line in the glossary's EPS entry. GOOGL FY2019 now reads
+  $2.46 instead of the as-filed $49.16 cliff.
+- Nightly chain runs the adjustment after every EDGAR normalize.
+
+## v0.14 — Dec 2, 2026 (EPS actuals)
 - EPS (diluted) on every fundamentals page: a measure in the
   annual chart switcher (own scale, $x.xx labels, red bars for
   loss years) and an EPS column in both the annual and the
