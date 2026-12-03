@@ -1,4 +1,8 @@
-### v0.16 - 2026-12-02 - New stock-page layout, rolled out
+### v0.17 - Dec 2, 2026
+- Projections on every fundamentals page: the chart card gains an Annual | Quarterly toggle, and Revenue and EPS series extend two periods past the filed data as outlined, faded consensus bars (yfinance analyst estimates, refreshed weekly by the nightly job). Hovering a projected bar shows the analyst count and the low-to-high range; the current period is labelled as a blend of reported quarters plus estimates. Projections appear only where the estimate currency matches the company's own reporting currency.
+- Fiscal-label and Q4 fixes underneath (caught by the MSFT preview): quarter labels no longer shift for companies whose Q4 ends on the fiscal year-end date; fourth quarters are derived as the filed fiscal year minus Q1-Q3 where no standalone Q4 was filed (flagged on the page, EPS never derived); trailing-twelve-month frames in quarterly filings no longer masquerade as fiscal years (the Amazon case).
+
+## v0.16 - 2026-12-02 - New stock-page layout, rolled out
 - Jordan's layout is now standard on all 500 stock pages (previewed
   on MSFT first, approved the same evening): price and today's
   change sit in the header beside the ticker and name; section order
