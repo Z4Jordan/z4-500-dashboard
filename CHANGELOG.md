@@ -1,4 +1,14 @@
-### v0.15 - 2026-12-02 - EPS on a split-adjusted basis
+### v0.16 - 2026-12-02 - New stock-page layout, rolled out
+- Jordan's layout is now standard on all 500 stock pages (previewed
+  on MSFT first, approved the same evening): price and today's
+  change sit in the header beside the ticker and name; section order
+  is Z4 Score, chart, Analysts, The numbers, Summary (its own card
+  and heading), Dividends, Recently.
+- The Analysts ratings table is balanced: fixed layout, Month at the
+  left, Total at the right, and the five rating columns (Strong buy
+  through Strong sell) in equal widths, centered.
+
+## v0.15 - 2026-12-02 - EPS on a split-adjusted basis
 - New eps_diluted_adj column: diluted EPS adjusted for stock splits
   using official split records (Alpaca corporate actions), applied by
   the filed date of the EPS value itself, plus an implied-shares

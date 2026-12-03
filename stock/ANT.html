@@ -17,6 +17,8 @@
  td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
  tr:first-child td, tr:first-child th { border-top: none; }
  td.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .rtab { table-layout: fixed; }
+ .rtab th.c, .rtab td.c { text-align: center; font-variant-numeric: tabular-nums; }
  .mut { color: #8b949e; font-size: 12.5px; }
  .legend { color: #8b949e; font-size: 12.5px; margin-top: 4px; }
  .big { font-size: 20px; font-weight: 700; }
@@ -32,14 +34,13 @@
  .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 8px; }
  .pbar i { display: block; height: 8px; border-radius: 4px; background: #58a6ff; }
  .pill b { width: 28px; text-align: right; }
+ .hprice { font-size: 21px; font-weight: 700; } .hchg { font-size: 15px; font-weight: 600; }
  footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
 </style></head><body>
 <div class="sub"><a href="../index.html">Full dashboard</a> · <a href="../answers.html">Answers page</a> · <a href="../glossary.html">Glossary</a></div>
-<h1>ANT <span style="color:#8b949e;font-size:17px">Anthropic, PBC</span></h1>
+<h1>ANT <span style="color:#8b949e;font-size:17px">Anthropic, PBC</span> <span class="hprice">$111.78</span> <span class="hchg" style="color:#3fb950">+0.9% today</span></h1>
 <div class="sub">Information Technology · Data as of Wed Dec 02, 2026 (after the close)</div>
 <div class="sub"><b>Overview</b> · <a href="ANT-fundamentals.html">Fundamentals</a></div>
-<div class="card"><span class="big">$111.78</span> <span style="color:#3fb950">+0.9% today</span>
-<p>It does not have a 200-day trend yet (not enough trading history). It closed at $111.78. Analysts: 9 of 20 call it a strong buy; the typical (median) target is about $125, 12% above today's price. Targets spread very wide, so analysts disagree a lot on this one.</p></div>
 <div class="card"><h2>Z4 Score</h2><p>Not graded yet. The Z4 Score needs at least two of its four evidence pillars (the business, its trend record, analyst support, and how steadily it moves), and this stock does not have them yet. An absent grade is not a bad grade; it means the evidence is not in.</p></div>
 <div class="card"><h2>Price history so far, with its averages where they exist</h2><div id="pread" class="mut">Hover the chart for exact values.</div><div id="pchart"><svg viewBox="0 0 960 300" style="width:100%;height:auto" role="img">
   <polyline points="" fill="none" stroke="#f0883e" stroke-width="1.4"/>
@@ -96,8 +97,9 @@ document.querySelectorAll('.rbtn').forEach(b=>b.addEventListener('click',()=>{
 draw();
 })();
 </script></div>
+<div class="card"><h2>Analysts</h2><p>Only one month of analyst ratings so far, so there is no trend to show yet.</p><table class='rtab'><colgroup><col style='width:19%'><col style='width:13.5%'><col style='width:13.5%'><col style='width:13.5%'><col style='width:13.5%'><col style='width:13.5%'><col style='width:13.5%'></colgroup><tr><th>Month</th><th class='c'>Strong buy</th><th class='c'>Buy</th><th class='c'>Hold</th><th class='c'>Sell</th><th class='c'>Strong sell</th><th style='text-align:right'>Total</th></tr><tr><td>Dec 2026</td><td class='c'>9</td><td class='c'>8</td><td class='c'>3</td><td class='c'>0</td><td class='c'>0</td><td class='v'>20</td></tr></table><p>Price targets: typical (median) <b>$125</b>, average $131, ranging $90 to $300.</p></div>
 <div class="card"><h2>The numbers</h2><table><tr><td>Trend (50d vs 200d)</td><td class="v">No trend yet</td><td class="mut"></td></tr><tr><td>vs 50-day average</td><td class="v">—</td><td class="mut"></td></tr><tr><td>vs 200-day average</td><td class="v">—</td><td class="mut"></td></tr><tr><td>vs 52-week high</td><td class="v">—</td><td class="mut"></td></tr><tr><td>RSI (14)</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Volatility (30d)</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Momentum 1m / 3m / 6m</td><td class="v">— / — / —</td><td class="mut"></td></tr><tr><td>Relative volume</td><td class="v">—</td><td class="mut">vs its prior 30 sessions</td></tr><tr><td>Beta vs SPY</td><td class="v">—</td><td class="mut"></td></tr><tr><td>Strong buys</td><td class="v">9 of 20</td><td class="mut">p100 of the board by share</td></tr><tr><td>Rating score (1-5)</td><td class="v">4.30</td><td class="mut"></td></tr><tr><td>Median target upside</td><td class="v">+11.8%</td><td class="mut">p45 of the board</td></tr><tr><td>Target spread</td><td class="v">160%</td><td class="mut">how far apart analysts are; wider = more disagreement</td></tr></table></div>
-<div class="card"><h2>Analysts</h2><p>Only one month of analyst ratings so far, so there is no trend to show yet.</p><table><tr><th>Month</th><th style='text-align:right'>Strong buy</th><th style='text-align:right'>Buy</th><th style='text-align:right'>Hold</th><th style='text-align:right'>Sell</th><th style='text-align:right'>Strong sell</th><th style='text-align:right'>Total</th></tr><tr><td>Dec 2026</td><td class='v'>9</td><td class='v'>8</td><td class='v'>3</td><td class='v'>0</td><td class='v'>0</td><td class='v'>20</td></tr></table><p>Price targets: typical (median) <b>$125</b>, average $131, ranging $90 to $300.</p></div>
+<div class="card"><h2>Summary</h2><p>It does not have a 200-day trend yet (not enough trading history). It closed at $111.78. Analysts: 9 of 20 call it a strong buy; the typical (median) target is about $125, 12% above today's price. Targets spread very wide, so analysts disagree a lot on this one.</p></div>
 <div class="card"><h2>Dividends</h2><p>No dividend was paid in the latest fiscal year.</p></div>
 <div class="card"><h2>Recently, for this stock</h2>No trend changes in its recorded history yet. RSI has not hit either extreme (under 30 or over 70) in the last 120 days.</div>
 <footer>Every sentence above is a fixed template filled with the day's stored numbers; nothing here is a
