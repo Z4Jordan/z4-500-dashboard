@@ -1,3 +1,17 @@
+## v0.13 — Dec 2, 2026 (persona round 4 fixes)
+- Answers lookup accepts company names as well as tickers, with a
+  did-you-mean list when a name matches several companies.
+- Dashboard: company names are links too, not just tickers.
+- Fundamentals charts: clicking a bar highlights that fiscal year
+  in the annual table and scrolls it into view.
+- Provenance, uniform: every page type now carries a small footer
+  line with data as-of, the source for each data family (Alpaca,
+  Finnhub, yfinance, SEC EDGAR), the latest analyst period, and
+  per-company latest EDGAR filing dates on fundamentals pages.
+- Dashboard on phones: under 760px the table keeps only the
+  essential columns (ticker, company, close, 1-day %, RSI, trend,
+  Z4 Score, div yield); the desktop table is unchanged.
+
 ## v0.12 — Dec 2, 2026 (the silk pass)
 - Stock pages: the price chart is now interactive (hover for exact
   date, price, and both averages; 6M / 1Y / 2Y range buttons), with

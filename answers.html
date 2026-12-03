@@ -36,7 +36,7 @@
 <div class="sub">The broad market (SPY) is in an uptrend, with its price 1.0% above its 200-day average. Big tech (QQQ) is in an uptrend, with its price 2.0% below its 200-day average. Its price has dipped under the line even though the averages still point up.</div>
 
 <div class="lookup">
-  <input type="text" id="q" placeholder="Type a ticker, e.g. NVDA" size="24" autocomplete="off">
+  <input type="text" id="q" placeholder="Ticker or company name (AAPL or Apple)" size="24" autocomplete="off">
 </div>
 <div class="summary" id="summary"></div>
 
@@ -57,6 +57,7 @@ a recommendation, and a template can only say what the data says. Analyst target
 (median) analyst's target; "strong buys" are the raw counts behind the ratings. Full numbers, filters
 and definitions live on the <a href="index.html">analyst dashboard</a>. What changed in each version:
 the <a href="https://github.com/Z4Jordan/z4-500-dashboard/blob/main/CHANGELOG.md">changelog</a>.
+<br>Data as of Tue Dec 01, 2026 (after the close) · Prices: Alpaca (SIP) · Analyst ratings: Finnhub, latest Dec 2026 · Price targets: yfinance · Fundamentals and dividends: SEC EDGAR · Pages refresh nightly, Mon-Fri.
 </footer>
 
 <script>
@@ -91,9 +92,24 @@ function summarize(d) {
 }
 const q = document.getElementById("q"), box = document.getElementById("summary");
 q.addEventListener("input", () => {
-  const sym = q.value.trim().toUpperCase();
-  const d = bySym[sym];
-  if (!d) { box.style.display = sym ? "block" : "none"; box.innerHTML = sym ? "No stock with ticker " + sym + " in the Z4 500." : ""; return; }
+  const raw = q.value.trim();
+  const sym = raw.toUpperCase();
+  let d = bySym[sym];
+  if (!d && raw) {
+    const needle = raw.toLowerCase();
+    const exact = P.stocks.filter(x => (x.company_name || "").toLowerCase() === needle);
+    const part = P.stocks.filter(x => (x.company_name || "").toLowerCase().includes(needle));
+    const hits = exact.length ? exact : part;
+    if (hits.length === 1) d = hits[0];
+    else if (hits.length > 1) {
+      box.style.display = "block";
+      box.innerHTML = "Did you mean: " + hits.slice(0, 6).map(x =>
+        "<a href='stock/" + x.symbol + ".html'>" + x.symbol + "</a> " +
+        "<span style='color:#8b949e'>" + (x.company_name || "") + "</span>").join(" · ") + "?";
+      return;
+    }
+  }
+  if (!d) { box.style.display = raw ? "block" : "none"; box.innerHTML = raw ? "No match for &ldquo;" + raw + "&rdquo; in the Z4 500. Try a ticker (AAPL) or a company name (Apple)." : ""; return; }
   box.style.display = "block";
   box.innerHTML = "<b class='t'>" + d.symbol + "</b> <span style='color:#8b949e'>" + (d.company_name || "") + (d.sector ? " · " + d.sector : "") + "</span> <a href='stock/" + d.symbol + ".html'>Full stock page</a><br>" + summarize(d);
 });
