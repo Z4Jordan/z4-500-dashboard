@@ -1,4 +1,13 @@
-### v0.13.1 — Dec 2, 2026 (lookup pass-through)
+### v0.14 — Dec 2, 2026 (EPS actuals)
+- EPS (diluted) on every fundamentals page: a measure in the
+  annual chart switcher (own scale, $x.xx labels, red bars for
+  loss years) and an EPS column in both the annual and the
+  recent-quarters tables. Source: SEC EDGAR, where it was already
+  stored for 491 of the 500 (GOOGL FY2025 $10.81). Non-USD
+  filers show plain per-share amounts under their existing
+  as-filed currency note. Glossary gains an EPS entry.
+
+## v0.13.1 — Dec 2, 2026 (lookup pass-through)
 - "Google" failed because the companies are filed as Alphabet
   Inc. (Class A/C). Both search boxes (Answers lookup and the
   dashboard filter) now normalize punctuation, spaces and the
