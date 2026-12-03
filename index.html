@@ -16,6 +16,7 @@
   h1 { font-size: 22px; margin: 0 0 4px; }
   .sub { color: #8b949e; font-size: 13px; margin-bottom: 14px; }
   .bench { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .wc-title { font-size: 15px; font-weight: 700; margin: 0 0 8px; }
   .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px;
           padding: 10px 14px; font-size: 13px; min-width: 210px; }
   .card b { font-size: 15px; }
@@ -70,7 +71,7 @@
 <div class="sub">Prefer plain English? <a href="answers.html" style="color:#58a6ff">Open the Answers page</a>, the same data as short answers to common questions. Any term unclear? <a href="glossary.html" style="color:#58a6ff">Glossary</a>.</div>
 <div class="sub" id="sub"></div>
 <div class="bench" id="bench"></div>
-<div class="bench" id="changes"></div>
+<div id="changes"></div>
 <div class="sub" id="sortnote"></div>
 <div class="bandlegend"><b>Z4 Score bands:</b> <span class="zb zb1">75+</span> Top of this board (3 stocks) &middot; <span class="zb zb2">60+</span> Above middle (84 stocks) &middot; <span class="zb zb3">45+</span> Middle of the board (235 stocks) &middot; <span class="zb zb4">30+</span> Below middle (157 stocks) &middot; <span class="zb zb5">under 30</span> Bottom of this board (16 stocks). Scores rank each stock against the other 499.</div>
 <div class="controls" id="presets">
@@ -292,11 +293,12 @@ document.getElementById("sub").textContent =
     : "none";
   const mv = arr => arr.length ? arr.map(([s, v]) => s + " " + (v >= 0 ? "+" : "") + v + "%").join(", ") : "none";
   document.getElementById("changes").innerHTML =
-    card("What changed vs " + c.prev, "") +
+    '<div class="wc-title">What changed vs ' + c.prev + "</div>" +
+    '<div class="bench">' +
     card("Fresh crosses today", crosses) +
     card("RSI threshold breaks", breaks) +
     card("Biggest movers", "Up: " + mv(c.movers_up) + "<br>Down: " + mv(c.movers_down)) +
-    card("Tangled count", (c.tangled_delta >= 0 ? "+" : "") + c.tangled_delta + " vs prior session");
+    card("Tangled count", (c.tangled_delta >= 0 ? "+" : "") + c.tangled_delta + " vs prior session") + "</div>";
 })();
 document.getElementById("bench").innerHTML = Object.entries(P.benchmarks).map(([s, b]) =>
   '<div class="card"><b>' + s + "</b> " + b.close.toFixed(2) +
