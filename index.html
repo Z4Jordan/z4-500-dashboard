@@ -199,7 +199,15 @@ function render() {
   let rows = P.rows.filter(r => {
     if (presetPred && !presetPred(r)) return false;
     if (sector && r.sector !== sector) return false;
-    if (q && !(r.symbol.toLowerCase().includes(q) || (r.company_name || "").toLowerCase().includes(q))) return false;
+    if (q) {
+      const nq = q.replace(/\band\b/g, " ").replace(/[^a-z0-9]/g, "");
+      const ALIAS = { google: ["GOOGL", "GOOG"], coke: ["KO"], facebook: ["META"],
+                      tsmc: ["TSM"], priceline: ["BKNG"] };
+      const ok = ALIAS[nq] ? ALIAS[nq].includes(r.symbol)
+        : ((r.symbol || "").toLowerCase().replace(/[^a-z0-9]/g, "").includes(nq) ||
+           (r.company_name || "").toLowerCase().replace(/\band\b/g, " ").replace(/[^a-z0-9]/g, "").includes(nq));
+      if (!ok) return false;
+    }
     if (above && !(r.dist_ma200_pct > 0)) return false;
     if (golden && r.trend_state !== "golden") return false;
     if (oversold && !(r.rsi_14 != null && r.rsi_14 < 35)) return false;

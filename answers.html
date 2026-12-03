@@ -96,10 +96,17 @@ q.addEventListener("input", () => {
   const sym = raw.toUpperCase();
   let d = bySym[sym];
   if (!d && raw) {
-    const needle = raw.toLowerCase();
-    const exact = P.stocks.filter(x => (x.company_name || "").toLowerCase() === needle);
-    const part = P.stocks.filter(x => (x.company_name || "").toLowerCase().includes(needle));
-    const hits = exact.length ? exact : part;
+    const norm = t => (t || "").toLowerCase().replace(/and/g, " ").replace(/[^a-z0-9]/g, "");
+    const needle = norm(raw);
+    const ALIAS = { google: ["GOOGL", "GOOG"], coke: ["KO"], facebook: ["META"],
+                    tsmc: ["TSM"], priceline: ["BKNG"] };
+    let hits = ALIAS[needle] ? ALIAS[needle].map(x => bySym[x]).filter(Boolean) : [];
+    if (!hits.length && needle) {
+      const exact = R.filter(x => norm(x.company_name) === needle);
+      const part = needle.length >= 2
+        ? R.filter(x => norm(x.company_name).includes(needle)) : [];
+      hits = exact.length ? exact : part;
+    }
     if (hits.length === 1) d = hits[0];
     else if (hits.length > 1) {
       box.style.display = "block";

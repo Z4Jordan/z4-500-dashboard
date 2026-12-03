@@ -1,3 +1,15 @@
+### v0.13.1 — Dec 2, 2026 (lookup pass-through)
+- "Google" failed because the companies are filed as Alphabet
+  Inc. (Class A/C). Both search boxes (Answers lookup and the
+  dashboard filter) now normalize punctuation, spaces and the
+  word "and" out of names before matching, and carry a short
+  alias list for names people type that share nothing with the
+  filed name: google, coke, facebook, tsmc, priceline.
+- Fixed a wrong variable reference in the Answers name lookup
+  shipped in v0.13 (it pointed at a payload name that does not
+  exist there; name queries would have died silently).
+- Verified with a 28-query battery run against the real payload.
+
 ## v0.13 — Dec 2, 2026 (persona round 4 fixes)
 - Answers lookup accepts company names as well as tickers, with a
   did-you-mean list when a name matches several companies.
