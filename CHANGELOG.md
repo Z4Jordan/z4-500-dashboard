@@ -1,4 +1,7 @@
-### v0.17 - Dec 2, 2026
+### v0.18 - Dec 3, 2026
+- P/E ratio across the site: a sortable P/E column on the dashboard and a P/E (trailing) row on every stock page. Trailing EPS is built from SEC filings as a bridge (latest fiscal year, plus the quarters filed since it ended, minus the same quarters a year earlier; fiscal year alone where the bridge cannot be built), split-adjusted, and the basis is stated beside the number. No P/E is shown when trailing EPS is zero or negative. Glossary gains a P/E entry.
+
+## v0.17 - Dec 2, 2026
 - Projections on every fundamentals page: the chart card gains an Annual | Quarterly toggle, and Revenue and EPS series extend two periods past the filed data as outlined, faded consensus bars (yfinance analyst estimates, refreshed weekly by the nightly job). Hovering a projected bar shows the analyst count and the low-to-high range; the current period is labelled as a blend of reported quarters plus estimates. Projections appear only where the estimate currency matches the company's own reporting currency.
 - Fiscal-label and Q4 fixes underneath (caught by the MSFT preview): quarter labels no longer shift for companies whose Q4 ends on the fiscal year-end date; fourth quarters are derived as the filed fiscal year minus Q1-Q3 where no standalone Q4 was filed (flagged on the page, EPS never derived); trailing-twelve-month frames in quarterly filings no longer masquerade as fiscal years (the Amazon case).
 
