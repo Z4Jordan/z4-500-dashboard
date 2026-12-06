@@ -29,11 +29,14 @@
  .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
  .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
  .pill b { width: 28px; text-align: right; }
- .ladder { position: relative; height: 118px; margin: 18px 8px 4px; border-bottom: 2px solid #30363d; }
- .lmark { position: absolute; bottom: 0; transform: translateX(-50%); text-align: center; }
- .lmark .tick { width: 2px; height: 26px; margin: 0 auto; }
- .lmark .cap { font-size: 12.5px; white-space: nowrap; margin-top: 4px; }
- .lmark .cap b { display: block; font-size: 15px; }
+ .callbadge { font-size: 30px; font-weight: 800; padding: 8px 24px; border-radius: 12px; line-height: 1.15; text-align: center; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
  ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
  footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
 </style></head><body>
@@ -41,13 +44,16 @@
 
 <div class="slide">
 <div class="snum">Pitch deck · Preview v2 · Not yet a live page</div>
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px">
 <h1>NVDA <span style="color:#8b949e;font-size:19px">Nvidia</span></h1>
+<div><div class="mut" style="text-align:right;letter-spacing:2px;font-size:11px">THE CALL</div><div class="callbadge zb2">BUY</div></div>
+</div>
 <div><span class="big">$138.81</span> <span style="color:#f85149">-7.8% today</span>
 <span class="mut">· Information Technology · Semiconductors · Santa Clara, CA</span></div>
 <p>NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally.</p>
 <svg viewBox="0 0 920 300" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,224 11,225 14,222 17,222 21,224 24,227 27,233 30,232 33,230 36,237 40,234 43,227 46,224 49,218 52,218 55,216 59,219 62,219 65,221 68,218 71,219 74,220 78,218 81,222 84,222 87,222 90,221 93,224 97,220 100,221 103,230 106,224 109,222 112,219 116,221 119,218 122,215 125,214 128,216 131,222 135,227 138,234 141,236 144,222 147,217 150,218 154,217 157,220 160,225 163,222 166,219 169,219 172,217 176,215 179,214 182,211 185,222 188,231 191,225 195,228 198,224 201,224 204,230 207,225 210,222 214,221 217,224 220,227 223,224 226,226 229,227 233,229 236,236 239,232 242,233 245,229 248,237 252,241 255,244 258,234 261,232 264,230 267,230 271,230 274,225 277,223 280,218 283,218 286,210 290,207 293,208 296,204 299,204 302,206 305,203 309,206 312,197 315,188 318,192 321,196 324,206 327,208 331,208 334,210 337,197 340,194 343,190 346,185 350,183 353,178 356,167 359,179 362,182 365,184 369,181 372,185 375,189 378,190 381,192 384,191 388,194 391,180 394,181 397,190 400,185 403,200 407,196 410,197 413,205 416,200 419,200 422,192 426,198 429,201 432,194 435,196 438,206 441,207 445,210 448,214 451,211 454,206 457,208 460,211 464,211 467,209 470,201 473,203 476,194 479,202 483,193 486,192 489,198 492,203 495,202 498,198 501,193 505,196 508,198 511,210 514,209 517,217 520,211 524,205 527,199 530,193 533,185 536,185 539,180 543,187 546,187 549,180 552,178 555,178 558,179 562,184 565,187 568,187 571,190 574,197 577,192 581,195 584,175 587,187 590,183 593,187 596,179 600,175 603,173 606,178 609,180 612,186 615,186 619,194 622,192 625,190 628,184 631,181 634,176 638,174 641,178 644,179 647,178 650,174 653,176 656,175 660,172 663,169 666,163 669,163 672,165 675,172 679,174 682,177 685,175 688,182 691,187 694,190 698,187 701,188 704,182 707,192 710,194 713,188 717,186 720,189 723,191 726,200 729,203 732,198 736,205 739,225 742,220 745,229 748,240 751,234 755,242 758,246 761,253 764,254 767,259 770,264 774,287 777,244 780,254 783,261 786,260 789,257 793,253 796,258 799,259 802,272" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="281" x2="802" y2="281" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="285" fill="#f85149" font-size="13" font-weight="700">Bear $130</text><line x1="8" y1="167" x2="802" y2="167" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="171" fill="#e6edf3" font-size="13" font-weight="700">Base $235</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $369</text><circle cx="802" cy="272" r="4.5" fill="#e6edf3"/><text x="796" y="260" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $139</text></svg>
 <p class="mut">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6). The empty space above the price line is the argument.</p>
-<p>The call, on the working rule (Scheme E, slide 9): <span class="zb zb2">Buy</span> <span class="mut">— the bear target sits 6% under today's price; the base target sits +69% over it. Not a short-term call and not an all-in call: the deck's own sizing language is in the verdict slide.</span></p>
+<p>The call, on the working rule (Scheme E, slide 9): <span class="mut">the bear target sits 6% under today's price; the base target sits +69% over it. Not a short-term call and not an all-in call: the deck's own sizing language is in the verdict slide.</span></p>
 <p>Z4 Score <b>73</b> · Value Score <b>58</b> · Analyst rating <b>4.07 of 5</b> (21 of 71 strong buys)</p>
 <p class="mut">Data as of December 04, 2026 (after the close). Every number is real and current; the verdict rule is still being tuned.</p>
 </div>
@@ -94,7 +100,8 @@
 </div>
 
 <div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
-<div class="ladder"><div class="lmark" style="left:8.2%"><div class="cap"><b style="color:#f85149">$130</b>Bear · -6%</div><div class="tick" style="background:#f85149"></div></div><div class="lmark" style="left:11.3%"><div class="cap"><b style="color:#e6edf3">$139</b>Today · now</div><div class="tick" style="background:#e6edf3"></div></div><div class="lmark" style="left:45.1%"><div class="cap"><b style="color:#58a6ff">$235</b>Base · +69%</div><div class="tick" style="background:#58a6ff"></div></div><div class="lmark" style="left:92.2%"><div class="cap"><b style="color:#3fb950">$369</b>Bull · +166%</div><div class="tick" style="background:#3fb950"></div></div></div>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets. The shape is the story... the street's worst named case is a few percent away, its middle case is most of a double.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$130</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:6.8%;width:3.2%;background:#f85149"></div><div class="rrpct" style="left:calc(6.8% - 8px);transform:translateX(-100%);color:#f85149">-6%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$235</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:34.6%;background:#58a6ff"></div><div class="rrpct" style="left:calc(44.6% + 8px);color:#58a6ff">+69%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$369</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:82.9%;background:#3fb950"></div><div class="rrpct" style="left:calc(92.9% + 8px);color:#3fb950">+166%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $139</div></div></div></div>
 <table>
 <tr><td>Bear case (lowest target)</td><td class="v">$130 (-6%)</td><td class="mut">The street's worst named outcome is a single-digit loss from here</td></tr>
 <tr><td>Base case (median target)</td><td class="v">$235 (+69%)</td><td class="mut">The middle of 71 analysts</td></tr>
