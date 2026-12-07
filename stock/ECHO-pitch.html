@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECHO pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ECHO.html">Overview</a> · <a href="ECHO-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ECHO <span style="color:#8b949e;font-size:20px">EchoStar</span></h1>
+<div><span class="big">$90.59</span> <span style="color:#f85149">-3.1% today</span>
+<span class="mut">· Communication Services · Telecom Services · Englewood, CO</span></div>
+<p>EchoStar Corporation provides pay-tv services in the United States, Mexico, Canada, South and Central America, Asia, Africa, Australia, Europe, India, and the Middle East.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$133</b> (+47%) · Bear $118 (+30%) · Bull $207 (+129%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Lost $50.41 a share last year</div><div class="vwhy">▸ Profitable in only 2 of the last 5 years</div><div class="vwhy">▸ Business pillar 8 of 100, the model's lowest tier</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>41 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.2 of 5 · 4 of 14 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,266 11,253 14,241 17,231 21,212 24,211 27,206 30,212 33,213 36,218 40,215 43,212 46,203 49,207 52,207 55,209 59,204 62,202 65,203 68,197 71,200 74,190 78,197 81,188 84,182 87,171 90,176 93,162 97,176 100,176 103,179 106,178 109,168 112,170 116,183 119,172 122,167 125,195 128,195 131,189 135,192 138,200 141,206 144,198 147,191 150,190 154,201 157,200 160,195 163,195 166,193 169,192 172,200 176,206 179,207 182,206 185,204 188,191 191,185 195,188 198,193 201,199 204,208 207,201 210,204 214,197 217,205 220,204 223,193 226,197 229,205 233,203 236,201 239,202 242,199 245,184 248,198 252,191 255,197 258,188 261,181 264,166 267,170 271,174 274,177 277,182 280,167 283,172 286,163 290,161 293,159 296,158 299,154 302,175 305,178 309,180 312,187 315,179 318,176 321,183 324,177 327,177 331,182 334,187 337,172 340,178 343,169 346,166 350,165 353,158 356,154 359,151 362,152 365,152 369,142 372,167 375,175 378,177 381,178 384,162 388,165 391,169 394,176 397,181 400,174 403,189 407,189 410,188 413,191 416,167 419,193 422,186 426,181 429,198 432,202 435,208 438,212 441,220 445,225 448,224 451,218 454,217 457,218 460,217 464,223 467,223 470,226 473,223 476,227 479,232 483,230 486,226 489,235 492,234 495,237 498,229 501,234 505,235 508,242 511,244 514,245 517,249 520,245 524,249 527,246 530,235 533,242 536,243 539,238 543,239 546,242 549,233 552,235 555,234 558,233 562,238 565,241 568,244 571,244 574,246 577,244 581,246 584,244 587,244 590,244 593,245 596,244 600,238 603,238 606,232 609,235 612,234 615,232 619,231 622,234 625,231 628,230 631,231 634,228 638,228 641,233 644,237 647,238 650,239 653,238 656,239 660,241 663,230 666,223 669,219 672,224 675,232 679,229 682,228 685,235 688,242 691,244 694,246 698,245 701,245 704,233 707,246 710,240 713,239 717,237 720,230 723,224 726,225 729,223 732,216 736,222 739,238 742,229 745,217 748,212 751,215 755,223 758,219 761,220 764,221 767,225 770,234 774,248 777,241 780,246 783,246 786,240 789,234 793,231 796,229 799,231 802,237" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="186" x2="802" y2="186" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="190" fill="#f85149" font-size="13" font-weight="700">Bear $118</text><line x1="8" y1="158" x2="802" y2="158" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="162" fill="#e6edf3" font-size="13" font-weight="700">Base $133</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $207</text><circle cx="802" cy="237" r="4.5" fill="#e6edf3"/><text x="796" y="225" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $91</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>EchoStar grew revenue -5.2% last year to $15.0B, though free cash flow was negative in the latest year. The stock is 36% below its 52-week high and its trend has turned down (death cross, 87 sessions old). Analysts remain firmly behind it: 4 of 14 strong buys, median target +47% away. Our call rests on the numbers: the long-horizon grade is 41 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The latest filed year is a loss: EPS of −$50.41, a net loss of $52M, an operating margin of -118%, return on equity of -1%. There is no trailing P/E because there are no trailing earnings.</li><li>This is not one bad quarter: net income was positive in only 2 of the last five years, so the earnings record itself is unreliable.</li><li>The Business pillar (margins, cash consistency, balance sheet) grades 8 of 100, which at 40% of the Z4 Score is what pulls the whole grade to 41.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:41%"></i></div><b>41</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:91%"></i></div><b>91</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:8%"></i></div><b>8</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>EchoStar Corporation provides pay-tv services in the United States, Mexico, Canada, South and Central America, Asia, Africa, Australia, Europe, India, and the Middle East.</p>
+<p class="mut">Englewood, CO, United States · 12,100 employees · echostar.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="120" width="47" height="10" rx="3" fill="#58a6ff"/><text x="37" y="115" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.9B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="110" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$19.8B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="33" width="47" height="97" rx="3" fill="#58a6ff"/><text x="183" y="28" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$18.6B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="41" width="47" height="89" rx="3" fill="#58a6ff"/><text x="257" y="36" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.0B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="47" width="47" height="83" rx="3" fill="#58a6ff"/><text x="330" y="42" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.8B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="403" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 23 Communication Services names on this board: 26% in golden trends, median 3-month return -1.1%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CHTR</td><td class='v'>15.7</td><td class='v'>n/a</td><td class='v'>-6%</td><td class='v'>41</td><td class='v'>n/a</td></tr><tr><td>CMCSA</td><td class='v'>7.7</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>40</td><td class='v'>94</td></tr><tr class="hl"><td>ECHO</td><td class='v'>3.3</td><td class='v'>n/a</td><td class='v'>-5%</td><td class='v'>41</td><td class='v'>n/a</td></tr><tr><td>T</td><td class='v'>12.4</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>38</td><td class='v'>84</td></tr><tr><td>TMUS</td><td class='v'>16.2</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>38</td><td class='v'>61</td></tr><tr><td>VZ</td><td class='v'>12.3</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>53</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Telecom Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$15.0B</div><div class="mut">-5.2% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-1.1B</div><div class="mut">Positive 2 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-1%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">-7.0%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ECHO-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>3.3</td><td class='mut'>Sector peer median 12.4</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-36%</td><td class="mut">Price vs 200-day average: -13%</td></tr>
+</table>
+<p>At 3.3x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$118</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:15.1%;background:#f85149"></div><div class="rrpct" style="left:calc(25.1% + 8px);color:#f85149">+30%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$133</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:23.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(33.4% + 8px);color:#58a6ff">+47%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$207</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:64.3%;background:#3fb950"></div><div class="rrpct" style="left:calc(74.3% + 8px);color:#3fb950">+129%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $91</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$118 (+30%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$133 (+47%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$207 (+129%)</td></tr>
+</table>
+<p class="mut">14 analysts: 4 strong buy · 9 buy · 1 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 62% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: March 01, 2027</b> (yfinance). Consensus expects about $0.17 of EPS on $3.3B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 87 sessions ago. RSI is 47; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 36% from its high and 1% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Growth has stalled.</b> Revenue grew -5.2% last year; at this price, the story needs growth the filing does not currently show.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +47% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ECHO: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $90.59, against a base target of $133 (+47%), a bear target of $118 (+30%) and a bull target of $207.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

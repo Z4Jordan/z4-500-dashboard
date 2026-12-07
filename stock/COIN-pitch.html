@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COIN pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="COIN.html">Overview</a> · <a href="COIN-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>COIN <span style="color:#8b949e;font-size:20px">Coinbase</span></h1>
+<div><span class="big">$91.32</span> <span style="color:#f85149">-6.2% today</span>
+<span class="mut">· Financials · Financial Data & Stock Exchanges · New York, NY</span></div>
+<p>Coinbase Global, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$188</b> (+106%) · Bear $110 (+20%) · Bull $280 (+207%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Down 67% from its high and in a downtrend</div><div class="vwhy">▸ Z4 Score 36 of 100: below the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>36 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 12 of 48 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,29 11,35 14,29 17,25 21,28 24,36 27,38 30,60 33,57 36,68 40,74 43,67 46,63 49,70 52,74 55,77 59,82 62,84 65,92 68,78 71,54 74,60 78,66 81,66 84,72 87,70 90,57 93,53 97,74 100,72 103,89 106,90 109,95 112,103 116,108 119,111 122,113 125,127 128,132 131,141 135,152 138,166 141,196 144,171 147,168 150,174 154,187 157,202 160,172 163,170 166,172 169,170 172,163 176,177 179,175 182,147 185,150 188,157 191,145 195,149 198,114 201,118 204,129 207,126 210,130 214,127 217,134 220,131 223,121 226,112 229,123 233,122 236,129 239,125 242,150 245,150 248,160 252,176 255,177 258,159 261,161 264,163 267,158 271,158 274,158 277,166 280,167 283,159 286,146 290,131 293,126 296,117 299,110 302,131 305,117 309,128 312,126 315,130 318,133 321,149 324,142 327,137 331,122 334,129 337,128 340,135 343,124 346,104 350,116 353,123 356,110 359,132 362,139 365,134 369,137 372,134 375,145 378,152 381,160 384,149 388,140 391,148 394,159 397,174 400,172 403,188 407,175 410,184 413,186 416,177 419,178 422,165 426,166 429,171 432,173 435,171 438,180 441,191 445,201 448,192 451,189 454,196 457,179 460,171 464,166 467,173 470,179 473,180 476,179 479,181 483,176 486,168 489,177 492,181 495,177 498,157 501,170 505,176 508,180 511,168 514,167 517,178 520,173 524,196 527,195 530,190 533,191 536,197 539,186 543,192 546,193 549,192 552,186 555,193 558,190 562,196 565,177 568,162 571,143 574,152 577,142 581,149 584,138 587,153 590,141 593,156 596,158 600,135 603,146 606,153 609,159 612,162 615,158 619,137 622,162 625,172 628,160 631,133 634,124 638,124 641,128 644,127 647,132 650,136 653,139 656,143 660,140 663,148 666,141 669,144 672,154 675,162 679,152 682,151 685,149 688,161 691,147 694,161 698,167 701,164 704,155 707,166 710,172 713,178 717,176 720,175 723,177 726,199 729,207 732,197 736,189 739,208 742,211 745,209 748,214 751,209 755,216 758,220 761,230 764,236 767,242 770,244 774,253 777,244 780,253 783,251 786,247 789,251 793,243 796,245 799,259 802,267" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="243" x2="802" y2="243" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="247" fill="#f85149" font-size="13" font-weight="700">Bear $110</text><line x1="8" y1="141" x2="802" y2="141" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="145" fill="#e6edf3" font-size="13" font-weight="700">Base $188</text><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $280</text><circle cx="802" cy="267" r="4.5" fill="#e6edf3"/><text x="796" y="255" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $91</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Coinbase grew revenue +9.4% last year to $7.2B. The stock is 67% below its 52-week high and its trend has turned down (death cross, 19 sessions old). Analysts lean mildly positive (12 of 48 are holds), with median target +106% away. Our call rests on the numbers: the long-horizon grade is 36 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The price action agrees with the filing: 67% below the 52-week high with the trend turned down.</li><li>The long-horizon grade is 36 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:5%"></i></div><b>5</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:67%"></i></div><b>67</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:33%"></i></div><b>33</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New York, New York.</p>
+<p class="mut">New York, NY, United States · 4,951 employees · coinbase.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="113" width="47" height="17" rx="3" fill="#58a6ff"/><text x="37" y="108" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.3B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="110" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.8B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="88" width="47" height="42" rx="3" fill="#58a6ff"/><text x="183" y="83" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="89" width="47" height="41" rx="3" fill="#58a6ff"/><text x="257" y="84" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.1B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="330" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="403" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CBOE</td><td class='v'>26.4</td><td class='v'>52%</td><td class='v'>+15%</td><td class='v'>65</td><td class='v'>12</td></tr><tr><td>CME</td><td class='v'>26.2</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>53</td><td class='v'>41</td></tr><tr class="hl"><td>COIN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>36</td><td class='v'>n/a</td></tr><tr><td>ICE</td><td class='v'>24.1</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>45</td><td class='v'>26</td></tr><tr><td>MCO</td><td class='v'>30.0</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>58</td><td class='v'>8</td></tr><tr><td>MSCI</td><td class='v'>35.0</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>NDAQ</td><td class='v'>30.4</td><td class='v'>64%</td><td class='v'>+12%</td><td class='v'>54</td><td class='v'>15</td></tr><tr><td>SPGI</td><td class='v'>27.9</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>52</td><td class='v'>11</td></tr></table>
+<p class="mut">Peers are every Financial Data & Stock Exchanges name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$7.2B</div><div class="mut">+9.4% year over year</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">9%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+31.0%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="COIN-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-67%</td><td class="mut">Price vs 200-day average: -46%</td></tr>
+</table>
+<p>There is no honest P/E to quote: trailing earnings are negative. What screens as cheapness is the market pricing a recovery that the filing has not yet delivered.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$110</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:10.2%;background:#f85149"></div><div class="rrpct" style="left:calc(20.2% + 8px);color:#f85149">+20%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$188</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:53.2%;background:#58a6ff"></div><div class="rrpct" style="left:calc(63.2% + 8px);color:#58a6ff">+106%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$280</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:103.3%;background:#3fb950"></div><div class="rrpct" style="left:calc(113.3% + 8px);color:#3fb950">+207%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $91</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$110 (+20%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$188 (+106%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$280 (+207%)</td></tr>
+</table>
+<p class="mut">48 analysts: 12 strong buy · 21 buy · 12 hold · 2 sell · 1 strong sell (Finnhub, monthly). Targets span 91% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 11, 2027</b> (yfinance). Consensus expects about $-0.08 of EPS on $1.3B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 19 sessions ago. RSI is 28; volume ran 1.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 67% from its high and 51% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Disagreement.</b> Analyst targets span $110 to $280: the future here is genuinely contested, not settled.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +106% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>COIN: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $91.32, against a base target of $188 (+106%), a bear target of $110 (+20%) and a bull target of $280.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

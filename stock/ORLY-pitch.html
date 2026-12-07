@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORLY pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ORLY.html">Overview</a> · <a href="ORLY-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ORLY <span style="color:#8b949e;font-size:20px">O'Reilly Automotive</span></h1>
+<div><span class="big">$91.07</span> <span style="color:#3fb950">+0.2% today</span>
+<span class="mut">· Consumer Discretionary · Auto Parts · Springfield, MO</span></div>
+<p>O'Reilly Automotive, Inc., together with its subsidiaries, operates as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment, and accessories in the United States, Puerto Rico, Mexico, and Canada.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$108</b> (+19%) · Bear $91 (-0%) · Bull $122 (+34%)</p>
+</div>
+<div class="vpanel vp-ssell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">STRONG SELL</div>
+<div class="vwhy">▸ Z4 Score 40 of 100: below the middle of this board</div><div class="vwhy">▸ Value Score 22 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>40 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>22 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 10 of 37 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,157 11,160 14,165 17,187 21,191 24,189 27,188 30,182 33,195 36,195 40,201 43,206 46,201 49,200 52,198 55,198 59,201 62,203 65,204 68,209 71,208 74,209 78,207 81,202 84,190 87,179 90,185 93,183 97,191 100,184 103,181 106,161 109,160 112,158 116,153 119,151 122,146 125,161 128,163 131,165 135,171 138,173 141,195 144,187 147,196 150,192 154,188 157,182 160,173 163,196 166,196 169,187 172,191 176,181 179,187 182,203 185,204 188,189 191,183 195,189 198,187 201,186 204,185 207,185 210,184 214,186 217,194 220,203 223,209 226,215 229,224 233,223 236,227 239,219 242,223 245,205 248,198 252,211 255,199 258,198 261,199 264,203 267,199 271,204 274,194 277,186 280,194 283,188 286,191 290,191 293,196 296,190 299,195 302,190 305,189 309,193 312,193 315,200 318,202 321,202 324,158 327,173 331,189 334,183 337,184 340,185 343,194 346,204 350,201 353,213 356,213 359,220 362,201 365,200 369,199 372,198 375,201 378,212 381,217 384,216 388,229 391,231 394,233 397,226 400,221 403,209 407,217 410,214 413,209 416,211 419,206 422,210 426,207 429,221 432,229 435,236 438,225 441,224 445,229 448,214 451,210 454,199 457,196 460,210 464,244 467,231 470,240 473,239 476,233 479,227 483,236 486,253 489,233 492,234 495,243 498,223 501,231 505,234 508,226 511,208 514,205 517,208 520,227 524,215 527,213 530,201 533,192 536,192 539,191 543,199 546,197 549,200 552,197 555,205 558,210 562,207 565,204 568,217 571,216 574,207 577,210 581,214 584,224 587,220 590,218 593,223 596,229 600,226 603,223 606,235 609,234 612,237 615,235 619,227 622,239 625,248 628,241 631,242 634,252 638,235 641,235 644,233 647,234 650,231 653,234 656,238 660,240 663,241 666,246 669,239 672,242 675,234 679,232 682,231 685,234 688,230 691,220 694,216 698,217 701,211 704,216 707,200 710,212 713,205 717,212 720,209 723,222 726,222 729,207 732,211 736,198 739,203 742,212 745,213 748,215 751,208 755,202 758,199 761,196 764,196 767,192 770,196 774,196 777,191 780,180 783,173 786,175 789,185 793,196 796,194 799,207 802,205" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="206" x2="802" y2="206" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="210" fill="#f85149" font-size="13" font-weight="700">Bear $91</text><line x1="8" y1="108" x2="802" y2="108" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="112" fill="#e6edf3" font-size="13" font-weight="700">Base $108</text><line x1="8" y1="28" x2="802" y2="28" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="32" fill="#3fb950" font-size="13" font-weight="700">Bull $122</text><circle cx="802" cy="205" r="4.5" fill="#e6edf3"/><text x="796" y="193" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $91</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>O'Reilly Automotive grew revenue +6.4% last year to $17.8B at a 52% gross margin, and turned $1.6B of it into free cash flow. The stock is 10% below its 52-week high and its trend is tangled around its long averages. Analysts remain firmly behind it: 10 of 37 strong buys, median target +19% away. Our call rests on the numbers: the long-horizon grade is 40 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 40 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 22 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:7%"></i></div><b>7</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:72%"></i></div><b>72</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:15%"></i></div><b>15</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:53%"></i></div><b>53</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>O'Reilly Automotive, Inc., together with its subsidiaries, operates as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment, and accessories in the United States, Puerto Rico, Mexico, and Canada.</p>
+<p class="mut">Springfield, MO, United States · 96,820 employees · oreillyauto.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="62" width="47" height="68" rx="3" fill="#58a6ff"/><text x="37" y="57" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="110" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="46" width="47" height="84" rx="3" fill="#58a6ff"/><text x="183" y="41" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.4B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="257" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="33" width="47" height="97" rx="3" fill="#58a6ff"/><text x="330" y="28" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$16.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.8B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 44 Consumer Discretionary names on this board: 48% in golden trends, median 3-month return +4.8%, median RSI 52.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AZO</td><td class='v'>20.6</td><td class='v'>52%</td><td class='v'>+7%</td><td class='v'>39</td><td class='v'>44</td></tr><tr><td>GPC</td><td class='v'>481.7</td><td class='v'>37%</td><td class='v'>+3%</td><td class='v'>37</td><td class='v'>41</td></tr><tr class="hl"><td>ORLY</td><td class='v'>27.9</td><td class='v'>52%</td><td class='v'>+6%</td><td class='v'>40</td><td class='v'>22</td></tr></table>
+<p class="mut">Peers are every Auto Parts name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$17.8B</div><div class="mut">+6.4% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">52%</div><div class="mut">Operating 19%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.6B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-333%</div><div class="mut">Debt is 3.78 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ORLY-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>27.9</td><td class='mut'>Sector peer median 27.9</td></tr>
+<tr><td>Value Score</td><td class='v'>22 of 100</td><td class='mut'>Sector-relative price: P/E 27.9 · price/sales 3.9 · FCF yield 2.6%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 3.8 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-10%</td><td class="mut">Price vs 200-day average: 1%</td></tr>
+</table>
+<p>At 27.9x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 27.9 · price/sales 3.9 · FCF yield 2.6%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$91</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:0.0%;background:#f85149"></div><div class="rrpct" style="left:calc(10.0% - 8px);transform:translateX(-100%);color:#f85149">-0%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$108</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.3%;background:#58a6ff"></div><div class="rrpct" style="left:calc(19.3% + 8px);color:#58a6ff">+19%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$122</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:17.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(27.0% + 8px);color:#3fb950">+34%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $91</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$91 (-0%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$108 (+19%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$122 (+34%)</td></tr>
+</table>
+<p class="mut">37 analysts: 10 strong buy · 20 buy · 7 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 29% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 10, 2027</b> (yfinance). Consensus expects about $0.77 of EPS on $4.7B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 232 sessions. RSI is 46; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>We could be wrong, against the street.</b> The median analyst target is +19% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ORLY: Strong Sell</h2>
+<p><span class="zb zb5">Strong Sell</span> at $91.07, against a base target of $108 (+19%), a bear target of $91 (-0%) and a bull target of $122.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPZ pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="DPZ.html">Overview</a> · <a href="DPZ-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>DPZ <span style="color:#8b949e;font-size:20px">Domino's</span></h1>
+<div><span class="big">$357.70</span> <span style="color:#3fb950">+0.3% today</span>
+<span class="mut">· Consumer Discretionary · Restaurants · Ann Arbor, MI</span></div>
+<p>Domino's Pizza, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$362</b> (+1%) · Bear $257 (-28%) · Bull $425 (+19%)</p>
+</div>
+<div class="vpanel vp-ssell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">STRONG SELL</div>
+<div class="vwhy">▸ Z4 Score 30 of 100: the bottom of this board</div><div class="vwhy">▸ Value Score 56 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>30 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>56 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.6 of 5 · 7 of 37 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,43 11,57 14,54 17,56 21,53 24,34 27,37 30,27 33,31 36,26 40,35 43,35 46,39 49,42 52,43 55,42 59,48 62,47 65,54 68,43 71,61 74,68 78,69 81,67 84,69 87,55 90,62 93,66 97,64 100,76 103,92 106,77 109,69 112,61 116,58 119,58 122,69 125,67 128,62 131,64 135,75 138,74 141,85 144,83 147,86 150,90 154,97 157,100 160,108 163,111 166,98 169,96 172,96 176,76 179,57 182,71 185,77 188,73 191,74 195,65 198,67 201,73 204,65 207,55 210,75 214,85 217,81 220,71 223,84 226,78 229,104 233,106 236,109 239,117 242,126 245,123 248,128 252,142 255,136 258,128 261,124 264,112 267,99 271,116 274,105 277,109 280,118 283,115 286,114 290,116 293,114 296,110 299,114 302,114 305,118 309,110 312,116 315,159 318,152 321,163 324,153 327,156 331,165 334,164 337,173 340,163 343,175 346,188 350,192 353,194 356,200 359,203 362,195 365,189 369,184 372,184 375,184 378,192 381,190 384,192 388,192 391,187 394,196 397,197 400,196 403,187 407,188 410,182 413,186 416,189 419,174 422,181 426,176 429,184 432,187 435,210 438,226 441,220 445,223 448,206 451,211 454,208 457,198 460,188 464,195 467,186 470,200 473,202 476,204 479,190 483,190 486,189 489,164 492,174 495,165 498,168 501,177 505,172 508,159 511,145 514,136 517,123 520,134 524,140 527,117 530,113 533,115 536,125 539,135 543,140 546,127 549,132 552,135 555,142 558,156 562,155 565,155 568,157 571,147 574,138 577,137 581,144 584,161 587,137 590,147 593,149 596,141 600,141 603,149 606,156 609,175 612,180 615,188 619,172 622,186 625,199 628,204 631,208 634,206 638,205 641,205 644,210 647,211 650,211 653,198 656,201 660,207 663,204 666,204 669,197 672,197 675,189 679,188 682,186 685,206 688,206 691,197 694,189 698,193 701,179 704,186 707,177 710,182 713,183 717,185 720,188 723,185 726,182 729,171 732,170 736,146 739,145 742,155 745,155 748,160 751,162 755,156 758,145 761,139 764,134 767,129 770,131 774,136 777,127 780,125 783,118 786,123 789,134 793,132 796,132 799,125 802,123" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="258" x2="802" y2="258" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="262" fill="#f85149" font-size="13" font-weight="700">Bear $257</text><line x1="8" y1="117" x2="802" y2="117" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="121" fill="#e6edf3" font-size="13" font-weight="700">Base $362</text><line x1="8" y1="33" x2="802" y2="33" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="37" fill="#3fb950" font-size="13" font-weight="700">Bull $425</text><circle cx="802" cy="123" r="4.5" fill="#e6edf3"/><text x="796" y="111" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $358</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Domino's grew revenue +5.0% last year to $4.9B at a 40% gross margin, and turned $672M of it into free cash flow. The stock is 17% below its 52-week high and its trend has turned down (death cross, 302 sessions old). Analysts lean mildly positive (17 of 37 are holds), with median target +1% away. Our call rests on the numbers: the long-horizon grade is 30 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 30 of 100, the bottom of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 56 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:3%"></i></div><b>3</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:24%"></i></div><b>24</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:28%"></i></div><b>28</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts.</p>
+<p class="mut">Ann Arbor, MI, United States · 6,200 employees · biz.dominos.com</p>
+<p><b>Customer concentration:</b> in fiscal 2025, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="37" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="39" width="47" height="91" rx="3" fill="#58a6ff"/><text x="110" y="34" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="183" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="257" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="31" width="47" height="99" rx="3" fill="#58a6ff"/><text x="330" y="26" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.9B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 44 Consumer Discretionary names on this board: 48% in golden trends, median 3-month return +4.8%, median RSI 52.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CMG</td><td class='v'>36.1</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>48</td><td class='v'>26</td></tr><tr class="hl"><td>DPZ</td><td class='v'>19.7</td><td class='v'>40%</td><td class='v'>+5%</td><td class='v'>30</td><td class='v'>56</td></tr><tr><td>DRI</td><td class='v'>23.8</td><td class='v'>20%</td><td class='v'>+9%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr><td>MCD</td><td class='v'>22.5</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>36</td><td class='v'>81</td></tr><tr><td>SBUX</td><td class='v'>49.5</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>47</td><td class='v'>23</td></tr><tr><td>YUM</td><td class='v'>13.5</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>40</td><td class='v'>48</td></tr></table>
+<p class="mut">Peers are every Restaurants name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.9B</div><div class="mut">+5.0% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">40%</div><div class="mut">Operating 19%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$672M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-15%</div><div class="mut">Debt is 7.17 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="DPZ-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>19.7</td><td class='mut'>Sector peer median 23.8</td></tr>
+<tr><td>Value Score</td><td class='v'>56 of 100</td><td class='mut'>Sector-relative price: P/E 19.7 · price/sales 2.3 · FCF yield 5.5%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 7.2 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-17%</td><td class="mut">Price vs 200-day average: 7%</td></tr>
+</table>
+<p>At 19.7x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$257</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-4.1%;width:14.1%;background:#f85149"></div><div class="rrpct" style="left:calc(-4.1% - 8px);transform:translateX(-100%);color:#f85149">-28%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$362</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:0.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(10.7% + 8px);color:#58a6ff">+1%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$425</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.4%;background:#3fb950"></div><div class="rrpct" style="left:calc(19.4% + 8px);color:#3fb950">+19%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $358</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$257 (-28%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$362 (+1%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$425 (+19%)</td></tr>
+</table>
+<p class="mut">37 analysts: 7 strong buy · 11 buy · 17 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 47% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 22, 2027</b> (yfinance). Consensus expects about $6.36 of EPS on $1.7B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 302 sessions ago. RSI is 65; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>DPZ: Strong Sell</h2>
+<p><span class="zb zb5">Strong Sell</span> at $357.70, against a base target of $362 (+1%), a bear target of $257 (-28%) and a bull target of $425.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

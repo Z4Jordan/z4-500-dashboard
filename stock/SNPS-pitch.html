@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNPS pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="SNPS.html">Overview</a> · <a href="SNPS-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>SNPS <span style="color:#8b949e;font-size:20px">Synopsys</span></h1>
+<div><span class="big">$406.45</span> <span style="color:#f85149">-4.6% today</span>
+<span class="mut">· Information Technology · Software - Infrastructure · Sunnyvale, CA</span></div>
+<p>Synopsys, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$600</b> (+48%) · Bear $475 (+17%) · Bull $700 (+72%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Down 24% from its high and in a downtrend</div><div class="vwhy">▸ Z4 Score 49 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>49 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>37 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.2 of 5 · 9 of 31 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,193 11,191 14,191 17,191 21,184 24,183 27,201 30,199 33,193 36,200 40,197 43,193 46,180 49,184 52,184 55,183 59,182 62,185 65,189 68,181 71,171 74,161 78,153 81,157 84,149 87,143 90,159 93,163 97,161 100,155 103,159 106,151 109,160 112,166 116,165 119,165 122,159 125,181 128,192 131,197 135,225 138,225 141,231 144,219 147,211 150,212 154,211 157,222 160,212 163,223 166,208 169,208 172,210 176,224 179,209 182,203 185,220 188,228 191,221 195,221 198,216 201,208 204,212 207,212 210,215 214,215 217,225 220,229 223,220 226,217 229,218 233,218 236,224 239,215 242,227 245,231 248,237 252,252 255,250 258,241 261,241 264,241 267,240 271,240 274,231 277,235 280,244 283,226 286,225 290,211 293,209 296,203 299,195 302,190 305,183 309,198 312,166 315,168 318,178 321,180 324,179 327,175 331,169 334,165 337,164 340,163 343,155 346,155 350,157 353,160 356,160 359,165 362,168 365,171 369,168 372,164 375,149 378,142 381,148 384,181 388,184 391,172 394,161 397,168 400,171 403,192 407,186 410,192 413,195 416,198 419,200 422,200 426,204 429,194 432,199 435,192 438,194 441,193 445,199 448,200 451,205 454,205 457,199 460,212 464,208 467,212 470,214 473,207 476,206 479,214 483,220 486,220 489,226 492,250 495,254 498,246 501,254 505,257 508,257 511,246 514,250 517,257 520,258 524,246 527,244 530,236 533,238 536,234 539,227 543,230 546,231 549,230 552,230 555,223 558,229 562,235 565,238 568,240 571,240 574,242 577,232 581,231 584,192 587,208 590,210 593,228 596,227 600,227 603,243 606,244 609,243 612,240 615,240 619,252 622,261 625,254 628,252 631,249 634,237 638,232 641,229 644,221 647,220 650,226 653,228 656,213 660,174 663,174 666,175 669,163 672,165 675,169 679,160 682,165 685,171 688,181 691,190 694,199 698,199 701,204 704,202 707,222 710,217 713,200 717,185 720,180 723,174 726,190 729,191 732,193 736,193 739,210 742,202 745,191 748,196 751,194 755,194 758,199 761,209 764,213 767,214 770,216 774,241 777,219 780,228 783,235 786,224 789,219 793,213 796,219 799,220 802,234" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="185" x2="802" y2="185" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="189" fill="#f85149" font-size="13" font-weight="700">Bear $475</text><line x1="8" y1="95" x2="802" y2="95" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="99" fill="#e6edf3" font-size="13" font-weight="700">Base $600</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $700</text><circle cx="802" cy="234" r="4.5" fill="#e6edf3"/><text x="796" y="222" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $406</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Synopsys grew revenue +15.1% last year to $7.1B at a 77% gross margin, and turned $1.3B of it into free cash flow. The stock is 24% below its 52-week high and its trend is intact, -8% versus its 200-day average. Analysts remain firmly behind it: 9 of 31 strong buys, median target +48% away. Our call rests on the numbers: the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The price action agrees with the filing: 24% below the 52-week high with the trend turned down.</li><li>The long-horizon grade is 49 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:16%"></i></div><b>16</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:92%"></i></div><b>92</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:28%"></i></div><b>28</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:55%"></i></div><b>55</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates in two segments, Design Automation and Design IP.</p>
+<p class="mut">Sunnyvale, CA, United States · 28,000 employees · synopsys.com</p>
+<p><b>Customer concentration:</b> in fiscal 2024, its largest customer was 13% of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="76" width="47" height="54" rx="3" fill="#58a6ff"/><text x="37" y="71" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.7B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="68" width="47" height="62" rx="3" fill="#58a6ff"/><text x="110" y="63" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="62" width="47" height="68" rx="3" fill="#58a6ff"/><text x="183" y="57" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.6B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="257" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="330" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.1B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.1B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AKAM</td><td class='v'>42.3</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>56</td><td class='v'>66</td></tr><tr><td>CPAY</td><td class='v'>25.6</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>59</td><td class='v'>13</td></tr><tr><td>CRWD</td><td class='v'>2673.1</td><td class='v'>75%</td><td class='v'>+22%</td><td class='v'>53</td><td class='v'>5</td></tr><tr><td>CRWV</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+168%</td><td class='v'>26</td><td class='v'>n/a</td></tr><tr><td>FFIV</td><td class='v'>31.6</td><td class='v'>82%</td><td class='v'>+11%</td><td class='v'>57</td><td class='v'>55</td></tr><tr><td>FTNT</td><td class='v'>58.1</td><td class='v'>80%</td><td class='v'>+14%</td><td class='v'>60</td><td class='v'>24</td></tr><tr><td>GDDY</td><td class='v'>13.8</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>41</td><td class='v'>91</td></tr><tr><td>GEN</td><td class='v'>16.3</td><td class='v'>78%</td><td class='v'>+27%</td><td class='v'>43</td><td class='v'>82</td></tr><tr><td>MDB</td><td class='v'>176.9</td><td class='v'>72%</td><td class='v'>+23%</td><td class='v'>46</td><td class='v'>35</td></tr><tr><td>MSFT</td><td class='v'>23.5</td><td class='v'>68%</td><td class='v'>+18%</td><td class='v'>63</td><td class='v'>44</td></tr><tr><td>NET</td><td class='v'>n/a</td><td class='v'>75%</td><td class='v'>+30%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>NTAP</td><td class='v'>22.0</td><td class='v'>71%</td><td class='v'>+5%</td><td class='v'>59</td><td class='v'>71</td></tr><tr><td>OKTA</td><td class='v'>109.3</td><td class='v'>77%</td><td class='v'>+12%</td><td class='v'>40</td><td class='v'>27</td></tr><tr><td>ORCL</td><td class='v'>15.3</td><td class='v'>n/a</td><td class='v'>+17%</td><td class='v'>46</td><td class='v'>n/a</td></tr><tr><td>PANW</td><td class='v'>933.2</td><td class='v'>70%</td><td class='v'>+24%</td><td class='v'>51</td><td class='v'>9</td></tr><tr><td>PLTR</td><td class='v'>124.4</td><td class='v'>82%</td><td class='v'>+56%</td><td class='v'>50</td><td class='v'>8</td></tr><tr class="hl"><td>SNPS</td><td class='v'>71.2</td><td class='v'>77%</td><td class='v'>+15%</td><td class='v'>49</td><td class='v'>37</td></tr><tr><td>TWLO</td><td class='v'>23.7</td><td class='v'>49%</td><td class='v'>+14%</td><td class='v'>57</td><td class='v'>n/a</td></tr><tr><td>VRSN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr><td>XYZ</td><td class='v'>104.0</td><td class='v'>43%</td><td class='v'>+0%</td><td class='v'>44</td><td class='v'>26</td></tr><tr><td>ZS</td><td class='v'>n/a</td><td class='v'>77%</td><td class='v'>+25%</td><td class='v'>31</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Software - Infrastructure name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$7.1B</div><div class="mut">+15.1% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">77%</div><div class="mut">Operating 13%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.3B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">5%</div><div class="mut">Debt is 9.99 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="SNPS-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>71.2</td><td class='mut'>Sector peer median 42.3</td></tr>
+<tr><td>Value Score</td><td class='v'>37 of 100</td><td class='mut'>Sector-relative price: P/E 71.2 · price/sales 8.3 · FCF yield 2.9%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 10.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-24%</td><td class="mut">Price vs 200-day average: -8%</td></tr>
+</table>
+<p>At 71.2x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$475</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.4%;background:#f85149"></div><div class="rrpct" style="left:calc(18.4% + 8px);color:#f85149">+17%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$600</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:23.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(33.8% + 8px);color:#58a6ff">+48%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$700</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:36.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(46.1% + 8px);color:#3fb950">+72%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $406</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$475 (+17%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$600 (+48%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$700 (+72%)</td></tr>
+</table>
+<p class="mut">31 analysts: 9 strong buy · 20 buy · 2 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 38% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: December 08, 2026</b> (yfinance). Consensus expects about $4.13 of EPS on $2.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 18 sessions old. RSI is 40; volume ran 1.3x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 24% from its high and 3% in three months.</li><li><b>Customer concentration.</b> Its largest customer was 13% of revenue in fiscal 2024; the loss or pause of that relationship is a real revenue event.</li><li><b>Still priced for greatness on sales.</b> At 8.3x revenue, a merely good year can compress the multiple further.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +48% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>SNPS: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $406.45, against a base target of $600 (+48%), a bear target of $475 (+17%) and a bull target of $700.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

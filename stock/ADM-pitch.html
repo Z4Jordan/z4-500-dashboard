@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADM pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ADM.html">Overview</a> · <a href="ADM-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ADM <span style="color:#8b949e;font-size:20px">Archer Daniels Midland</span></h1>
+<div><span class="big">$66.02</span> <span style="color:#f85149">-1.8% today</span>
+<span class="mut">· Consumer Staples · Farm Products · Chicago, IL</span></div>
+<p>Archer-Daniels-Midland Company provides human and animal nutrition ingredients and solutions in the United States, Switzerland, the Cayman Islands, Brazil, Mexico, Canada, the United Kingdom, Germany, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$76</b> (+14%) · Bear $60 (-9%) · Bull $95 (+44%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Free cash flow $4.2B, positive 5 of 5 years</div><div class="vwhy">▸ P/E 13 against peers at 17</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>50 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>87 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.4 of 5 · 1 of 15 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,248 11,250 14,256 17,255 21,254 24,244 27,244 30,243 33,256 36,252 40,254 43,254 46,256 49,259 52,257 55,256 59,254 62,255 65,259 68,250 71,246 74,241 78,253 81,237 84,233 87,231 90,224 93,217 97,206 100,214 103,210 106,199 109,203 112,200 116,201 119,196 122,201 125,204 128,202 131,197 135,201 138,201 141,212 144,207 147,201 150,194 154,190 157,189 160,189 163,191 166,197 169,190 172,195 176,196 179,194 182,198 185,198 188,189 191,185 195,195 198,199 201,203 204,198 207,195 210,186 214,178 217,168 220,171 223,179 226,171 229,178 233,191 236,205 239,195 242,174 245,173 248,169 252,170 255,173 258,167 261,169 264,161 267,163 271,170 274,173 277,181 280,185 283,184 286,190 290,201 293,191 296,200 299,192 302,184 305,186 309,183 312,187 315,180 318,167 321,158 324,156 327,154 331,146 334,129 337,136 340,139 343,138 346,125 350,120 353,108 356,116 359,122 362,119 365,128 369,136 372,138 375,136 378,133 381,124 384,121 388,123 391,106 394,107 397,97 400,102 403,116 407,120 410,121 413,114 416,128 419,120 422,126 426,133 429,142 432,150 435,143 438,146 441,150 445,142 448,140 451,140 454,143 457,141 460,140 464,134 467,132 470,120 473,127 476,119 479,109 483,108 486,108 489,104 492,87 495,88 498,85 501,78 505,84 508,87 511,103 514,103 517,119 520,118 524,126 527,133 530,122 533,136 536,136 539,141 543,119 546,119 549,123 552,120 555,119 558,114 562,107 565,114 568,108 571,117 574,129 577,123 581,118 584,124 587,109 590,111 593,91 596,87 600,92 603,91 606,92 609,80 612,77 615,79 619,80 622,79 625,89 628,70 631,88 634,98 638,105 641,106 644,107 647,112 650,116 653,122 656,122 660,121 663,116 666,104 669,105 672,110 675,104 679,119 682,116 685,99 688,97 691,101 694,103 698,115 701,116 704,122 707,119 710,118 713,124 717,129 720,135 723,141 726,137 729,143 732,174 736,173 739,175 742,178 745,179 748,182 751,172 755,172 758,160 761,174 764,181 767,188 770,192 774,193 777,190 780,205 783,194 786,187 789,192 793,187 796,191 799,191 802,198" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="234" x2="802" y2="234" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="238" fill="#f85149" font-size="13" font-weight="700">Bear $60</text><line x1="8" y1="142" x2="802" y2="142" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="146" fill="#e6edf3" font-size="13" font-weight="700">Base $76</text><line x1="8" y1="25" x2="802" y2="25" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="29" fill="#3fb950" font-size="13" font-weight="700">Bull $95</text><circle cx="802" cy="198" r="4.5" fill="#e6edf3"/><text x="796" y="186" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $66</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Archer Daniels Midland grew revenue +2.4% last year to $25.0B at a 20% gross margin, and turned $4.2B of it into free cash flow. The stock is 24% below its 52-week high and its trend is tangled around its long averages. Analysts are lukewarm, with median target +14% away. Quality and price agree for once: the business grades 50 of 100 and its price, against sector peers, grades 87.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The growth is funded by the business itself: $4.2B of free cash flow last year, positive in each of the last five.</li><li>On trailing earnings the stock is cheaper than its own peer group (12.8x against a 16.7x median), unusual for the fastest grower in the set.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:85%"></i></div><b>85</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:38%"></i></div><b>38</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Archer-Daniels-Midland Company provides human and animal nutrition ingredients and solutions in the United States, Switzerland, the Cayman Islands, Brazil, Mexico, Canada, the United Kingdom, Germany, and internationally. It operates in three segments: Ag Services and Oilseeds; Carbohydrate Solutions; and Nutrition.</p>
+<p class="mut">Chicago, IL, United States · 40,798 employees · adm.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="37" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$64.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="110" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$85.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="96" width="47" height="34" rx="3" fill="#58a6ff"/><text x="183" y="91" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$27.6B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="99" width="47" height="31" rx="3" fill="#58a6ff"/><text x="257" y="94" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$25.7B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="100" width="47" height="30" rx="3" fill="#58a6ff"/><text x="330" y="95" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$24.4B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="100" width="47" height="30" rx="3" fill="#58a6ff"/><text x="403" y="95" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$25.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 33 Consumer Staples names on this board: 66% in golden trends, median 3-month return +8.8%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>ADM</td><td class='v'>12.8</td><td class='v'>20%</td><td class='v'>+2%</td><td class='v'>50</td><td class='v'>87</td></tr><tr><td>BG</td><td class='v'>16.7</td><td class='v'>20%</td><td class='v'>+9%</td><td class='v'>42</td><td class='v'>n/a</td></tr><tr><td>TSN</td><td class='v'>49.6</td><td class='v'>6%</td><td class='v'>+4%</td><td class='v'>36</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Farm Products name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$25.0B</div><div class="mut">+2.4% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">20%</div><div class="mut"></div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$4.2B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">5%</div><div class="mut">Debt is 1.81 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ADM-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>12.8</td><td class='mut'>Sector peer median 16.7</td></tr>
+<tr><td>Value Score</td><td class='v'>87 of 100</td><td class='mut'>Sector-relative price: P/E 12.8 · price/sales 1.3 · FCF yield 15.0%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 1.8 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-24%</td><td class="mut">Price vs 200-day average: -13%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 12.8x, against a peer median of 16.7x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$60</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:5.4%;width:4.6%;background:#f85149"></div><div class="rrpct" style="left:calc(5.4% - 8px);transform:translateX(-100%);color:#f85149">-9%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$76</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:7.2%;background:#58a6ff"></div><div class="rrpct" style="left:calc(17.2% + 8px);color:#58a6ff">+14%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$95</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:21.9%;background:#3fb950"></div><div class="rrpct" style="left:calc(31.9% + 8px);color:#3fb950">+44%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $66</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$60 (-9%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$76 (+14%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$95 (+44%)</td></tr>
+</table>
+<p class="mut">15 analysts: 1 strong buy · 4 buy · 10 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 45% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 02, 2027</b> (yfinance). Consensus expects about $1.37 of EPS on $21.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 4 sessions. RSI is 35; volume ran 1.1x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 24% from its high and 21% in three months.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ADM: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $66.02, against a base target of $76 (+14%), a bear target of $60 (-9%) and a bull target of $95.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

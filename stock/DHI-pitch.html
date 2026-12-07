@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DHI pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="DHI.html">Overview</a> · <a href="DHI-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>DHI <span style="color:#8b949e;font-size:20px">D. R. Horton</span></h1>
+<div><span class="big">$149.62</span> <span style="color:#3fb950">+1.7% today</span>
+<span class="mut">· Consumer Discretionary · Residential Construction · Arlington, TX</span></div>
+<p>D.R.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$148</b> (-1%) · Bear $114 (-24%) · Bull $186 (+24%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Z4 Score 36 of 100: below the middle of this board</div><div class="vwhy">▸ Value Score 80 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>36 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>80 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.3 of 5 · 3 of 27 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,113 11,120 14,140 17,150 21,131 24,131 27,127 30,127 33,131 36,141 40,143 43,156 46,162 49,165 52,158 55,159 59,160 62,162 65,166 68,161 71,159 74,165 78,181 81,161 84,124 87,117 90,113 93,118 97,113 100,129 103,137 106,122 109,129 112,146 116,147 119,152 122,147 125,146 128,151 131,148 135,135 138,121 141,120 144,126 147,135 150,107 154,102 157,100 160,90 163,94 166,91 169,102 172,101 176,101 179,102 182,122 185,118 188,113 191,132 195,138 198,138 201,147 204,155 207,154 210,161 214,169 217,181 220,176 223,171 226,171 229,187 233,184 236,200 239,182 242,183 245,185 248,191 252,196 255,202 258,187 261,184 264,179 267,173 271,187 274,169 277,166 280,170 283,164 286,161 290,165 293,167 296,147 299,136 302,107 305,111 309,101 312,115 315,116 318,126 321,141 324,134 327,146 331,167 334,157 337,149 340,158 343,152 346,161 350,166 353,174 356,179 359,191 362,185 365,194 369,171 372,163 375,165 378,159 381,152 384,155 388,154 391,154 394,151 397,162 400,156 403,159 407,163 410,141 413,155 416,131 419,132 422,128 426,124 429,137 432,120 435,126 438,125 441,92 445,91 448,93 451,99 454,104 457,122 460,117 464,123 467,126 470,149 473,146 476,140 479,148 483,145 486,140 489,131 492,147 495,161 498,165 501,169 505,170 508,155 511,152 514,141 517,154 520,159 524,167 527,155 530,144 533,140 536,156 539,140 543,154 546,141 549,157 552,144 555,147 558,149 562,157 565,137 568,152 571,149 574,147 577,141 581,146 584,158 587,152 590,161 593,171 596,168 600,161 603,166 606,180 609,179 612,190 615,182 619,177 622,175 625,181 628,174 631,182 634,178 638,162 641,175 644,174 647,170 650,177 653,177 656,186 660,185 663,191 666,197 669,186 672,197 675,189 679,192 682,194 685,190 688,196 691,177 694,177 698,190 701,175 704,179 707,151 710,151 713,154 717,153 720,166 723,154 726,156 729,134 732,159 736,121 739,119 742,136 745,125 748,144 751,151 755,159 758,156 761,159 764,162 767,160 770,165 774,156 777,151 780,135 783,120 786,120 789,136 793,148 796,149 799,151 802,143" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="257" x2="802" y2="257" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="261" fill="#f85149" font-size="13" font-weight="700">Bear $114</text><line x1="8" y1="146" x2="802" y2="146" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="150" fill="#e6edf3" font-size="13" font-weight="700">Base $148</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $186</text><circle cx="802" cy="143" r="4.5" fill="#e6edf3"/><text x="796" y="131" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $150</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>D. R. Horton grew revenue -3.5% last year to $33.0B, and turned $3.3B of it into free cash flow. The stock is 10% below its 52-week high and its trend is tangled around its long averages. Analysts are lukewarm, with median target -1% away. Quality is not the question here; price is. The business grades 36 of 100 while the price, against its sector, grades 80: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 36 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 80 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:30%"></i></div><b>30</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:8%"></i></div><b>8</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:20%"></i></div><b>20</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>D.R. Horton, Inc. operates as a homebuilding company in East, North, Southeast, South Central, Southwest, and Northwest regions in the United States. It engages in the acquisition and development of land; and construction and sale of residential homes in 128 markets across 38 states under the names of D.R. Horton. The company also constructs and sells single-family detached homes; and attached homes, such as townhomes and duplexes.</p>
+<p class="mut">Arlington, TX, United States · 14,030 employees · drhorton.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="37" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$27.8B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="110" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$33.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="30" width="47" height="100" rx="3" fill="#58a6ff"/><text x="183" y="25" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$35.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="257" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$36.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="330" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$34.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="403" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$33.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 44 Consumer Discretionary names on this board: 48% in golden trends, median 3-month return +4.8%, median RSI 52.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>DHI</td><td class='v'>14.8</td><td class='v'>n/a</td><td class='v'>-4%</td><td class='v'>36</td><td class='v'>80</td></tr><tr><td>LEN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-4%</td><td class='v'>28</td><td class='v'>n/a</td></tr><tr><td>NVR</td><td class='v'>15.7</td><td class='v'>n/a</td><td class='v'>-2%</td><td class='v'>38</td><td class='v'>77</td></tr><tr><td>PHM</td><td class='v'>13.7</td><td class='v'>n/a</td><td class='v'>-4%</td><td class='v'>49</td><td class='v'>77</td></tr></table>
+<p class="mut">Peers are every Residential Construction name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$33.0B</div><div class="mut">-3.5% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$3.3B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">13%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">1.20%</div><div class="mut">Payout 15% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="DHI-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>14.8</td><td class='mut'>Sector peer median 14.8</td></tr>
+<tr><td>Value Score</td><td class='v'>80 of 100</td><td class='mut'>Sector-relative price: P/E 14.8 · price/sales 1.3 · FCF yield 7.9%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-10%</td><td class="mut">Price vs 200-day average: 3%</td></tr>
+</table>
+<p>At 14.8x trailing earnings against a peer median of 14.8x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$114</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-1.9%;width:11.9%;background:#f85149"></div><div class="rrpct" style="left:calc(-1.9% - 8px);transform:translateX(-100%);color:#f85149">-24%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$148</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.6%;width:0.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(9.6% - 8px);transform:translateX(-100%);color:#58a6ff">-1%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$186</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:12.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(22.2% + 8px);color:#3fb950">+24%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $150</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$114 (-24%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$148 (-1%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$186 (+24%)</td></tr>
+</table>
+<p class="mut">27 analysts: 3 strong buy · 5 buy · 16 hold · 3 sell · 0 strong sell (Finnhub, monthly). Targets span 49% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 19, 2027</b> (yfinance). Consensus expects about $1.30 of EPS on $6.1B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 62 sessions. RSI is 53; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Growth has stalled.</b> Revenue grew -3.5% last year; at this price, the story needs growth the filing does not currently show.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>DHI: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $149.62, against a base target of $148 (-1%), a bear target of $114 (-24%) and a bull target of $186.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($114), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

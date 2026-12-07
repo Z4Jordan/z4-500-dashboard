@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSA pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="PSA.html">Overview</a> · <a href="PSA-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>PSA <span style="color:#8b949e;font-size:20px">Public Storage</span></h1>
+<div><span class="big">$338.20</span> <span style="color:#3fb950">+1.0% today</span>
+<span class="mut">· Real Estate · REIT - Industrial · Frisco, TX</span></div>
+<p>Public Storage is a REIT that primarily acquires, develops, owns, and operates self-storage facilities.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$347</b> (+3%) · Bear $285 (-16%) · Bull $392 (+16%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Nothing is broken: the trend is intact</div><div class="vwhy">▸ Z4 Score 53 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>53 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.5 of 5 · 3 of 26 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,232 11,239 14,243 17,250 21,246 24,236 27,234 30,234 33,241 36,242 40,251 43,255 46,251 49,254 52,250 55,252 59,254 62,251 65,254 68,256 71,252 74,237 78,244 81,236 84,225 87,223 90,222 93,210 97,201 100,200 103,214 106,208 109,211 112,218 116,224 119,225 122,231 125,226 128,228 131,235 135,222 138,208 141,217 144,211 147,208 150,202 154,200 157,202 160,190 163,187 166,192 169,193 172,182 176,182 179,184 182,191 185,184 188,179 191,173 195,181 198,173 201,179 204,177 207,180 210,181 214,190 217,194 220,194 223,202 226,207 229,221 233,221 236,240 239,231 242,236 245,237 248,236 252,240 255,241 258,232 261,223 264,217 267,216 271,218 274,201 277,196 280,193 283,191 286,179 290,186 293,183 296,171 299,166 302,172 305,178 309,168 312,172 315,177 318,190 321,195 324,182 327,183 331,193 334,187 337,171 340,171 343,168 346,167 350,167 353,180 356,181 359,197 362,192 365,189 369,181 372,177 375,177 378,178 381,175 384,171 388,180 391,192 394,187 397,182 400,175 403,170 407,168 410,149 413,147 416,146 419,144 422,147 426,149 429,161 432,152 435,148 438,147 441,152 445,148 448,142 451,142 454,152 457,144 460,133 464,142 467,135 470,148 473,150 476,148 479,146 483,151 486,157 489,142 492,152 495,156 498,165 501,162 505,157 508,145 511,142 514,132 517,134 520,153 524,142 527,139 530,138 533,137 536,138 539,135 543,140 546,141 549,143 552,135 555,139 558,142 562,144 565,141 568,144 571,145 574,141 577,145 581,153 584,163 587,159 590,170 593,176 596,179 600,172 603,178 606,178 609,190 612,190 615,187 619,188 622,181 625,185 628,175 631,182 634,181 638,193 641,198 644,201 647,196 650,201 653,199 656,204 660,202 663,202 666,206 669,199 672,205 675,200 679,192 682,194 685,195 688,194 691,184 694,179 698,183 701,173 704,179 707,161 710,160 713,165 717,156 720,160 723,148 726,136 729,122 732,122 736,107 739,110 742,115 745,114 748,118 751,118 755,122 758,123 761,121 764,127 767,126 770,133 774,135 777,127 780,124 783,114 786,114 789,122 793,130 796,121 799,119 802,114" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="200" x2="802" y2="200" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="204" fill="#f85149" font-size="13" font-weight="700">Bear $285</text><line x1="8" y1="100" x2="802" y2="100" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="104" fill="#e6edf3" font-size="13" font-weight="700">Base $347</text><line x1="8" y1="27" x2="802" y2="27" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="31" fill="#3fb950" font-size="13" font-weight="700">Bull $392</text><circle cx="802" cy="114" r="4.5" fill="#e6edf3"/><text x="796" y="102" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $338</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Public Storage grew revenue +2.7% last year to $4.8B. The stock sits close to its 52-week high and its trend is intact, +11% versus its 200-day average. Analysts are lukewarm, with median target +3% away. Quality is not the question here; a signal is. The business grades 53 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The stock trades +11% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li><li>The long-horizon grade is 53 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:57%"></i></div><b>57</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:21%"></i></div><b>21</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:66%"></i></div><b>66</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Public Storage is a REIT that primarily acquires, develops, owns, and operates self-storage facilities.</p>
+<p class="mut">Frisco, TX, United States · 5,770 employees · publicstorage.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="67" width="47" height="63" rx="3" fill="#58a6ff"/><text x="37" y="62" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.9B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="57" width="47" height="73" rx="3" fill="#58a6ff"/><text x="110" y="52" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="183" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="33" width="47" height="97" rx="3" fill="#58a6ff"/><text x="257" y="28" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="29" width="47" height="101" rx="3" fill="#58a6ff"/><text x="330" y="24" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.8B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 25 Real Estate names on this board: 40% in golden trends, median 3-month return +1.1%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>EXR</td><td class='v'>32.9</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>56</td><td class='v'>45</td></tr><tr><td>PLD</td><td class='v'>32.2</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>54</td><td class='v'>n/a</td></tr><tr class="hl"><td>PSA</td><td class='v'>35.5</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>53</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every REIT - Industrial name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.8B</div><div class="mut">+2.7% year over year</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">19%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+4.9%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="PSA-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>35.5</td><td class='mut'>Sector peer median 32.9</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-1%</td><td class="mut">Price vs 200-day average: 11%</td></tr>
+</table>
+<p>At 35.5x trailing earnings against a peer median of 32.9x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$285</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:2.1%;width:7.9%;background:#f85149"></div><div class="rrpct" style="left:calc(2.1% - 8px);transform:translateX(-100%);color:#f85149">-16%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$347</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:1.3%;background:#58a6ff"></div><div class="rrpct" style="left:calc(11.3% + 8px);color:#58a6ff">+3%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$392</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(18.0% + 8px);color:#3fb950">+16%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $338</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$285 (-16%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$347 (+3%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$392 (+16%)</td></tr>
+</table>
+<p class="mut">26 analysts: 3 strong buy · 6 buy · 17 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 31% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 11, 2027</b> (yfinance). Consensus expects about $2.03 of EPS on $1.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 19 sessions old. RSI is 62; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Still priced for greatness on sales.</b> At 12.4x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>PSA: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $338.20, against a base target of $347 (+3%), a bear target of $285 (-16%) and a bull target of $392.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($285), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

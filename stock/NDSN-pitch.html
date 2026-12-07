@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NDSN pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="NDSN.html">Overview</a> · <a href="NDSN-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>NDSN <span style="color:#8b949e;font-size:20px">Nordson Corporation</span></h1>
+<div><span class="big">$336.23</span> <span style="color:#f85149">-0.7% today</span>
+<span class="mut">· Industrials · Specialty Industrial Machinery · Westlake, OH</span></div>
+<p>Nordson Corporation engineers, manufactures, and markets products and systems to dispense, apply, and control adhesives, coatings, polymers, sealants, biomaterials, medical components, and other fluids.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$360</b> (+7%) · Bear $282 (-16%) · Bull $375 (+12%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Nothing is broken: the trend is intact</div><div class="vwhy">▸ Z4 Score 66 of 100: above the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>66 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>31 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 3 of 14 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,249 11,249 14,256 17,257 21,253 24,256 27,254 30,250 33,253 36,249 40,248 43,245 46,240 49,242 52,240 55,239 59,241 62,239 65,245 68,244 71,236 74,226 78,225 81,221 84,212 87,210 90,206 93,203 97,195 100,195 103,204 106,193 109,192 112,196 116,196 119,193 122,195 125,190 128,191 131,187 135,185 138,173 141,178 144,166 147,164 150,157 154,159 157,159 160,153 163,155 166,151 169,160 172,166 176,168 179,159 182,165 185,162 188,161 191,163 195,170 198,169 201,180 204,193 207,196 210,194 214,192 217,202 220,202 223,200 226,196 229,202 233,201 236,208 239,199 242,198 245,195 248,205 252,212 255,219 258,203 261,201 264,208 267,207 271,204 274,189 277,187 280,188 283,184 286,182 290,189 293,186 296,178 299,176 302,176 305,182 309,175 312,177 315,175 318,178 321,180 324,167 327,176 331,180 334,176 337,170 340,174 343,175 346,178 350,179 353,182 356,180 359,189 362,186 365,194 369,187 372,170 375,165 378,168 381,167 384,168 388,169 391,179 394,168 397,166 400,170 403,176 407,177 410,165 413,183 416,172 419,168 422,161 426,160 429,164 432,154 435,155 438,162 441,154 445,140 448,145 451,144 454,145 457,154 460,163 464,158 467,170 470,173 473,169 476,169 479,169 483,169 486,167 489,158 492,165 495,171 498,163 501,161 505,160 508,154 511,152 514,143 517,156 520,155 524,151 527,143 530,132 533,130 536,133 539,131 543,134 546,129 549,130 552,132 555,134 558,132 562,141 565,132 568,92 571,96 574,93 577,94 581,92 584,98 587,108 590,113 593,125 596,121 600,120 603,118 606,121 609,125 612,134 615,123 619,133 622,131 625,132 628,127 631,128 634,123 638,115 641,112 644,109 647,105 650,96 653,99 656,101 660,100 663,92 666,91 669,91 672,102 675,103 679,101 682,97 685,97 688,100 691,100 694,110 698,108 701,103 704,96 707,116 710,116 713,111 717,107 720,104 723,99 726,110 729,102 732,96 736,97 739,129 742,130 745,108 748,106 751,99 755,103 758,106 761,110 764,115 767,110 770,119 774,135 777,110 780,114 783,112 786,107 789,106 793,90 796,92 799,84 802,88" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="175" x2="802" y2="175" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="179" fill="#f85149" font-size="13" font-weight="700">Bear $282</text><line x1="8" y1="50" x2="802" y2="50" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="54" fill="#e6edf3" font-size="13" font-weight="700">Base $360</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $375</text><circle cx="802" cy="88" r="4.5" fill="#e6edf3"/><text x="796" y="76" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $336</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Nordson Corporation grew revenue +3.8% last year to $2.8B, and turned $661M of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +12% versus its 200-day average. Analysts lean mildly positive (5 of 14 are holds), with median target +7% away. Quality is not the question here; price is. The business grades 66 of 100 while the price, against its sector, grades 31: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The stock trades +12% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li><li>The long-horizon grade is 66 of 100, above the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:96%"></i></div><b>96</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:53%"></i></div><b>53</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:60%"></i></div><b>60</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Nordson Corporation engineers, manufactures, and markets products and systems to dispense, apply, and control adhesives, coatings, polymers, sealants, biomaterials, medical components, and other fluids.</p>
+<p class="mut">Westlake, OH, United States · 8,200 employees · nordson.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="51" width="47" height="79" rx="3" fill="#58a6ff"/><text x="37" y="46" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="110" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="183" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.6B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="32" width="47" height="98" rx="3" fill="#58a6ff"/><text x="257" y="27" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.6B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="30" width="47" height="100" rx="3" fill="#58a6ff"/><text x="330" y="25" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.8B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AME</td><td class='v'>34.1</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>60</td><td class='v'>24</td></tr><tr><td>CMI</td><td class='v'>18.6</td><td class='v'>25%</td><td class='v'>-1%</td><td class='v'>57</td><td class='v'>79</td></tr><tr><td>DOV</td><td class='v'>24.6</td><td class='v'>40%</td><td class='v'>+4%</td><td class='v'>53</td><td class='v'>n/a</td></tr><tr><td>EMR</td><td class='v'>34.9</td><td class='v'>53%</td><td class='v'>+5%</td><td class='v'>62</td><td class='v'>37</td></tr><tr><td>ETN</td><td class='v'>34.3</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>61</td><td class='v'>29</td></tr><tr><td>GEV</td><td class='v'>20.7</td><td class='v'>20%</td><td class='v'>+9%</td><td class='v'>61</td><td class='v'>56</td></tr><tr><td>GNRC</td><td class='v'>45.0</td><td class='v'>38%</td><td class='v'>-2%</td><td class='v'>53</td><td class='v'>30</td></tr><tr><td>IEX</td><td class='v'>32.9</td><td class='v'>45%</td><td class='v'>+6%</td><td class='v'>68</td><td class='v'>38</td></tr><tr><td>IR</td><td class='v'>24.8</td><td class='v'>44%</td><td class='v'>+6%</td><td class='v'>48</td><td class='v'>48</td></tr><tr><td>ITW</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>54</td><td class='v'>42</td></tr><tr class="hl"><td>NDSN</td><td class='v'>34.1</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>66</td><td class='v'>31</td></tr><tr><td>OTIS</td><td class='v'>19.7</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>29</td><td class='v'>80</td></tr><tr><td>PH</td><td class='v'>32.7</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>61</td><td class='v'>32</td></tr><tr><td>ROK</td><td class='v'>32.1</td><td class='v'>50%</td><td class='v'>+8%</td><td class='v'>57</td><td class='v'>42</td></tr><tr><td>XYL</td><td class='v'>22.2</td><td class='v'>38%</td><td class='v'>+6%</td><td class='v'>42</td><td class='v'>68</td></tr></table>
+<p class="mut">Peers are every Specialty Industrial Machinery name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$2.8B</div><div class="mut">+3.8% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$661M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">16%</div><div class="mut">Debt is 3.02 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.96%</div><div class="mut">Payout 27% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="NDSN-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>34.1</td><td class='mut'>Sector peer median 32.1</td></tr>
+<tr><td>Value Score</td><td class='v'>31 of 100</td><td class='mut'>Sector-relative price: P/E 34.1 · price/sales 6.3 · FCF yield 3.5%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 3.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-1%</td><td class="mut">Price vs 200-day average: 12%</td></tr>
+</table>
+<p>At 34.1x trailing earnings against a peer median of 32.1x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$282</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.9%;width:8.1%;background:#f85149"></div><div class="rrpct" style="left:calc(1.9% - 8px);transform:translateX(-100%);color:#f85149">-16%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$360</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:3.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(13.5% + 8px);color:#58a6ff">+7%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$375</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.8%;background:#3fb950"></div><div class="rrpct" style="left:calc(15.8% + 8px);color:#3fb950">+12%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $336</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$282 (-16%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$360 (+7%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$375 (+12%)</td></tr>
+</table>
+<p class="mut">14 analysts: 3 strong buy · 6 buy · 5 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 27% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: December 15, 2026</b> (yfinance). Consensus expects about $3.46 of EPS on $829M of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 333 sessions old. RSI is 59; volume ran 1.1x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>NDSN: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $336.23, against a base target of $360 (+7%), a bear target of $282 (-16%) and a bull target of $375.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($282), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

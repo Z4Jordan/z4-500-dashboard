@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAL pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="DAL.html">Overview</a> · <a href="DAL-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>DAL <span style="color:#8b949e;font-size:20px">Delta Air Lines</span></h1>
+<div><span class="big">$83.38</span> <span style="color:#f85149">-0.7% today</span>
+<span class="mut">· Industrials · Airlines · Atlanta, GA</span></div>
+<p>Delta Air Lines, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$102</b> (+23%) · Bear $53 (-36%) · Bull $125 (+50%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ 7 of 30 analysts say Strong Buy</div><div class="vwhy">▸ Trend intact, +7% versus its 200-day average</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>60 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>95 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.2 of 5 · 7 of 30 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,219 11,220 14,219 17,219 21,210 24,208 27,211 30,206 33,206 36,211 40,210 43,207 46,203 49,208 52,207 55,207 59,212 62,212 65,212 68,213 71,204 74,203 78,205 81,206 84,202 87,207 90,212 93,215 97,206 100,209 103,219 106,214 109,214 112,217 116,218 119,223 122,224 125,222 128,224 131,213 135,209 138,207 141,211 144,192 147,193 150,195 154,205 157,212 160,213 163,207 166,206 169,219 172,212 176,221 179,213 182,212 185,208 188,224 191,229 195,228 198,230 201,238 204,246 207,241 210,245 214,246 217,250 220,247 223,240 226,227 229,230 233,226 236,231 239,226 242,221 245,216 248,220 252,227 255,232 258,221 261,217 264,220 267,220 271,224 274,216 277,217 280,217 283,219 286,204 290,203 293,210 296,204 299,205 302,209 305,215 309,215 312,215 315,215 318,219 321,222 324,216 327,213 331,214 334,207 337,198 340,199 343,198 346,205 350,207 353,206 356,204 359,208 362,208 365,216 369,195 372,190 375,188 378,177 381,169 384,167 388,167 391,170 394,175 397,179 400,177 403,177 407,181 410,171 413,187 416,169 419,165 422,162 426,165 429,168 432,161 435,156 438,153 441,140 445,135 448,133 451,131 454,130 457,132 460,133 464,136 467,146 470,151 473,144 476,150 479,154 483,156 486,155 489,152 492,161 495,159 498,159 501,163 505,168 508,158 511,152 514,143 517,154 520,146 524,150 527,136 530,132 533,131 536,134 539,137 543,144 546,140 549,141 552,137 555,143 558,149 562,156 565,164 568,171 571,167 574,166 577,163 581,164 584,171 587,174 590,181 593,187 596,181 600,179 603,174 606,178 609,179 612,181 615,175 619,175 622,178 625,182 628,177 631,176 634,166 638,162 641,169 644,165 647,158 650,161 653,158 656,163 660,161 663,161 666,164 669,162 672,165 675,168 679,167 682,174 685,176 688,186 691,180 694,190 698,192 701,185 704,182 707,176 710,185 713,177 717,169 720,173 723,168 726,173 729,162 732,163 736,143 739,156 742,150 745,134 748,133 751,136 755,152 758,153 761,152 764,159 767,158 770,163 774,174 777,159 780,159 783,164 786,158 789,161 793,163 796,165 799,160 802,163" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="265" x2="802" y2="265" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="269" fill="#f85149" font-size="13" font-weight="700">Bear $53</text><line x1="8" y1="99" x2="802" y2="99" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="103" fill="#e6edf3" font-size="13" font-weight="700">Base $102</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $125</text><circle cx="802" cy="163" r="4.5" fill="#e6edf3"/><text x="796" y="151" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $83</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Delta Air Lines grew revenue +2.8% last year to $63.4B, and turned $3.8B of it into free cash flow. The stock is 11% below its 52-week high and its trend is intact, +7% versus its 200-day average. Analysts remain firmly behind it: 7 of 30 strong buys, median target +23% away. Quality and price agree for once: the business grades 60 of 100 and its price, against sector peers, grades 95.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The street is aligned with the call: 7 of 30 analysts rate it Strong Buy and the median target is +23% away.</li><li>The chart is not fighting the call: the trend is golden and the price holds +7% over its 200-day average.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:92%"></i></div><b>92</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:68%"></i></div><b>68</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:39%"></i></div><b>39</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery. Its domestic network centered on core hubs in Atlanta, Detroit, Minneapolis-St.</p>
+<p class="mut">Atlanta, GA, United States · 100,000 employees · delta.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="102" width="47" height="28" rx="3" fill="#58a6ff"/><text x="37" y="97" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="81" width="47" height="49" rx="3" fill="#58a6ff"/><text x="110" y="76" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$29.9B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="47" width="47" height="83" rx="3" fill="#58a6ff"/><text x="183" y="42" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$50.6B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="257" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$58.0B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="29" width="47" height="101" rx="3" fill="#58a6ff"/><text x="330" y="24" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$61.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$63.4B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>DAL</td><td class='v'>16.7</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>60</td><td class='v'>95</td></tr><tr><td>LUV</td><td class='v'>23.3</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>UAL</td><td class='v'>9.8</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>44</td><td class='v'>98</td></tr></table>
+<p class="mut">Peers are every Airlines name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$63.4B</div><div class="mut">+2.8% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$3.8B</div><div class="mut">Positive 4 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">24%</div><div class="mut">Debt is 3.46 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.81%</div><div class="mut">Payout 11% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="DAL-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>16.7</td><td class='mut'>Sector peer median 16.7</td></tr>
+<tr><td>Value Score</td><td class='v'>95 of 100</td><td class='mut'>Sector-relative price: P/E 16.7 · price/sales 0.8 · FCF yield 7.2%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 4 of the last 5 years, debt 3.5 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-11%</td><td class="mut">Price vs 200-day average: 7%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 16.7x, against a peer median of 16.7x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$53</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-8.2%;width:18.2%;background:#f85149"></div><div class="rrpct" style="left:calc(-8.2% - 8px);transform:translateX(-100%);color:#f85149">-36%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$102</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:11.3%;background:#58a6ff"></div><div class="rrpct" style="left:calc(21.3% + 8px);color:#58a6ff">+23%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$125</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:25.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(35.0% + 8px);color:#3fb950">+50%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $83</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$53 (-36%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$102 (+23%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$125 (+50%)</td></tr>
+</table>
+<p class="mut">30 analysts: 7 strong buy · 21 buy · 2 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 71% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 13, 2027</b> (yfinance). Consensus expects about $1.44 of EPS on $19.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 318 sessions old. RSI is 49; volume ran 0.5x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>DAL: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $83.38, against a base target of $102 (+23%), a bear target of $53 (-36%) and a bull target of $125.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

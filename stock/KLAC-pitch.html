@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KLAC pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="KLAC.html">Overview</a> · <a href="KLAC-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>KLAC <span style="color:#8b949e;font-size:20px">KLA Corporation</span></h1>
+<div><span class="big">$145.65</span> <span style="color:#f85149">-5.6% today</span>
+<span class="mut">· Information Technology · Semiconductor Equipment & Materials · Milpitas, CA</span></div>
+<p>KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$220</b> (+51%) · Bear $145 (-0%) · Bull $275 (+89%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Bear case 0% away; base case +51%</div><div class="vwhy">▸ Free cash flow $3.8B, positive 5 of 5 years</div><div class="vwhy">▸ 10 of 33 analysts say Strong Buy</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>75 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>35 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 10 of 33 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,261 11,260 14,259 17,259 21,257 24,256 27,263 30,259 33,259 36,266 40,259 43,256 46,253 49,253 52,252 55,252 59,254 62,256 65,260 68,252 71,242 74,236 78,241 81,246 84,236 87,232 90,230 93,231 97,217 100,214 103,224 106,220 109,223 112,221 116,217 119,207 122,206 125,198 128,232 131,234 135,242 138,248 141,245 144,230 147,231 150,232 154,225 157,229 160,227 163,226 166,225 169,226 172,223 176,224 179,222 182,216 185,219 188,219 191,218 195,230 198,226 201,232 204,243 207,232 210,229 214,227 217,234 220,233 223,231 226,225 229,225 233,221 236,223 239,221 242,214 245,217 248,229 252,230 255,238 258,226 261,220 264,220 267,217 271,216 274,200 277,192 280,191 283,187 286,183 290,190 293,191 296,184 299,182 302,185 305,181 309,181 312,165 315,170 318,182 321,181 324,189 327,193 331,194 334,192 337,181 340,188 343,174 346,177 350,181 353,176 356,171 359,182 362,188 365,190 369,179 372,177 375,171 378,155 381,162 384,166 388,167 391,164 394,150 397,140 400,139 403,166 407,142 410,138 413,138 416,102 419,84 422,82 426,107 429,105 432,78 435,65 438,97 441,103 445,79 448,92 451,53 454,22 457,69 460,109 464,112 467,134 470,128 473,117 476,115 479,127 483,116 486,124 489,131 492,139 495,146 498,133 501,137 505,131 508,142 511,152 514,168 517,196 520,182 524,179 527,179 530,162 533,166 536,165 539,159 543,166 546,156 549,145 552,144 555,151 558,148 562,163 565,173 568,175 571,177 574,180 577,178 581,177 584,177 587,188 590,188 593,194 596,193 600,192 603,175 606,170 609,178 612,186 615,181 619,197 622,198 625,199 628,197 631,186 634,177 638,171 641,172 644,173 647,172 650,170 653,160 656,163 660,155 663,147 666,147 669,159 672,160 675,160 679,162 682,169 685,177 688,184 691,190 694,201 698,200 701,206 704,204 707,225 710,228 713,223 717,217 720,210 723,199 726,211 729,218 732,214 736,222 739,249 742,237 745,220 748,218 751,207 755,212 758,219 761,230 764,229 767,228 770,233 774,252 777,227 780,243 783,243 786,234 789,227 793,218 796,226 799,216 802,227" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="228" x2="802" y2="228" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="232" fill="#f85149" font-size="13" font-weight="700">Bear $145</text><line x1="8" y1="129" x2="802" y2="129" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="133" fill="#e6edf3" font-size="13" font-weight="700">Base $220</text><line x1="8" y1="56" x2="802" y2="56" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="60" fill="#3fb950" font-size="13" font-weight="700">Bull $275</text><circle cx="802" cy="227" r="4.5" fill="#e6edf3"/><text x="796" y="215" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $146</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>KLA Corporation grew revenue +11.7% last year to $13.6B, and turned $3.8B of it into free cash flow. The stock is 52% below its 52-week high and its trend has turned down (death cross, 28 sessions old). Analysts remain firmly behind it: 10 of 33 strong buys, median target +51% away. The target range is the tell: the street's bear case sits 0% under the price while its base case sits +51% over it. The downside looks priced; the upside does not.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The analysts' own range is lopsided: their lowest target sits 0% under the price while their median sits +51% over it. The bad outcome looks priced in; the good one does not.</li><li>The growth is funded by the business itself: $3.8B of free cash flow last year, positive in each of the last five.</li><li>The street is aligned with the call: 10 of 33 analysts rate it Strong Buy and the median target is +51% away.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:75%"></i></div><b>75</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:79%"></i></div><b>79</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:66%"></i></div><b>66</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:78%"></i></div><b>78</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards. It operates through three segments: Semiconductor Process Control; Specialty Semiconductor Process; and PCB and Component Inspection.</p>
+<p class="mut">Milpitas, CA, United States · 17,000 employees · kla.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, its largest customer was 19% of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="77" width="47" height="53" rx="3" fill="#58a6ff"/><text x="37" y="72" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.9B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="60" width="47" height="70" rx="3" fill="#58a6ff"/><text x="110" y="55" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="50" width="47" height="80" rx="3" fill="#58a6ff"/><text x="183" y="45" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$10.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="55" width="47" height="75" rx="3" fill="#58a6ff"/><text x="257" y="50" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="330" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.2B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.6B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AMAT</td><td class='v'>27.8</td><td class='v'>49%</td><td class='v'>+4%</td><td class='v'>76</td><td class='v'>46</td></tr><tr><td>ASML</td><td class='v'>n/a</td><td class='v'>53%</td><td class='v'>+16%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr class="hl"><td>KLAC</td><td class='v'>36.5</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>75</td><td class='v'>35</td></tr><tr><td>LRCX</td><td class='v'>29.3</td><td class='v'>50%</td><td class='v'>+26%</td><td class='v'>76</td><td class='v'>44</td></tr><tr><td>Q</td><td class='v'>43.6</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>54</td><td class='v'>55</td></tr><tr><td>TER</td><td class='v'>27.1</td><td class='v'>58%</td><td class='v'>+13%</td><td class='v'>67</td><td class='v'>44</td></tr></table>
+<p class="mut">Peers are every Semiconductor Equipment & Materials name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$13.6B</div><div class="mut">+11.7% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$3.8B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">76%</div><div class="mut">Debt is 1.56 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.56%</div><div class="mut">Payout 28% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="KLAC-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>36.5</td><td class='mut'>Sector peer median 29.3</td></tr>
+<tr><td>Value Score</td><td class='v'>35 of 100</td><td class='mut'>Sector-relative price: P/E 36.5 · price/sales 13.1 · FCF yield 2.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 1.6 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-52%</td><td class="mut">Price vs 200-day average: -20%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 36.5x, against a peer median of 29.3x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$145</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.8%;width:0.2%;background:#f85149"></div><div class="rrpct" style="left:calc(9.8% - 8px);transform:translateX(-100%);color:#f85149">-0%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$220</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:25.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(35.5% + 8px);color:#58a6ff">+51%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$275</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:44.4%;background:#3fb950"></div><div class="rrpct" style="left:calc(54.4% + 8px);color:#3fb950">+89%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $146</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$145 (-0%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$220 (+51%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$275 (+89%)</td></tr>
+</table>
+<p class="mut">33 analysts: 10 strong buy · 14 buy · 8 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 60% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 28, 2027</b> (yfinance). Consensus expects about $1.45 of EPS on $4.7B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 28 sessions ago. RSI is 48; volume ran 1.0x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 52% from its high and 21% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 95% annualized (93th percentile of this board), beta 2.9: position size matters more than usual.</li><li><b>Customer concentration.</b> Its largest customer was 19% of revenue in fiscal 2026; the loss or pause of that relationship is a real revenue event.</li><li><b>Still priced for greatness on sales.</b> At 13.1x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>KLAC: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $145.65, against a base target of $220 (+51%), a bear target of $145 (-0%) and a bull target of $275.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A close back above the 200-day average ($181) retires the falling-knife question entirely.</li><li>A break under the bear target ($145) with analysts cutting targets breaks the asymmetry this call rests on.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

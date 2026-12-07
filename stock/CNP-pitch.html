@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNP pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="CNP.html">Overview</a> · <a href="CNP-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>CNP <span style="color:#8b949e;font-size:20px">CenterPoint Energy</span></h1>
+<div><span class="big">$41.88</span> <span style="color:#3fb950">+0.2% today</span>
+<span class="mut">· Utilities · Utilities - Regulated Electric · Houston, TX</span></div>
+<p>CenterPoint Energy, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$44</b> (+5%) · Bear $39 (-7%) · Bull $50 (+19%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Business pillar 23 of 100, the model's lowest tier</div><div class="vwhy">▸ Z4 Score 35 of 100: below the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>35 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 4 of 26 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,228 11,230 14,235 17,238 21,245 24,247 27,239 30,234 33,236 36,232 40,233 43,243 46,240 49,237 52,234 55,232 59,230 62,227 65,231 68,225 71,235 74,233 78,241 81,237 84,238 87,239 90,227 93,220 97,216 100,210 103,216 106,213 109,223 112,225 116,214 119,208 122,209 125,212 128,210 131,215 135,202 138,200 141,202 144,205 147,201 150,190 154,189 157,179 160,166 163,164 166,175 169,160 172,154 176,156 179,158 182,152 185,154 188,147 191,149 195,148 198,138 201,148 204,145 207,147 210,152 214,155 217,148 220,139 223,136 226,144 229,151 233,151 236,170 239,174 242,172 245,169 248,165 252,164 255,155 258,152 261,151 264,143 267,145 271,145 274,144 277,137 280,148 283,159 286,156 290,163 293,151 296,154 299,159 302,166 305,168 309,152 312,163 315,156 318,153 321,157 324,144 327,149 331,149 334,146 337,165 340,166 343,175 346,166 350,168 353,168 356,162 359,178 362,175 365,162 369,166 372,159 375,153 378,152 381,150 384,163 388,162 391,178 394,171 397,174 400,169 403,156 407,169 410,161 413,155 416,158 419,152 422,150 426,145 429,157 432,154 435,149 438,143 441,137 445,131 448,118 451,122 454,134 457,139 460,125 464,135 467,127 470,134 473,146 476,142 479,133 483,139 486,155 489,145 492,149 495,151 498,155 501,140 505,131 508,126 511,135 514,133 517,152 520,164 524,166 527,168 530,173 533,188 536,188 539,188 543,198 546,196 549,190 552,191 555,185 558,188 562,190 565,192 568,191 571,214 574,209 577,212 581,201 584,206 587,207 590,201 593,203 596,202 600,195 603,200 606,193 609,198 612,209 615,209 619,216 622,227 625,221 628,218 631,223 634,227 638,229 641,240 644,245 647,245 650,249 653,243 656,246 660,239 663,230 666,231 669,218 672,218 675,220 679,217 682,210 685,205 688,200 691,198 694,186 698,202 701,191 704,189 707,175 710,178 713,175 717,163 720,169 723,159 726,156 729,152 732,154 736,178 739,195 742,184 745,182 748,175 751,179 755,180 758,176 761,184 764,198 767,197 770,205 774,205 777,195 780,187 783,184 786,188 789,186 793,176 796,168 799,162 802,161" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="207" x2="802" y2="207" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="211" fill="#f85149" font-size="13" font-weight="700">Bear $39</text><line x1="8" y1="126" x2="802" y2="126" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="130" fill="#e6edf3" font-size="13" font-weight="700">Base $44</text><line x1="8" y1="30" x2="802" y2="30" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="34" fill="#3fb950" font-size="13" font-weight="700">Bull $50</text><circle cx="802" cy="161" r="4.5" fill="#e6edf3"/><text x="796" y="149" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $42</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>CenterPoint Energy grew revenue +9.2% last year to $9.3B, though free cash flow was negative in the latest year. The stock is 6% below its 52-week high and its trend has turned down (death cross, 56 sessions old). Analysts lean mildly positive (12 of 26 are holds), with median target +5% away. Our call rests on the numbers: the long-horizon grade is 35 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The Business pillar (margins, cash consistency, balance sheet) grades 23 of 100, which at 40% of the Z4 Score is what pulls the whole grade to 35.</li><li>The long-horizon grade is 35 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:32%"></i></div><b>32</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:41%"></i></div><b>41</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:23%"></i></div><b>23</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>CenterPoint Energy, Inc. operates as a public utility holding company in the United States. The company operates through Electric; Natural Gas; and Corporate and Other segments. The Electric segment provides electric transmission and distribution services to electric customers and electric generation assets, as well as optimizes assets in the wholesale power market in Indiana Electric's service territory.</p>
+<p class="mut">Houston, TX, United States · 8,794 employees · centerpointenergy.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="37" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.3B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="110" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="27" width="47" height="103" rx="3" fill="#58a6ff"/><text x="183" y="22" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="257" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.6B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 30 Utilities names on this board: 23% in golden trends, median 3-month return +5.2%, median RSI 59.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AEE</td><td class='v'>20.0</td><td class='v'>n/a</td><td class='v'>+15%</td><td class='v'>42</td><td class='v'>n/a</td></tr><tr><td>AEP</td><td class='v'>19.2</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>54</td><td class='v'>n/a</td></tr><tr><td>CMS</td><td class='v'>21.4</td><td class='v'>n/a</td><td class='v'>+13%</td><td class='v'>35</td><td class='v'>n/a</td></tr><tr class="hl"><td>CNP</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>35</td><td class='v'>n/a</td></tr><tr><td>D</td><td class='v'>20.5</td><td class='v'>n/a</td><td class='v'>+17%</td><td class='v'>42</td><td class='v'>n/a</td></tr><tr><td>DTE</td><td class='v'>22.7</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>DUK</td><td class='v'>20.3</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>ED</td><td class='v'>20.5</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>EIX</td><td class='v'>6.3</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>43</td><td class='v'>n/a</td></tr><tr><td>ES</td><td class='v'>18.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>ETR</td><td class='v'>28.1</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>46</td><td class='v'>n/a</td></tr><tr><td>EVRG</td><td class='v'>23.4</td><td class='v'>n/a</td><td class='v'>+0%</td><td class='v'>54</td><td class='v'>n/a</td></tr><tr><td>EXC</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>31</td><td class='v'>n/a</td></tr><tr><td>FE</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>37</td><td class='v'>n/a</td></tr><tr><td>LNT</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>47</td><td class='v'>n/a</td></tr><tr><td>NEE</td><td class='v'>22.2</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>PCG</td><td class='v'>10.6</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>32</td><td class='v'>n/a</td></tr><tr><td>PEG</td><td class='v'>19.0</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>26</td><td class='v'>n/a</td></tr><tr><td>PNW</td><td class='v'>19.8</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>41</td><td class='v'>n/a</td></tr><tr><td>PPL</td><td class='v'>22.5</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>37</td><td class='v'>n/a</td></tr><tr><td>SO</td><td class='v'>24.5</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>34</td><td class='v'>n/a</td></tr><tr><td>WEC</td><td class='v'>24.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>XEL</td><td class='v'>19.1</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>42</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Utilities - Regulated Electric name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$9.3B</div><div class="mut">+9.2% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-2.4B</div><div class="mut">Positive 0 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">9%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.10%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="CNP-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>25.7</td><td class='mut'>Sector peer median 21.4</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-6%</td><td class="mut">Price vs 200-day average: 2%</td></tr>
+</table>
+<p>At 25.7x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$39</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:6.6%;width:3.4%;background:#f85149"></div><div class="rrpct" style="left:calc(6.6% - 8px);transform:translateX(-100%);color:#f85149">-7%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$44</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:2.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(12.5% + 8px);color:#58a6ff">+5%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$50</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(19.7% + 8px);color:#3fb950">+19%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $42</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$39 (-7%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$44 (+5%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$50 (+19%)</td></tr>
+</table>
+<p class="mut">26 analysts: 4 strong buy · 10 buy · 12 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 25% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 18, 2027</b> (yfinance). Consensus expects about $0.42 of EPS on $2.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 56 sessions ago. RSI is 64; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>CNP: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $41.88, against a base target of $44 (+5%), a bear target of $39 (-7%) and a bull target of $50.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

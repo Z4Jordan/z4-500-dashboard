@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BKNG pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="BKNG.html">Overview</a> · <a href="BKNG-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>BKNG <span style="color:#8b949e;font-size:20px">Booking Holdings</span></h1>
+<div><span class="big">$150.50</span> <span style="color:#3fb950">+1.7% today</span>
+<span class="mut">· Consumer Discretionary · Travel Services · Norwalk, CT</span></div>
+<p>Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$213</b> (+42%) · Bear $150 (-0%) · Bull $267 (+77%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Down 31% from its high and in a downtrend</div><div class="vwhy">▸ Z4 Score 39 of 100: below the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>39 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>58 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 11 of 43 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,156 11,142 14,143 17,142 21,136 24,135 27,134 30,122 33,123 36,131 40,130 43,127 46,126 49,123 52,123 55,123 59,123 62,124 65,130 68,132 71,129 74,130 78,123 81,123 84,119 87,127 90,133 93,142 97,142 100,148 103,155 106,144 109,145 112,149 116,149 119,145 122,150 125,148 128,157 131,147 135,184 138,187 141,200 144,199 147,216 150,212 154,210 157,222 160,223 163,223 166,213 169,233 172,228 176,244 179,229 182,221 185,215 188,215 191,220 195,222 198,214 201,187 204,191 207,199 210,204 214,208 217,216 220,214 223,210 226,199 229,204 233,210 236,208 239,202 242,211 245,215 248,217 252,228 255,224 258,217 261,219 264,218 267,202 271,207 274,193 277,201 280,207 283,200 286,192 290,184 293,186 296,171 299,171 302,174 305,196 309,201 312,194 315,199 318,207 321,206 324,217 327,215 331,222 334,218 337,217 340,211 343,222 346,237 350,232 353,243 356,244 359,244 362,243 365,244 369,239 372,234 375,231 378,227 381,217 384,214 388,219 391,215 394,219 397,224 400,219 403,221 407,228 410,225 413,231 416,225 419,223 422,204 426,202 429,210 432,210 435,217 438,215 441,191 445,199 448,191 451,189 454,197 457,189 460,185 464,192 467,190 470,205 473,202 476,197 479,202 483,204 486,188 489,185 492,190 495,195 498,195 501,198 505,208 508,199 511,181 514,156 517,153 520,168 524,169 527,169 530,166 533,141 536,141 539,127 543,130 546,130 549,131 552,129 555,132 558,146 562,139 565,130 568,136 571,136 574,129 577,128 581,138 584,150 587,144 590,157 593,163 596,156 600,164 603,168 606,193 609,206 612,205 615,205 619,202 622,210 625,209 628,211 631,216 634,215 638,223 641,239 644,237 647,224 650,224 653,227 656,226 660,231 663,233 666,235 669,236 672,240 675,232 679,231 682,235 685,236 688,230 691,220 694,225 698,227 701,224 704,235 707,229 710,240 713,245 717,251 720,255 723,250 726,255 729,244 732,240 736,210 739,215 742,230 745,225 748,233 751,231 755,229 758,232 761,236 764,242 767,245 770,256 774,261 777,261 780,257 783,252 786,250 789,251 793,249 796,248 799,255 802,250" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="251" x2="802" y2="251" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="255" fill="#f85149" font-size="13" font-weight="700">Bear $150</text><line x1="8" y1="129" x2="802" y2="129" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="133" fill="#e6edf3" font-size="13" font-weight="700">Base $213</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $267</text><circle cx="802" cy="250" r="4.5" fill="#e6edf3"/><text x="796" y="238" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $150</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Booking Holdings grew revenue +13.4% last year to $26.9B, and turned $9.1B of it into free cash flow. The stock is 31% below its 52-week high and its trend has turned down (death cross, 29 sessions old). Analysts remain firmly behind it: 11 of 43 strong buys, median target +42% away. Our call rests on the numbers: the long-horizon grade is 39 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The price action agrees with the filing: 31% below the 52-week high with the trend turned down.</li><li>The long-horizon grade is 39 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:10%"></i></div><b>10</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:64%"></i></div><b>64</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:26%"></i></div><b>26</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally.</p>
+<p class="mut">Norwalk, CT, United States · 25,850 employees · bookingholdings.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="104" width="47" height="26" rx="3" fill="#58a6ff"/><text x="37" y="99" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.8B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="88" width="47" height="42" rx="3" fill="#58a6ff"/><text x="110" y="83" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.0B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="64" width="47" height="66" rx="3" fill="#58a6ff"/><text x="183" y="59" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.1B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="257" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$21.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="39" width="47" height="91" rx="3" fill="#58a6ff"/><text x="330" y="34" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$23.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$26.9B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 44 Consumer Discretionary names on this board: 48% in golden trends, median 3-month return +4.8%, median RSI 52.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ABNB</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>55</td><td class='v'>n/a</td></tr><tr class="hl"><td>BKNG</td><td class='v'>16.3</td><td class='v'>n/a</td><td class='v'>+13%</td><td class='v'>39</td><td class='v'>58</td></tr><tr><td>CCL</td><td class='v'>12.6</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>EXPE</td><td class='v'>15.1</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>50</td><td class='v'>78</td></tr><tr><td>RCL</td><td class='v'>19.5</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>48</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Travel Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$26.9B</div><div class="mut">+13.4% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$9.1B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-97%</div><div class="mut">Debt is 2.06 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">1.11%</div><div class="mut">Payout 14% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="BKNG-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>16.3</td><td class='mut'>Sector peer median 16.3</td></tr>
+<tr><td>Value Score</td><td class='v'>58 of 100</td><td class='mut'>Sector-relative price: P/E 16.3 · price/sales 4.0 · FCF yield 8.0%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 2.1 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-31%</td><td class="mut">Price vs 200-day average: -13%</td></tr>
+</table>
+<p>At 16.3x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$150</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.8%;width:0.2%;background:#f85149"></div><div class="rrpct" style="left:calc(9.8% - 8px);transform:translateX(-100%);color:#f85149">-0%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$213</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:20.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(30.8% + 8px);color:#58a6ff">+42%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$267</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:38.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(48.7% + 8px);color:#3fb950">+77%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $150</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$150 (-0%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$213 (+42%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$267 (+77%)</td></tr>
+</table>
+<p class="mut">43 analysts: 11 strong buy · 24 buy · 8 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 54% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 24, 2027</b> (yfinance). Consensus expects about $2.12 of EPS on $6.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 29 sessions ago. RSI is 45; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 31% from its high and 22% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +42% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>BKNG: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $150.50, against a base target of $213 (+42%), a bear target of $150 (-0%) and a bull target of $267.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

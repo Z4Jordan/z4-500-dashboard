@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPRT pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="CPRT.html">Overview</a> · <a href="CPRT-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>CPRT <span style="color:#8b949e;font-size:20px">Copart</span></h1>
+<div><span class="big">$28.38</span> <span style="color:#3fb950">+2.2% today</span>
+<span class="mut">· Industrials · Specialty Business Services · Dallas, TX</span></div>
+<p>Copart, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$36</b> (+27%) · Bear $25 (-12%) · Bull $55 (+94%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Free cash flow $1.3B, positive 5 of 5 years</div><div class="vwhy">▸ P/E 18 against peers at 44</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>48 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>63 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 6 of 20 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,153 11,154 14,156 17,156 21,150 24,154 27,154 30,154 33,150 36,151 40,150 43,151 46,149 49,150 52,151 55,149 59,148 62,147 65,150 68,161 71,155 74,152 78,158 81,151 84,145 87,144 90,144 93,143 97,133 100,135 103,138 106,133 109,133 112,132 116,131 119,140 122,138 125,141 128,139 131,146 135,152 138,142 141,144 144,141 147,141 150,141 154,147 157,170 160,164 163,163 166,161 169,162 172,172 176,181 179,181 182,177 185,166 188,159 191,157 195,156 198,160 201,159 204,162 207,163 210,173 214,179 217,192 220,191 223,193 226,191 229,200 233,204 236,201 239,197 242,201 245,199 248,199 252,204 255,203 258,198 261,200 264,196 267,201 271,199 274,198 277,200 280,202 283,198 286,197 290,197 293,197 296,196 299,194 302,194 305,194 309,193 312,199 315,198 318,197 321,197 324,199 327,197 331,197 334,198 337,197 340,193 343,192 346,197 350,196 353,200 356,202 359,205 362,196 365,199 369,199 372,188 375,193 378,198 381,201 384,197 388,202 391,205 394,217 397,221 400,218 403,216 407,217 410,213 413,213 416,215 419,218 422,221 426,218 429,228 432,222 435,228 438,227 441,221 445,223 448,219 451,239 454,238 457,234 460,224 464,230 467,230 470,235 473,237 476,244 479,244 483,244 486,246 489,238 492,243 495,244 498,247 501,247 505,246 508,240 511,225 514,218 517,217 520,227 524,231 527,229 530,229 533,233 536,232 539,227 543,227 546,229 549,232 552,229 555,211 558,210 562,212 565,193 568,189 571,193 574,198 577,197 581,202 584,202 587,200 590,200 593,204 596,206 600,195 603,194 606,203 609,207 612,218 615,224 619,210 622,215 625,217 628,227 631,230 634,233 638,233 641,233 644,240 647,243 650,246 653,247 656,246 660,246 663,246 666,243 669,249 672,251 675,244 679,245 682,252 685,253 688,254 691,242 694,241 698,244 701,241 704,243 707,231 710,232 713,231 717,232 720,232 723,227 726,223 729,208 732,215 736,203 739,204 742,208 745,204 748,205 751,206 755,208 758,209 761,207 764,212 767,212 770,217 774,215 777,211 780,205 783,198 786,198 789,208 793,222 796,227 799,242 802,237" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="264" x2="802" y2="264" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="268" fill="#f85149" font-size="13" font-weight="700">Bear $25</text><line x1="8" y1="176" x2="802" y2="176" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="180" fill="#e6edf3" font-size="13" font-weight="700">Base $36</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $55</text><circle cx="802" cy="237" r="4.5" fill="#e6edf3"/><text x="796" y="225" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $28</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Copart grew revenue +0.4% last year to $4.7B, and turned $1.3B of it into free cash flow. The stock is 32% below its 52-week high and its trend has turned down (death cross, 363 sessions old). Analysts lean mildly positive (5 of 20 are holds), with median target +27% away. Quality and price agree for once: the business grades 48 of 100 and its price, against sector peers, grades 63.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The growth is funded by the business itself: $1.3B of free cash flow last year, positive in each of the last five.</li><li>On trailing earnings the stock is cheaper than its own peer group (18.3x against a 43.9x median), unusual for the fastest grower in the set.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:2%"></i></div><b>2</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:78%"></i></div><b>78</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:33%"></i></div><b>33</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:64%"></i></div><b>64</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain. The company provides a range of services to process and sell vehicles over the internet through its virtual bidding third generation internet auction-style sales technology.</p>
+<p class="mut">Dallas, TX, United States · 21,000 employees · copart.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="70" width="47" height="60" rx="3" fill="#58a6ff"/><text x="37" y="65" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.7B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="110" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="183" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.9B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="257" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="27" width="47" height="103" rx="3" fill="#58a6ff"/><text x="330" y="22" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>CPRT</td><td class='v'>18.3</td><td class='v'>n/a</td><td class='v'>+0%</td><td class='v'>48</td><td class='v'>63</td></tr><tr><td>CTAS</td><td class='v'>43.9</td><td class='v'>51%</td><td class='v'>+9%</td><td class='v'>54</td><td class='v'>13</td></tr><tr><td>GPN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>46</td><td class='v'>51</td></tr></table>
+<p class="mut">Peers are every Specialty Business Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.7B</div><div class="mut">+0.4% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.3B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">16%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+6.4%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="CPRT-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>18.3</td><td class='mut'>Sector peer median 43.9</td></tr>
+<tr><td>Value Score</td><td class='v'>63 of 100</td><td class='mut'>Sector-relative price: P/E 18.3 · price/sales 5.8 · FCF yield 4.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-32%</td><td class="mut">Price vs 200-day average: -10%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 18.3x, against a peer median of 43.9x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$25</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:4.0%;width:6.0%;background:#f85149"></div><div class="rrpct" style="left:calc(4.0% - 8px);transform:translateX(-100%);color:#f85149">-12%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$36</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:13.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(23.4% + 8px);color:#58a6ff">+27%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$55</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:46.9%;background:#3fb950"></div><div class="rrpct" style="left:calc(56.9% + 8px);color:#3fb950">+94%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $28</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$25 (-12%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$36 (+27%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$55 (+94%)</td></tr>
+</table>
+<p class="mut">20 analysts: 6 strong buy · 8 buy · 5 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 77% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 18, 2027</b> (yfinance). Consensus expects about $0.39 of EPS on $1.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 363 sessions ago. RSI is 37; volume ran 1.0x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 32% from its high and 16% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Growth has stalled.</b> Revenue grew +0.4% last year; at this price, the story needs growth the filing does not currently show.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>CPRT: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $28.38, against a base target of $36 (+27%), a bear target of $25 (-12%) and a bull target of $55.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A close back above the 200-day average ($31) retires the falling-knife question entirely.</li><li>A break under the bear target ($25) with analysts cutting targets breaks the asymmetry this call rests on.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

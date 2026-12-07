@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LITE pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="LITE.html">Overview</a> · <a href="LITE-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>LITE <span style="color:#8b949e;font-size:20px">Lumentum</span></h1>
+<div><span class="big">$577.87</span> <span style="color:#f85149">-5.7% today</span>
+<span class="mut">· Information Technology · Communication Equipment · San Jose, CA</span></div>
+<p>Lumentum Holdings Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$1,066</b> (+84%) · Bear $638 (+10%) · Bull $1,400 (+142%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Analysts are already bullish: little left to re-rate</div><div class="vwhy">▸ Z4 Score 52 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>52 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 8 of 33 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,266 11,266 14,263 17,259 21,258 24,256 27,267 30,265 33,269 36,268 40,264 43,256 46,252 49,253 52,251 55,252 59,256 62,256 65,257 68,253 71,260 74,250 78,251 81,262 84,261 87,264 90,259 93,266 97,263 100,267 103,260 106,258 109,260 112,264 116,265 119,257 122,253 125,254 128,252 131,244 135,242 138,235 141,226 144,215 147,209 150,213 154,210 157,208 160,213 163,204 166,205 169,196 172,188 176,187 179,184 182,176 185,186 188,181 191,162 195,182 198,185 201,192 204,214 207,195 210,187 214,187 217,200 220,199 223,198 226,193 229,181 233,164 236,180 239,174 242,158 245,163 248,184 252,180 255,191 258,180 261,166 264,152 267,164 271,154 274,136 277,136 280,136 283,142 286,146 290,153 293,137 296,137 299,136 302,150 305,141 309,147 312,139 315,144 318,160 321,145 324,135 327,124 331,118 334,113 337,125 340,137 343,134 346,100 350,114 353,105 356,112 359,119 362,139 365,137 369,142 372,120 375,124 378,133 381,135 384,144 388,145 391,134 394,106 397,126 400,125 403,143 407,136 410,153 413,146 416,138 419,130 422,122 426,141 429,142 432,147 435,137 438,152 441,148 445,144 448,154 451,146 454,145 457,158 460,175 464,174 467,181 470,179 473,161 476,158 479,165 483,155 486,169 489,180 492,173 495,166 498,149 501,151 505,150 508,167 511,178 514,192 517,203 520,183 524,178 527,163 530,147 533,152 536,149 539,137 543,155 546,153 549,128 552,140 555,129 558,119 562,141 565,152 568,140 571,143 574,151 577,138 581,126 584,122 587,136 590,132 593,142 596,142 600,147 603,139 606,117 609,115 612,127 615,129 619,150 622,149 625,131 628,137 631,128 634,123 638,125 641,127 644,128 647,126 650,130 653,118 656,119 660,102 663,93 666,91 669,82 672,87 675,101 679,88 682,113 685,115 688,136 691,142 694,153 698,150 701,153 704,146 707,169 710,168 713,154 717,143 720,132 723,131 726,149 729,185 732,186 736,198 739,225 742,218 745,205 748,207 751,193 755,198 758,205 761,216 764,213 767,215 770,219 774,236 777,217 780,230 783,232 786,224 789,215 793,208 796,207 799,201 802,209" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="195" x2="802" y2="195" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="199" fill="#f85149" font-size="13" font-weight="700">Bear $638</text><line x1="8" y1="97" x2="802" y2="97" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="101" fill="#e6edf3" font-size="13" font-weight="700">Base $1,066</text><line x1="8" y1="20" x2="802" y2="20" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="24" fill="#3fb950" font-size="13" font-weight="700">Bull $1,400</text><circle cx="802" cy="209" r="4.5" fill="#e6edf3"/><text x="796" y="197" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $578</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Lumentum grew revenue +83.2% last year to $3.0B at a 42% gross margin, and turned $300M of it into free cash flow. The stock is 49% below its 52-week high and its trend has turned down (death cross, 7 sessions old). Analysts remain firmly behind it: 8 of 33 strong buys, median target +84% away. Quality is not the question here; a signal is. The business grades 52 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The street already loves it (4.0 of 5, median target +84%). When everyone agrees, the agreement is in the price.</li><li>The long-horizon grade is 52 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:84%"></i></div><b>84</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:60%"></i></div><b>60</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:81%"></i></div><b>81</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:19%"></i></div><b>19</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Lumentum Holdings Inc. manufactures and sells optical and photonic products in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa. It offers component products, including semiconductor laser chips, laser sub-assemblies, line subsystems, and wavelength management systems. The company also offers system products, such as optical modules, optical circuit switches, and industrial lasers, including short-pulse solid-state lasers and kilowatt-class fiber lasers.</p>
+<p class="mut">San Jose, CA, United States · 13,757 employees · lumentum.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, its largest customer was 10% of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="70" width="47" height="60" rx="3" fill="#58a6ff"/><text x="37" y="65" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.7B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="71" width="47" height="59" rx="3" fill="#58a6ff"/><text x="110" y="66" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.7B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="69" width="47" height="61" rx="3" fill="#58a6ff"/><text x="183" y="64" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.8B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="83" width="47" height="47" rx="3" fill="#58a6ff"/><text x="257" y="78" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="73" width="47" height="57" rx="3" fill="#58a6ff"/><text x="330" y="68" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ASTS</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+1505%</td><td class='v'>32</td><td class='v'>n/a</td></tr><tr><td>CIEN</td><td class='v'>62.1</td><td class='v'>42%</td><td class='v'>+19%</td><td class='v'>62</td><td class='v'>36</td></tr><tr><td>CSCO</td><td class='v'>29.2</td><td class='v'>65%</td><td class='v'>+12%</td><td class='v'>73</td><td class='v'>53</td></tr><tr><td>HPE</td><td class='v'>23.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>48</td><td class='v'>n/a</td></tr><tr class="hl"><td>LITE</td><td class='v'>n/a</td><td class='v'>42%</td><td class='v'>+83%</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>MSI</td><td class='v'>45.6</td><td class='v'>52%</td><td class='v'>+8%</td><td class='v'>60</td><td class='v'>41</td></tr><tr><td>ZBRA</td><td class='v'>26.8</td><td class='v'>48%</td><td class='v'>+8%</td><td class='v'>43</td><td class='v'>76</td></tr></table>
+<p class="mut">Peers are every Communication Equipment name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$3.0B</div><div class="mut">+83.2% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">42%</div><div class="mut">Operating 17%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$300M</div><div class="mut">Positive 3 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-149%</div><div class="mut">Debt is 5.46 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="LITE-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-49%</td><td class="mut">Price vs 200-day average: -29%</td></tr>
+</table>
+<p>There are no trailing earnings to put a P/E on, and no price signal strong enough to act on in either direction. That combination is what a Hold is for.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$638</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.2%;background:#f85149"></div><div class="rrpct" style="left:calc(15.2% + 8px);color:#f85149">+10%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$1,066</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:42.2%;background:#58a6ff"></div><div class="rrpct" style="left:calc(52.2% + 8px);color:#58a6ff">+84%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$1,400</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:71.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(81.1% + 8px);color:#3fb950">+142%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $578</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$638 (+10%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$1,066 (+84%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$1,400 (+142%)</td></tr>
+</table>
+<p class="mut">33 analysts: 8 strong buy · 18 buy · 7 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 75% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 02, 2027</b> (yfinance). Consensus expects about $6.03 of EPS on $1.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 7 sessions ago. RSI is 46; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 49% from its high and 34% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 141% annualized (99th percentile of this board), beta 3.2: position size matters more than usual.</li><li><b>Customer concentration.</b> Its largest customer was 10% of revenue in fiscal 2026; the loss or pause of that relationship is a real revenue event.</li><li><b>Still priced for greatness on sales.</b> At 14.3x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>LITE: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $577.87, against a base target of $1,066 (+84%), a bear target of $638 (+10%) and a bull target of $1,400.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($638), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

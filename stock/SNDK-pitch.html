@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNDK pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="SNDK.html">Overview</a> · <a href="SNDK-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>SNDK <span style="color:#8b949e;font-size:20px">Sandisk</span></h1>
+<div><span class="big">$102.46</span> <span style="color:#3fb950">+1.3% today</span>
+<span class="mut">· Information Technology · Computer Hardware · Milpitas, CA</span></div>
+<p>Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$250</b> (+144%) · Bear $85 (-17%) · Bull $375 (+266%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Analysts are already bullish: little left to re-rate</div><div class="vwhy">▸ Z4 Score 68 of 100: above the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>68 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>Trap flagged</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.2 of 5 · 12 of 35 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,270 11,269 14,269 17,270 21,268 24,268 27,271 30,271 33,271 36,271 40,270 43,268 46,268 49,267 52,267 55,267 59,267 62,268 65,268 68,265 71,265 74,258 78,258 81,259 84,255 87,254 90,254 93,255 97,253 100,252 103,249 106,244 109,244 112,247 116,247 119,246 122,242 125,241 128,238 131,230 135,227 138,237 141,238 144,236 147,237 150,241 154,235 157,233 160,233 163,236 166,235 169,234 172,231 176,229 179,232 182,233 185,231 188,232 191,234 195,239 198,236 201,239 204,242 207,236 210,234 214,230 217,234 220,230 223,226 226,225 229,222 233,220 236,226 239,226 242,226 245,228 248,235 252,234 255,238 258,232 261,227 264,226 267,224 271,225 274,219 277,213 280,213 283,204 286,204 290,209 293,207 296,207 299,207 302,208 305,201 309,206 312,200 315,193 318,199 321,194 324,191 327,183 331,176 334,163 337,163 340,169 343,149 346,150 350,159 353,159 356,165 359,163 362,169 365,165 369,164 372,151 375,156 378,146 381,146 384,142 388,137 391,131 394,135 397,125 400,131 403,149 407,142 410,141 413,142 416,120 419,111 422,100 426,110 429,113 432,93 435,85 438,113 441,117 445,79 448,101 451,105 454,85 457,107 460,132 464,132 467,144 470,134 473,122 476,117 479,139 483,131 486,144 489,162 492,167 495,164 498,146 501,145 505,144 508,160 511,174 514,191 517,198 520,174 524,180 527,174 530,161 533,168 536,176 539,180 543,178 546,175 549,168 552,152 555,142 558,129 562,143 565,148 568,145 571,146 574,155 577,156 581,154 584,156 587,156 590,148 593,151 596,150 600,149 603,133 606,133 609,131 612,137 615,142 619,150 622,152 625,153 628,144 631,128 634,130 638,120 641,126 644,132 647,129 650,135 653,134 656,133 660,129 663,135 666,136 669,140 672,137 675,145 679,147 682,156 685,156 688,163 691,164 694,172 698,166 701,167 704,165 707,176 710,178 713,176 717,172 720,163 723,170 726,186 729,193 732,188 736,196 739,217 742,214 745,210 748,212 751,201 755,205 758,210 761,217 764,218 767,220 770,221 774,232 777,226 780,233 783,236 786,228 789,225 793,222 796,225 799,217 802,216" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="228" x2="802" y2="228" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="232" fill="#f85149" font-size="13" font-weight="700">Bear $85</text><line x1="8" y1="109" x2="802" y2="109" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="113" fill="#e6edf3" font-size="13" font-weight="700">Base $250</text><line x1="8" y1="19" x2="802" y2="19" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="23" fill="#3fb950" font-size="13" font-weight="700">Bull $375</text><circle cx="802" cy="216" r="4.5" fill="#e6edf3"/><text x="796" y="204" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $102</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Sandisk grew revenue +175.3% last year to $20.2B at a 71% gross margin, and turned $11.5B of it into free cash flow. The stock is 65% below its 52-week high and its trend has turned down (death cross, 5 sessions old). Analysts remain firmly behind it: 12 of 35 strong buys, median target +144% away. Quality is not the question here; a signal is. The business grades 68 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The street already loves it (4.2 of 5, median target +144%). When everyone agrees, the agreement is in the price.</li><li>The long-horizon grade is 68 of 100, above the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:85%"></i></div><b>85</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:82%"></i></div><b>82</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:88%"></i></div><b>88</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:43%"></i></div><b>43</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally.</p>
+<p class="mut">Milpitas, CA, United States · 11,100 employees · sandisk.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, no single customer was 10% or more of revenue; its top 10 customers together were 44% (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="20" y="99" width="70" height="31" rx="3" fill="#58a6ff"/><text x="55" y="94" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.1B</text><text x="55" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="130" y="96" width="70" height="34" rx="3" fill="#58a6ff"/><text x="165" y="91" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.7B</text><text x="165" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="240" y="92" width="70" height="38" rx="3" fill="#58a6ff"/><text x="275" y="87" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.4B</text><text x="275" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="350" y="26" width="70" height="104" rx="3" fill="#58a6ff"/><text x="385" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$20.2B</text><text x="385" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ANET</td><td class='v'>52.8</td><td class='v'>64%</td><td class='v'>+29%</td><td class='v'>72</td><td class='v'>25</td></tr><tr><td>DELL</td><td class='v'>20.7</td><td class='v'>20%</td><td class='v'>+19%</td><td class='v'>60</td><td class='v'>78</td></tr><tr><td>HPQ</td><td class='v'>12.0</td><td class='v'>21%</td><td class='v'>+3%</td><td class='v'>34</td><td class='v'>95</td></tr><tr><td>P</td><td class='v'>154.0</td><td class='v'>70%</td><td class='v'>+16%</td><td class='v'>64</td><td class='v'>23</td></tr><tr><td>SMCI</td><td class='v'>5.2</td><td class='v'>11%</td><td class='v'>+78%</td><td class='v'>31</td><td class='v'>n/a</td></tr><tr class="hl"><td>SNDK</td><td class='v'>6.5</td><td class='v'>71%</td><td class='v'>+175%</td><td class='v'>68</td><td class='v'>n/a</td></tr><tr><td>STX</td><td class='v'>28.5</td><td class='v'>n/a</td><td class='v'>+34%</td><td class='v'>71</td><td class='v'>49</td></tr><tr><td>WDC</td><td class='v'>12.2</td><td class='v'>49%</td><td class='v'>+36%</td><td class='v'>65</td><td class='v'>64</td></tr></table>
+<p class="mut">Peers are every Computer Hardware name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$20.2B</div><div class="mut">+175.3% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">71%</div><div class="mut">Operating 61%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$11.5B</div><div class="mut">Positive 1 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">73%</div><div class="mut">Debt is 0.00 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="SNDK-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>6.5</td><td class='mut'>Sector peer median 20.7</td></tr>
+<tr><td>Value Score</td><td class='v'>trap flagged</td><td class='mut'>Sector-relative price: P/E 6.5 · price/sales 0.5 · FCF yield 116.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Failed</td><td class='mut'>Quality gate failed: free cash flow was positive in fewer than 3 of the last 5 years.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-65%</td><td class="mut">Price vs 200-day average: -37%</td></tr>
+</table>
+<p>At 6.5x trailing earnings against a peer median of 20.7x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+<p><b>Why the trap flag:</b> Quality gate failed: free cash flow was positive in fewer than 3 of the last 5 years. The latest filed year shows negative trailing earnings, while free cash flow stayed positive at $11.5B. The stock screens cheap on cash flow; the gate fails it on earnings, because a price built on a recovery the filing has not delivered is how value traps work.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$85</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.5%;width:8.5%;background:#f85149"></div><div class="rrpct" style="left:calc(1.5% - 8px);transform:translateX(-100%);color:#f85149">-17%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$250</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:72.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(82.0% + 8px);color:#58a6ff">+144%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$375</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:133.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(143.0% + 8px);color:#3fb950">+266%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $102</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$85 (-17%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$250 (+144%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$375 (+266%)</td></tr>
+</table>
+<p class="mut">35 analysts: 12 strong buy · 17 buy · 6 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 121% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 10, 2027</b> (yfinance). Consensus expects about $7.14 of EPS on $12.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 5 sessions ago. RSI is 45; volume ran 3.4x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The filing itself.</b> Quality gate failed: free cash flow was positive in fewer than 3 of the last 5 years. A stock can screen cheap for years on numbers like these; value traps are named for exactly this shape.</li><li><b>The fall itself.</b> Down 65% from its high and 53% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 144% annualized (99th percentile of this board), beta 3.8: position size matters more than usual.</li><li><b>Customer concentration.</b> Its top 10 customers together were 44% of revenue in fiscal 2026.</li><li><b>Disagreement.</b> Analyst targets span $85 to $375: the future here is genuinely contested, not settled.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>SNDK: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $102.46, against a base target of $250 (+144%), a bear target of $85 (-17%) and a bull target of $375.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($85), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

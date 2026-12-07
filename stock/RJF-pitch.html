@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RJF pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="RJF.html">Overview</a> · <a href="RJF-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>RJF <span style="color:#8b949e;font-size:20px">Raymond James Financial</span></h1>
+<div><span class="big">$161.64</span> <span style="color:#f85149">-0.3% today</span>
+<span class="mut">· Financials · Asset Management · Saint Petersburg, FL</span></div>
+<p>Raymond James Financial, Inc., a diversified financial services company, provides private client group, capital markets, asset management, banking, and other services to individuals, corporations, and municipalities in the United States, Canada, and Europe.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$182</b> (+13%) · Bear $160 (-1%) · Bull $205 (+27%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Z4 Score 37 of 100: below the middle of this board</div><div class="vwhy">▸ Value Score 45 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>37 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>45 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.6 of 5 · 2 of 21 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,181 11,179 14,176 17,173 21,166 24,177 27,177 30,180 33,183 36,187 40,189 43,180 46,170 49,170 52,170 55,172 59,176 62,181 65,188 68,176 71,163 74,158 78,171 81,160 84,162 87,151 90,164 93,147 97,149 100,148 103,162 106,154 109,149 112,157 116,155 119,158 122,160 125,162 128,168 131,163 135,167 138,155 141,163 144,147 147,142 150,193 154,193 157,197 160,193 163,195 166,184 169,195 172,194 176,211 179,203 182,194 185,189 188,212 191,207 195,209 198,201 201,201 204,215 207,218 210,227 214,228 217,240 220,236 223,243 226,241 229,248 233,246 236,243 239,237 242,238 245,236 248,242 252,251 255,253 258,240 261,243 264,247 267,248 271,246 274,228 277,226 280,233 283,219 286,209 290,200 293,217 296,214 299,212 302,205 305,205 309,209 312,208 315,205 318,201 321,201 324,192 327,199 331,197 334,190 337,188 340,208 343,205 346,217 350,208 353,207 356,201 359,206 362,205 365,217 369,213 372,219 375,215 378,213 381,236 384,247 388,243 391,234 394,231 397,232 400,218 403,215 407,219 410,215 413,218 416,219 419,205 422,204 426,192 429,190 432,200 435,197 438,195 441,204 445,218 448,220 451,223 454,213 457,190 460,175 464,162 467,158 470,166 473,154 476,156 479,160 483,159 486,149 489,151 492,156 495,156 498,157 501,157 505,163 508,152 511,138 514,125 517,136 520,133 524,130 527,124 530,121 533,114 536,118 539,128 543,119 546,116 549,112 552,112 555,113 558,118 562,118 565,123 568,142 571,132 574,127 577,134 581,127 584,129 587,118 590,122 593,138 596,130 600,112 603,122 606,128 609,131 612,138 615,138 619,147 622,154 625,169 628,171 631,168 634,166 638,186 641,190 644,188 647,185 650,180 653,185 656,191 660,183 663,188 666,180 669,184 672,192 675,187 679,188 682,187 685,193 688,192 691,191 694,193 698,205 701,198 704,197 707,185 710,190 713,189 717,189 720,191 723,178 726,192 729,174 732,177 736,152 739,166 742,173 745,156 748,154 751,158 755,157 758,153 761,158 764,169 767,174 770,186 774,197 777,183 780,180 783,173 786,165 789,170 793,172 796,178 799,175 802,177" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="182" x2="802" y2="182" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="186" fill="#f85149" font-size="13" font-weight="700">Bear $160</text><line x1="8" y1="107" x2="802" y2="107" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="111" fill="#e6edf3" font-size="13" font-weight="700">Base $182</text><line x1="8" y1="28" x2="802" y2="28" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="32" fill="#3fb950" font-size="13" font-weight="700">Bull $205</text><circle cx="802" cy="177" r="4.5" fill="#e6edf3"/><text x="796" y="165" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $162</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Raymond James Financial grew revenue +12.3% last year to $15.8B, and turned $2.4B of it into free cash flow. The stock is 10% below its 52-week high and its trend is tangled around its long averages. Analysts lean mildly positive (11 of 21 are holds), with median target +13% away. Our call rests on the numbers: the long-horizon grade is 37 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 37 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 45 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:32%"></i></div><b>32</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:34%"></i></div><b>34</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Raymond James Financial, Inc., a diversified financial services company, provides private client group, capital markets, asset management, banking, and other services to individuals, corporations, and municipalities in the United States, Canada, and Europe.</p>
+<p class="mut">Saint Petersburg, FL, United States · 20,000 employees · raymondjames.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="66" width="47" height="64" rx="3" fill="#58a6ff"/><text x="37" y="61" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.8B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="58" width="47" height="72" rx="3" fill="#58a6ff"/><text x="110" y="53" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.0B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="54" width="47" height="76" rx="3" fill="#58a6ff"/><text x="183" y="49" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.6B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="46" width="47" height="84" rx="3" fill="#58a6ff"/><text x="257" y="41" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="330" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.1B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.8B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AMP</td><td class='v'>11.2</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>45</td><td class='v'>n/a</td></tr><tr><td>APO</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>36</td><td class='v'>31</td></tr><tr><td>ARES</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+44%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>BEN</td><td class='v'>17.3</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>59</td><td class='v'>64</td></tr><tr><td>BLK</td><td class='v'>26.1</td><td class='v'>n/a</td><td class='v'>+19%</td><td class='v'>45</td><td class='v'>24</td></tr><tr><td>BX</td><td class='v'>27.1</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>45</td><td class='v'>38</td></tr><tr><td>IVZ</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>KKR</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-11%</td><td class='v'>34</td><td class='v'>n/a</td></tr><tr><td>NTRS</td><td class='v'>17.6</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>59</td><td class='v'>41</td></tr><tr><td>PFG</td><td class='v'>12.2</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr class="hl"><td>RJF</td><td class='v'>13.6</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>37</td><td class='v'>45</td></tr><tr><td>STT</td><td class='v'>13.3</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>58</td><td class='v'>61</td></tr><tr><td>TROW</td><td class='v'>10.6</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>52</td><td class='v'>78</td></tr></table>
+<p class="mut">Peers are every Asset Management name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$15.8B</div><div class="mut">+12.3% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.4B</div><div class="mut">Positive 3 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">18%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+10.8%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="RJF-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>13.6</td><td class='mut'>Sector peer median 13.6</td></tr>
+<tr><td>Value Score</td><td class='v'>45 of 100</td><td class='mut'>Sector-relative price: P/E 13.6 · price/book 2.4</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 18%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-10%</td><td class="mut">Price vs 200-day average: 2%</td></tr>
+</table>
+<p>At 13.6x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$160</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.5%;width:0.5%;background:#f85149"></div><div class="rrpct" style="left:calc(9.5% - 8px);transform:translateX(-100%);color:#f85149">-1%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$182</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.3%;background:#58a6ff"></div><div class="rrpct" style="left:calc(16.3% + 8px);color:#58a6ff">+13%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$205</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:13.4%;background:#3fb950"></div><div class="rrpct" style="left:calc(23.4% + 8px);color:#3fb950">+27%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $162</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$160 (-1%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$182 (+13%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$205 (+27%)</td></tr>
+</table>
+<p class="mut">21 analysts: 2 strong buy · 8 buy · 11 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 25% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 27, 2027</b> (yfinance). Consensus expects about $3.28 of EPS on $4.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 91 sessions. RSI is 49; volume ran 1.1x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>We could be wrong, against the street.</b> The median analyst target is +13% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>RJF: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $161.64, against a base target of $182 (+13%), a bear target of $160 (-1%) and a bull target of $205.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

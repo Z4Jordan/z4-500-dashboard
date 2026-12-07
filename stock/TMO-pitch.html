@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TMO pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="TMO.html">Overview</a> · <a href="TMO-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>TMO <span style="color:#8b949e;font-size:20px">Thermo Fisher Scientific</span></h1>
+<div><span class="big">$705.92</span> <span style="color:#3fb950">+1.6% today</span>
+<span class="mut">· Health Care · Diagnostics & Research · Waltham, MA</span></div>
+<p>Thermo Fisher Scientific Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$750</b> (+6%) · Bear $590 (-16%) · Bull $830 (+18%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Z4 Score 53 of 100: the middle of this board</div><div class="vwhy">▸ Value Score 36 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>53 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>36 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 11 of 34 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,179 11,181 14,184 17,187 21,180 24,177 27,181 30,179 33,182 36,187 40,187 43,184 46,179 49,176 52,177 55,176 59,173 62,174 65,177 68,169 71,157 74,152 78,154 81,160 84,153 87,155 90,160 93,151 97,149 100,153 103,153 106,142 109,140 112,148 116,148 119,150 122,159 125,169 128,177 131,175 135,182 138,185 141,199 144,199 147,196 150,200 154,208 157,219 160,222 163,224 166,216 169,215 172,218 176,215 179,215 182,216 185,212 188,212 191,219 195,220 198,217 201,213 204,223 207,218 210,224 214,227 217,239 220,246 223,242 226,241 229,246 233,242 236,240 239,237 242,230 245,230 248,231 252,240 255,236 258,229 261,227 264,229 267,231 271,231 274,222 277,224 280,227 283,216 286,208 290,205 293,215 296,208 299,208 302,209 305,216 309,244 312,242 315,243 318,242 321,245 324,237 327,243 331,247 334,244 337,241 340,240 343,245 346,253 350,249 353,257 356,255 359,261 362,259 365,256 369,253 372,255 375,255 378,255 381,251 384,232 388,229 391,228 394,235 397,240 400,235 403,241 407,243 410,228 413,235 416,239 419,243 422,240 426,240 429,247 432,245 435,246 438,242 441,229 445,220 448,216 451,220 454,223 457,216 460,210 464,213 467,214 470,218 473,209 476,208 479,207 483,203 486,203 489,198 492,204 495,208 498,210 501,208 505,180 508,183 511,188 514,178 517,178 520,177 524,179 527,179 530,185 533,177 536,176 539,167 543,164 546,160 549,162 552,166 555,171 558,172 562,170 565,155 568,147 571,146 574,146 577,146 581,143 584,145 587,150 590,153 593,163 596,158 600,152 603,155 606,162 609,160 612,162 615,158 619,155 622,138 625,134 628,128 631,132 634,128 638,128 641,124 644,116 647,118 650,116 653,115 656,118 660,131 663,130 666,117 669,129 672,126 675,132 679,128 682,126 685,125 688,119 691,105 694,109 698,115 701,110 704,106 707,117 710,119 713,112 717,107 720,100 723,97 726,104 729,113 732,104 736,99 739,117 742,106 745,90 748,92 751,92 755,103 758,103 761,108 764,111 767,107 770,109 774,121 777,110 780,105 783,111 786,113 789,110 793,117 796,101 799,106 802,99" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="169" x2="802" y2="169" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="173" fill="#f85149" font-size="13" font-weight="700">Bear $590</text><line x1="8" y1="72" x2="802" y2="72" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="76" fill="#e6edf3" font-size="13" font-weight="700">Base $750</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $830</text><circle cx="802" cy="99" r="4.5" fill="#e6edf3"/><text x="796" y="87" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $706</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Thermo Fisher Scientific grew revenue +3.9% last year to $44.6B, and turned $6.3B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +25% versus its 200-day average. Analysts remain firmly behind it: 11 of 34 strong buys, median target +6% away. Our call rests on the numbers: the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 53 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 36 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:67%"></i></div><b>67</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:48%"></i></div><b>48</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services.</p>
+<p class="mut">Waltham, MA, United States · 125,000 employees · thermofisher.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="56" width="47" height="74" rx="3" fill="#58a6ff"/><text x="37" y="51" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$32.2B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="110" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$39.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="183" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$44.9B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="31" width="47" height="99" rx="3" fill="#58a6ff"/><text x="257" y="26" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$42.9B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="31" width="47" height="99" rx="3" fill="#58a6ff"/><text x="330" y="26" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$42.9B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="27" width="47" height="103" rx="3" fill="#58a6ff"/><text x="403" y="22" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$44.6B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 55 Health Care names on this board: 91% in golden trends, median 3-month return +8.6%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>A</td><td class='v'>36.3</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>58</td><td class='v'>28</td></tr><tr><td>CRL</td><td class='v'>378.6</td><td class='v'>n/a</td><td class='v'>-1%</td><td class='v'>54</td><td class='v'>22</td></tr><tr><td>DGX</td><td class='v'>26.9</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>58</td><td class='v'>65</td></tr><tr><td>DHR</td><td class='v'>38.0</td><td class='v'>59%</td><td class='v'>+3%</td><td class='v'>56</td><td class='v'>37</td></tr><tr><td>IDXX</td><td class='v'>48.6</td><td class='v'>62%</td><td class='v'>+10%</td><td class='v'>53</td><td class='v'>15</td></tr><tr><td>ILMN</td><td class='v'>36.3</td><td class='v'>66%</td><td class='v'>-1%</td><td class='v'>66</td><td class='v'>36</td></tr><tr><td>IQV</td><td class='v'>32.3</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>59</td><td class='v'>63</td></tr><tr><td>LH</td><td class='v'>31.3</td><td class='v'>29%</td><td class='v'>+7%</td><td class='v'>57</td><td class='v'>63</td></tr><tr><td>MTD</td><td class='v'>37.1</td><td class='v'>59%</td><td class='v'>+4%</td><td class='v'>50</td><td class='v'>27</td></tr><tr><td>RVTY</td><td class='v'>70.0</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>55</td><td class='v'>27</td></tr><tr class="hl"><td>TMO</td><td class='v'>37.2</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>53</td><td class='v'>36</td></tr><tr><td>WAT</td><td class='v'>262.9</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>67</td><td class='v'>8</td></tr></table>
+<p class="mut">Peers are every Diagnostics & Research name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$44.6B</div><div class="mut">+3.9% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$6.3B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">13%</div><div class="mut">Debt is 6.79 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.24%</div><div class="mut">Payout 10% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="TMO-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>37.2</td><td class='mut'>Sector peer median 37.2</td></tr>
+<tr><td>Value Score</td><td class='v'>36 of 100</td><td class='mut'>Sector-relative price: P/E 37.2 · price/sales 5.5 · FCF yield 2.6%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 6.8 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-2%</td><td class="mut">Price vs 200-day average: 25%</td></tr>
+</table>
+<p>At 37.2x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$590</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.8%;width:8.2%;background:#f85149"></div><div class="rrpct" style="left:calc(1.8% - 8px);transform:translateX(-100%);color:#f85149">-16%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$750</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:3.1%;background:#58a6ff"></div><div class="rrpct" style="left:calc(13.1% + 8px);color:#58a6ff">+6%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$830</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.8%;background:#3fb950"></div><div class="rrpct" style="left:calc(18.8% + 8px);color:#3fb950">+18%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $706</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$590 (-16%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$750 (+6%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$830 (+18%)</td></tr>
+</table>
+<p class="mut">34 analysts: 11 strong buy · 16 buy · 7 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 32% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 28, 2027</b> (yfinance). Consensus expects about $7.12 of EPS on $12.8B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 76 sessions old. RSI is 56; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>TMO: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $705.92, against a base target of $750 (+6%), a bear target of $590 (-16%) and a bull target of $830.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

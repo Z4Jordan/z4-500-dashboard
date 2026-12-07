@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAL pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="HAL.html">Overview</a> · <a href="HAL-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>HAL <span style="color:#8b949e;font-size:20px">Halliburton</span></h1>
+<div><span class="big">$31.66</span> <span style="color:#3fb950">+0.3% today</span>
+<span class="mut">· Energy · Oil & Gas Equipment & Services · Houston, TX</span></div>
+<p>Halliburton Company provides products and services to the energy industry worldwide.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$43</b> (+36%) · Bear $29 (-8%) · Bull $51 (+61%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Z4 Score 45 of 100: the middle of this board</div><div class="vwhy">▸ Trend: death, -11% versus its 200-day average</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>45 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>Trap flagged</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 8 of 33 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,255 11,249 14,253 17,248 21,244 24,243 27,248 30,250 33,261 36,256 40,259 43,256 46,252 49,252 52,253 55,254 59,252 62,249 65,251 68,238 71,216 74,226 78,231 81,213 84,209 87,216 90,209 93,205 97,207 100,209 103,214 106,202 109,198 112,196 116,194 119,193 122,202 125,201 128,200 131,207 135,197 138,192 141,197 144,186 147,187 150,195 154,186 157,193 160,196 163,198 166,188 169,182 172,185 176,183 179,178 182,183 185,179 188,176 191,176 195,183 198,190 201,192 204,193 207,188 210,181 214,175 217,186 220,197 223,192 226,178 229,172 233,165 236,169 239,160 242,154 245,149 248,147 252,131 255,143 258,145 261,155 264,153 267,157 271,148 274,157 277,158 280,159 283,149 286,160 290,159 293,154 296,163 299,168 302,154 305,144 309,139 312,132 315,134 318,128 321,118 324,113 327,119 331,116 334,119 337,132 340,144 343,137 346,133 350,119 353,126 356,123 359,118 362,108 365,107 369,113 372,116 375,121 378,125 381,139 384,142 388,147 391,142 394,134 397,124 400,122 403,142 407,129 410,138 413,136 416,136 419,138 422,152 426,161 429,171 432,183 435,181 438,182 441,194 445,186 448,190 451,192 454,193 457,202 460,203 464,202 467,195 470,183 473,191 476,189 479,181 483,179 486,180 489,182 492,181 495,182 498,200 501,202 505,205 508,199 511,211 514,220 517,220 520,216 524,210 527,213 530,209 533,214 536,207 539,213 543,196 546,194 549,199 552,204 555,188 558,185 562,186 565,183 568,176 571,179 574,186 577,194 581,188 584,178 587,171 590,165 593,165 596,155 600,159 603,161 606,163 609,160 612,171 615,173 619,181 622,175 625,186 628,191 631,194 634,197 638,202 641,201 644,203 647,203 650,206 653,215 656,213 660,212 663,212 666,203 669,204 672,213 675,205 679,205 682,205 685,203 688,202 691,202 694,196 698,201 701,195 704,191 707,199 710,182 713,177 717,175 720,174 723,172 726,170 729,185 732,190 736,201 739,211 742,212 745,212 748,214 751,203 755,205 758,195 761,207 764,212 767,218 770,215 774,227 777,226 780,223 783,216 786,208 789,208 793,203 796,208 799,215 802,214" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="240" x2="802" y2="240" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="244" fill="#f85149" font-size="13" font-weight="700">Bear $29</text><line x1="8" y1="103" x2="802" y2="103" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="107" fill="#e6edf3" font-size="13" font-weight="700">Base $43</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $51</text><circle cx="802" cy="214" r="4.5" fill="#e6edf3"/><text x="796" y="202" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $32</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Halliburton grew revenue -3.3% last year to $22.2B, and turned $1.7B of it into free cash flow. The stock is 26% below its 52-week high and its trend has turned down (death cross, 72 sessions old). Analysts lean mildly positive (7 of 33 are holds), with median target +36% away. Quality is not the question here; a signal is. The business grades 45 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 45 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>The trend state is death, with the price -11% versus its 200-day average.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:63%"></i></div><b>63</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:50%"></i></div><b>50</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:30%"></i></div><b>30</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Halliburton Company provides products and services to the energy industry worldwide. It operates in two segments, Completion and Production, and Drilling and Evaluation.</p>
+<p class="mut">Houston, TX, United States · 46,000 employees · halliburton.com</p>
+<p><b>Customer concentration:</b> no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="65" width="47" height="65" rx="3" fill="#58a6ff"/><text x="37" y="60" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="61" width="47" height="69" rx="3" fill="#58a6ff"/><text x="110" y="56" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="39" width="47" height="91" rx="3" fill="#58a6ff"/><text x="183" y="34" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$20.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="257" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$23.0B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="27" width="47" height="103" rx="3" fill="#58a6ff"/><text x="330" y="22" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$22.9B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="30" width="47" height="100" rx="3" fill="#58a6ff"/><text x="403" y="25" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$22.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 21 Energy names on this board: 62% in golden trends, median 3-month return -3.0%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>BKR</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>53</td><td class='v'>n/a</td></tr><tr class="hl"><td>HAL</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>45</td><td class='v'>n/a</td></tr><tr><td>SLB</td><td class='v'>23.7</td><td class='v'>n/a</td><td class='v'>-2%</td><td class='v'>64</td><td class='v'>51</td></tr></table>
+<p class="mut">Peers are every Oil & Gas Equipment & Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$22.2B</div><div class="mut">-3.3% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.7B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">12%</div><div class="mut">Debt is 4.28 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.20%</div><div class="mut">Payout 35% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="HAL-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>trap flagged</td><td class='mut'>Sector-relative price: price/sales 1.2 · FCF yield 6.4%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Failed</td><td class='mut'>Quality gate failed: trailing earnings are not positive, so there is no meaningful P/E.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-26%</td><td class="mut">Price vs 200-day average: -11%</td></tr>
+</table>
+<p>There are no trailing earnings to put a P/E on, and no price signal strong enough to act on in either direction. That combination is what a Hold is for.</p>
+<p><b>Why the trap flag:</b> Quality gate failed: trailing earnings are not positive, so there is no meaningful P/E. The latest filed year shows negative trailing earnings, while free cash flow stayed positive at $1.7B. The stock screens cheap on cash flow; the gate fails it on earnings, because a price built on a recovery the filing has not delivered is how value traps work.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$29</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:5.8%;width:4.2%;background:#f85149"></div><div class="rrpct" style="left:calc(5.8% - 8px);transform:translateX(-100%);color:#f85149">-8%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$43</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:17.9%;background:#58a6ff"></div><div class="rrpct" style="left:calc(27.9% + 8px);color:#58a6ff">+36%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$51</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:30.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(40.5% + 8px);color:#3fb950">+61%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $32</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$29 (-8%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$43 (+36%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$51 (+61%)</td></tr>
+</table>
+<p class="mut">33 analysts: 8 strong buy · 17 buy · 7 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 51% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 20, 2027</b> (yfinance). Consensus expects about $0.64 of EPS on $5.7B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 72 sessions ago. RSI is 45; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The filing itself.</b> Quality gate failed: trailing earnings are not positive, so there is no meaningful P/E. A stock can screen cheap for years on numbers like these; value traps are named for exactly this shape.</li><li><b>The fall itself.</b> Down 26% from its high and 15% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>HAL: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $31.66, against a base target of $43 (+36%), a bear target of $29 (-8%) and a bull target of $51.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($29), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

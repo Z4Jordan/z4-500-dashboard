@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORCL pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ORCL.html">Overview</a> · <a href="ORCL-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ORCL <span style="color:#8b949e;font-size:20px">Oracle Corporation</span></h1>
+<div><span class="big">$97.52</span> <span style="color:#f85149">-9.4% today</span>
+<span class="mut">· Information Technology · Software - Infrastructure · Austin, TX</span></div>
+<p>Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$225</b> (+131%) · Bear $110 (+13%) · Bull $400 (+310%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Analysts are already bullish: little left to re-rate</div><div class="vwhy">▸ Z4 Score 46 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>46 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 15 of 47 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,175 11,173 14,170 17,169 21,168 24,188 27,195 30,199 33,196 36,204 40,203 43,193 46,188 49,191 52,189 55,189 59,191 62,189 65,191 68,190 71,193 74,192 78,193 81,195 84,188 87,183 90,185 93,192 97,195 100,194 103,203 106,208 109,204 112,205 116,201 119,207 122,209 125,212 128,215 131,219 135,223 138,230 141,238 144,233 147,222 150,219 154,221 157,222 160,219 163,224 166,222 169,222 172,229 176,234 179,230 182,229 185,227 188,231 191,228 195,228 198,225 201,223 204,225 207,226 210,228 214,216 217,220 220,223 223,222 226,223 229,225 233,223 236,227 239,224 242,229 245,230 248,233 252,235 255,236 258,229 261,231 264,230 267,231 271,233 274,232 277,236 280,236 283,222 286,216 290,210 293,204 296,206 299,204 302,201 305,196 309,205 312,208 315,208 318,214 321,215 324,217 327,209 331,202 334,198 337,191 340,190 343,189 346,191 350,197 353,194 356,189 359,192 362,197 365,201 369,196 372,194 375,192 378,192 381,193 384,183 388,165 391,147 394,150 397,161 400,156 403,175 407,176 410,181 413,185 416,199 419,199 422,192 426,195 429,199 432,199 435,206 438,214 441,220 445,225 448,228 451,228 454,229 457,233 460,235 464,232 467,233 470,234 473,231 476,234 479,241 483,244 486,241 489,247 492,245 495,250 498,245 501,246 505,251 508,255 511,251 514,251 517,253 520,245 524,243 527,233 530,230 533,231 536,232 539,229 543,225 546,230 549,223 552,221 555,226 558,229 562,232 565,231 568,233 571,229 574,232 577,230 581,227 584,225 587,225 590,227 593,233 596,230 600,223 603,219 606,216 609,217 612,224 615,226 619,230 622,234 625,232 628,226 631,228 634,227 638,227 641,231 644,235 647,237 650,240 653,236 656,237 660,236 663,232 666,232 669,230 672,231 675,238 679,233 682,236 685,231 688,242 691,238 694,244 698,242 701,241 704,243 707,246 710,245 713,245 717,242 720,230 723,234 726,242 729,251 732,245 736,247 739,254 742,254 745,251 748,252 751,243 755,245 758,246 761,251 764,254 767,255 770,258 774,266 777,256 780,259 783,264 786,261 789,258 793,259 796,261 799,260 802,269" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="259" x2="802" y2="259" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="263" fill="#f85149" font-size="13" font-weight="700">Bear $110</text><line x1="8" y1="164" x2="802" y2="164" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="168" fill="#e6edf3" font-size="13" font-weight="700">Base $225</text><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $400</text><circle cx="802" cy="269" r="4.5" fill="#e6edf3"/><text x="796" y="257" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $98</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Oracle Corporation grew revenue +17.4% last year to $67.4B, though free cash flow was negative in the latest year. The stock is 60% below its 52-week high and its trend has turned down (death cross, 228 sessions old). Analysts remain firmly behind it: 15 of 47 strong buys, median target +131% away. Quality is not the question here; a signal is. The business grades 46 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The street already loves it (4.1 of 5, median target +131%). When everyone agrees, the agreement is in the price.</li><li>The long-horizon grade is 46 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:5%"></i></div><b>5</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:92%"></i></div><b>92</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:48%"></i></div><b>48</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide.</p>
+<p class="mut">Austin, TX, United States · 141,000 employees · oracle.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="68" width="47" height="62" rx="3" fill="#58a6ff"/><text x="37" y="63" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$40.5B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="65" width="47" height="65" rx="3" fill="#58a6ff"/><text x="110" y="60" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$42.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="53" width="47" height="77" rx="3" fill="#58a6ff"/><text x="183" y="48" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$50.0B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="49" width="47" height="81" rx="3" fill="#58a6ff"/><text x="257" y="44" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$53.0B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="330" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$57.4B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$67.4B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AKAM</td><td class='v'>42.3</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>56</td><td class='v'>66</td></tr><tr><td>CPAY</td><td class='v'>25.6</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>59</td><td class='v'>13</td></tr><tr><td>CRWD</td><td class='v'>2673.1</td><td class='v'>75%</td><td class='v'>+22%</td><td class='v'>53</td><td class='v'>5</td></tr><tr><td>CRWV</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+168%</td><td class='v'>26</td><td class='v'>n/a</td></tr><tr><td>FFIV</td><td class='v'>31.6</td><td class='v'>82%</td><td class='v'>+11%</td><td class='v'>57</td><td class='v'>55</td></tr><tr><td>FTNT</td><td class='v'>58.1</td><td class='v'>80%</td><td class='v'>+14%</td><td class='v'>60</td><td class='v'>24</td></tr><tr><td>GDDY</td><td class='v'>13.8</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>41</td><td class='v'>91</td></tr><tr><td>GEN</td><td class='v'>16.3</td><td class='v'>78%</td><td class='v'>+27%</td><td class='v'>43</td><td class='v'>82</td></tr><tr><td>MDB</td><td class='v'>176.9</td><td class='v'>72%</td><td class='v'>+23%</td><td class='v'>46</td><td class='v'>35</td></tr><tr><td>MSFT</td><td class='v'>23.5</td><td class='v'>68%</td><td class='v'>+18%</td><td class='v'>63</td><td class='v'>44</td></tr><tr><td>NET</td><td class='v'>n/a</td><td class='v'>75%</td><td class='v'>+30%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>NTAP</td><td class='v'>22.0</td><td class='v'>71%</td><td class='v'>+5%</td><td class='v'>59</td><td class='v'>71</td></tr><tr><td>OKTA</td><td class='v'>109.3</td><td class='v'>77%</td><td class='v'>+12%</td><td class='v'>40</td><td class='v'>27</td></tr><tr class="hl"><td>ORCL</td><td class='v'>15.3</td><td class='v'>n/a</td><td class='v'>+17%</td><td class='v'>46</td><td class='v'>n/a</td></tr><tr><td>PANW</td><td class='v'>933.2</td><td class='v'>70%</td><td class='v'>+24%</td><td class='v'>51</td><td class='v'>9</td></tr><tr><td>PLTR</td><td class='v'>124.4</td><td class='v'>82%</td><td class='v'>+56%</td><td class='v'>50</td><td class='v'>8</td></tr><tr><td>SNPS</td><td class='v'>71.2</td><td class='v'>77%</td><td class='v'>+15%</td><td class='v'>49</td><td class='v'>37</td></tr><tr><td>TWLO</td><td class='v'>23.7</td><td class='v'>49%</td><td class='v'>+14%</td><td class='v'>57</td><td class='v'>n/a</td></tr><tr><td>VRSN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr><td>XYZ</td><td class='v'>104.0</td><td class='v'>43%</td><td class='v'>+0%</td><td class='v'>44</td><td class='v'>26</td></tr><tr><td>ZS</td><td class='v'>n/a</td><td class='v'>77%</td><td class='v'>+25%</td><td class='v'>31</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Software - Infrastructure name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$67.4B</div><div class="mut">+17.4% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-23.7B</div><div class="mut">Positive 3 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">40%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.00%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ORCL-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>15.3</td><td class='mut'>Sector peer median 42.3</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-60%</td><td class="mut">Price vs 200-day average: -35%</td></tr>
+</table>
+<p>At 15.3x trailing earnings against a peer median of 42.3x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$110</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.4%;background:#f85149"></div><div class="rrpct" style="left:calc(16.4% + 8px);color:#f85149">+13%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$225</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:65.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(75.4% + 8px);color:#58a6ff">+131%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$400</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:155.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(165.1% + 8px);color:#3fb950">+310%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $98</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$110 (+13%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$225 (+131%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$400 (+310%)</td></tr>
+</table>
+<p class="mut">47 analysts: 15 strong buy · 25 buy · 6 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 123% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: December 14, 2026</b> (yfinance). Consensus expects about $1.89 of EPS on $21.3B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 228 sessions ago. RSI is 35; volume ran 1.5x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 60% from its high and 38% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Disagreement.</b> Analyst targets span $110 to $400: the future here is genuinely contested, not settled.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ORCL: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $97.52, against a base target of $225 (+131%), a bear target of $110 (+13%) and a bull target of $400.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($110), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBM pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="IBM.html">Overview</a> · <a href="IBM-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>IBM <span style="color:#8b949e;font-size:20px">IBM</span></h1>
+<div><span class="big">$270.61</span> <span style="color:#f85149">-1.5% today</span>
+<span class="mut">· Information Technology · Information Technology Services · Armonk, NY</span></div>
+<p>International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$267</b> (-1%) · Bear $174 (-36%) · Bull $300 (+11%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Free cash flow $12.1B, positive 5 of 5 years</div><div class="vwhy">▸ Z4 Score 46 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>46 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>73 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 8 of 31 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,63 11,63 14,61 17,60 21,56 24,59 27,61 30,62 33,71 36,70 40,75 43,74 46,71 49,70 52,69 55,68 59,67 62,72 65,81 68,89 71,83 74,72 78,81 81,71 84,69 87,57 90,71 93,62 97,79 100,67 103,89 106,79 109,84 112,87 116,81 119,85 122,84 125,61 128,65 131,53 135,84 138,92 141,91 144,77 147,81 150,86 154,115 157,135 160,131 163,137 166,133 169,140 172,139 176,191 179,182 182,169 185,162 188,165 191,166 195,157 198,150 201,140 204,136 207,145 210,150 214,152 217,153 220,156 223,151 226,140 229,147 233,149 236,163 239,152 242,164 245,163 248,163 252,171 255,170 258,162 261,160 264,153 267,155 271,157 274,163 277,170 280,179 283,169 286,165 290,158 293,148 296,145 299,144 302,141 305,147 309,179 312,178 315,184 318,176 321,185 324,179 327,177 331,181 334,182 337,187 340,179 343,178 346,188 350,195 353,202 356,196 359,195 362,189 365,190 369,186 372,142 375,141 378,146 381,139 384,125 388,73 391,38 394,24 397,61 400,67 403,93 407,99 410,104 413,112 416,109 419,113 422,118 426,115 429,128 432,148 435,144 438,124 441,127 445,134 448,114 451,104 454,99 457,91 460,86 464,70 467,60 470,66 473,77 476,89 479,85 483,198 486,207 489,195 492,205 495,204 498,208 501,216 505,214 508,203 511,199 514,182 517,184 520,191 524,188 527,184 530,170 533,169 536,173 539,167 543,166 546,162 549,166 552,164 555,169 558,177 562,171 565,164 568,170 571,167 574,174 577,169 581,176 584,162 587,167 590,169 593,173 596,173 600,168 603,168 606,172 609,160 612,169 615,155 619,146 622,147 625,164 628,163 631,176 634,172 638,173 641,171 644,180 647,183 650,190 653,191 656,191 660,182 663,187 666,189 669,189 672,190 675,181 679,180 682,180 685,174 688,179 691,169 694,172 698,166 701,157 704,142 707,141 710,139 713,139 717,144 720,139 723,131 726,132 729,140 732,144 736,138 739,149 742,152 745,150 748,150 751,144 755,150 758,146 761,153 764,171 767,175 770,183 774,182 777,168 780,164 783,152 786,145 789,149 793,147 796,137 799,103 802,109" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="261" x2="802" y2="261" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="265" fill="#f85149" font-size="13" font-weight="700">Bear $174</text><line x1="8" y1="115" x2="802" y2="115" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="119" fill="#e6edf3" font-size="13" font-weight="700">Base $267</text><line x1="8" y1="63" x2="802" y2="63" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="67" fill="#3fb950" font-size="13" font-weight="700">Bull $300</text><circle cx="802" cy="109" r="4.5" fill="#e6edf3"/><text x="796" y="97" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $271</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>IBM grew revenue +7.6% last year to $67.5B at a 58% gross margin, and turned $12.1B of it into free cash flow. The stock is 17% below its 52-week high and its trend is tangled around its long averages. Analysts lean mildly positive (13 of 31 are holds), with median target -1% away. Quality and price agree for once: the business grades 46 of 100 and its price, against sector peers, grades 73.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The growth is funded by the business itself: $12.1B of free cash flow last year, positive in each of the last five.</li><li>The long-horizon grade is 46 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:18%"></i></div><b>18</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:38%"></i></div><b>38</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:67%"></i></div><b>67</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate.</p>
+<p class="mut">Armonk, NY, United States · 264,300 employees · ibm.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="37" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$55.2B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="110" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$57.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="183" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$60.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="257" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$61.9B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="330" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$62.8B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$67.5B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ACN</td><td class='v'>18.9</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>40</td><td class='v'>85</td></tr><tr><td>BR</td><td class='v'>20.0</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>41</td><td class='v'>77</td></tr><tr><td>CDW</td><td class='v'>21.5</td><td class='v'>22%</td><td class='v'>+7%</td><td class='v'>51</td><td class='v'>80</td></tr><tr><td>CTSH</td><td class='v'>12.0</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>44</td><td class='v'>92</td></tr><tr><td>FIS</td><td class='v'>3.9</td><td class='v'>37%</td><td class='v'>+5%</td><td class='v'>27</td><td class='v'>n/a</td></tr><tr class="hl"><td>IBM</td><td class='v'>23.0</td><td class='v'>58%</td><td class='v'>+8%</td><td class='v'>46</td><td class='v'>73</td></tr><tr><td>JKHY</td><td class='v'>23.9</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>53</td><td class='v'>25</td></tr><tr><td>LDOS</td><td class='v'>12.6</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>38</td><td class='v'>96</td></tr></table>
+<p class="mut">Peers are every Information Technology Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$67.5B</div><div class="mut">+7.6% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">58%</div><div class="mut"></div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$12.1B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">32%</div><div class="mut">Debt is 5.06 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="IBM-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>23.0</td><td class='mut'>Sector peer median 20.0</td></tr>
+<tr><td>Value Score</td><td class='v'>73 of 100</td><td class='mut'>Sector-relative price: P/E 23.0 · price/sales 3.7 · FCF yield 5.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 5.1 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-17%</td><td class="mut">Price vs 200-day average: 12%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 23.0x, against a peer median of 20.0x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$174</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-7.9%;width:17.9%;background:#f85149"></div><div class="rrpct" style="left:calc(-7.9% - 8px);transform:translateX(-100%);color:#f85149">-36%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$267</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.3%;width:0.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(9.3% - 8px);transform:translateX(-100%);color:#58a6ff">-1%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$300</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.4%;background:#3fb950"></div><div class="rrpct" style="left:calc(15.4% + 8px);color:#3fb950">+11%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $271</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$174 (-36%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$267 (-1%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$300 (+11%)</td></tr>
+</table>
+<p class="mut">31 analysts: 8 strong buy · 8 buy · 13 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 48% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 27, 2027</b> (yfinance). Consensus expects about $4.63 of EPS on $20.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 184 sessions. RSI is 69; volume ran 1.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>IBM: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $270.61, against a base target of $267 (-1%), a bear target of $174 (-36%) and a bull target of $300.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATO pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ATO.html">Overview</a> · <a href="ATO-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ATO <span style="color:#8b949e;font-size:20px">Atmos Energy</span></h1>
+<div><span class="big">$172.64</span> <span style="color:#f85149">-0.3% today</span>
+<span class="mut">· Utilities · Utilities - Regulated Gas · Dallas, TX</span></div>
+<p>Atmos Energy Corporation, together with its subsidiaries, engages in the regulated natural gas distribution, and pipeline and storage businesses in the United States.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$180</b> (+4%) · Bear $167 (-3%) · Bull $201 (+16%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Z4 Score 31 of 100: below the middle of this board</div><div class="vwhy">▸ Trend: death, +0% versus its 200-day average</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>31 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.4 of 5 · 2 of 18 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,189 11,188 14,207 17,210 21,208 24,207 27,201 30,190 33,203 36,197 40,196 43,209 46,206 49,203 52,201 55,202 59,199 62,200 65,204 68,197 71,208 74,205 78,211 81,207 84,208 87,204 90,201 93,199 97,192 100,192 103,203 106,201 109,214 112,215 116,200 119,198 122,212 125,212 128,210 131,209 135,199 138,185 141,187 144,187 147,187 150,175 154,167 157,159 160,152 163,148 166,157 169,153 172,144 176,136 179,135 182,135 185,128 188,113 191,112 195,117 198,114 201,120 204,121 207,120 210,129 214,125 217,113 220,105 223,109 226,113 229,120 233,122 236,142 239,140 242,137 245,137 248,130 252,130 255,121 258,123 261,119 264,104 267,109 271,105 274,100 277,89 280,97 283,109 286,107 290,116 293,108 296,115 299,116 302,131 305,133 309,109 312,120 315,119 318,112 321,118 324,99 327,106 331,109 334,111 337,123 340,136 343,140 346,135 350,135 353,144 356,140 359,160 362,151 365,154 369,162 372,156 375,154 378,150 381,157 384,171 388,189 391,198 394,191 397,193 400,194 403,184 407,195 410,196 413,188 416,193 419,185 422,187 426,187 429,187 432,185 435,187 438,180 441,173 445,168 448,162 451,163 454,175 457,171 460,154 464,168 467,151 470,153 473,164 476,157 479,142 483,147 486,162 489,148 492,150 495,152 498,162 501,147 505,148 508,143 511,148 514,142 517,150 520,166 524,172 527,172 530,173 533,175 536,176 539,184 543,195 546,189 549,187 552,185 555,185 558,186 562,183 565,179 568,183 571,199 574,190 577,192 581,183 584,193 587,196 590,198 593,191 596,191 600,184 603,192 606,189 609,196 612,204 615,212 619,209 622,217 625,217 628,217 631,225 634,234 638,238 641,243 644,243 647,239 650,240 653,237 656,242 660,243 663,239 666,235 669,227 672,230 675,223 679,219 682,215 685,210 688,208 691,208 694,193 698,205 701,194 704,194 707,163 710,170 713,175 717,174 720,183 723,176 726,169 729,159 732,163 736,151 739,158 742,166 745,165 748,156 751,155 755,153 758,152 761,152 764,172 767,173 770,186 774,188 777,179 780,167 783,160 786,161 789,169 793,168 796,166 799,161 802,163" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="189" x2="802" y2="189" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="193" fill="#f85149" font-size="13" font-weight="700">Bear $167</text><line x1="8" y1="129" x2="802" y2="129" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="133" fill="#e6edf3" font-size="13" font-weight="700">Base $180</text><line x1="8" y1="33" x2="802" y2="33" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="37" fill="#3fb950" font-size="13" font-weight="700">Bull $201</text><circle cx="802" cy="163" r="4.5" fill="#e6edf3"/><text x="796" y="151" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $173</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Atmos Energy grew revenue +5.9% last year to $5.0B, though free cash flow was negative in the latest year. The stock is 9% below its 52-week high and its trend has turned down (death cross, 100 sessions old). Analysts are lukewarm, with median target +4% away. Our call rests on the numbers: the long-horizon grade is 31 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 31 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>The trend state is death, with the price +0% versus its 200-day average.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:43%"></i></div><b>43</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:17%"></i></div><b>17</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:26%"></i></div><b>26</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:35%"></i></div><b>35</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Atmos Energy Corporation, together with its subsidiaries, engages in the regulated natural gas distribution, and pipeline and storage businesses in the United States. It operates through two segments, Distribution, and Pipeline and Storage. The Distribution segment is involved in the regulated natural gas distribution and related sales operations in eight states.</p>
+<p class="mut">Dallas, TX, United States · 5,526 employees · atmosenergy.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="59" width="47" height="71" rx="3" fill="#58a6ff"/><text x="37" y="54" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="110" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="41" width="47" height="89" rx="3" fill="#58a6ff"/><text x="183" y="36" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="257" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="32" width="47" height="98" rx="3" fill="#58a6ff"/><text x="330" y="27" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 30 Utilities names on this board: 23% in golden trends, median 3-month return +5.2%, median RSI 59.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>ATO</td><td class='v'>20.3</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>31</td><td class='v'>n/a</td></tr><tr><td>NI</td><td class='v'>22.9</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>41</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Utilities - Regulated Gas name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$5.0B</div><div class="mut">+5.9% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-2.1B</div><div class="mut">Positive 1 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">9%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.28%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ATO-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>20.3</td><td class='mut'>Sector peer median 22.9</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-9%</td><td class="mut">Price vs 200-day average: 0%</td></tr>
+</table>
+<p>At 20.3x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$167</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:8.4%;width:1.6%;background:#f85149"></div><div class="rrpct" style="left:calc(8.4% - 8px);transform:translateX(-100%);color:#f85149">-3%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$180</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:2.1%;background:#58a6ff"></div><div class="rrpct" style="left:calc(12.1% + 8px);color:#58a6ff">+4%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$201</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(18.2% + 8px);color:#3fb950">+16%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $173</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$167 (-3%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$180 (+4%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$201 (+16%)</td></tr>
+</table>
+<p class="mut">18 analysts: 2 strong buy · 4 buy · 12 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 19% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 03, 2027</b> (yfinance). Consensus expects about $2.59 of EPS on $1.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 100 sessions ago. RSI is 55; volume ran 1.0x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ATO: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $172.64, against a base target of $180 (+4%), a bear target of $167 (-3%) and a bull target of $201.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

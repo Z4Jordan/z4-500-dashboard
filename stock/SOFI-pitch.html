@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOFI pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="SOFI.html">Overview</a> · <a href="SOFI-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>SOFI <span style="color:#8b949e;font-size:20px">SoFi Technologies, Inc.</span></h1>
+<div><span class="big">$12.94</span> <span style="color:#f85149">-4.0% today</span>
+<span class="mut">· Financials · Credit Services · San Francisco, CA</span></div>
+<p>SoFi Technologies, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$19</b> (+50%) · Bear $12 (-7%) · Bull $30 (+132%)</p>
+</div>
+<div class="vpanel vp-ssell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">STRONG SELL</div>
+<div class="vwhy">▸ Profitable in only 2 of the last 5 years</div><div class="vwhy">▸ Business pillar 15 of 100, the model's lowest tier</div><div class="vwhy">▸ Down 56% from its high and in a downtrend</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>28 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.5 of 5 · 6 of 32 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,28 11,52 14,54 17,65 21,61 24,62 27,59 30,79 33,68 36,86 40,72 43,59 46,58 49,60 52,56 55,62 59,65 62,69 65,74 68,56 71,32 74,63 78,63 81,53 84,57 87,68 90,61 93,67 97,70 100,74 103,83 106,81 109,75 112,78 116,79 119,84 122,95 125,98 128,119 131,129 135,134 138,147 141,165 144,146 147,139 150,141 154,150 157,167 160,163 163,164 166,164 169,167 172,171 176,181 179,175 182,167 185,170 188,188 191,179 195,176 198,175 201,167 204,172 207,174 210,180 214,177 217,188 220,188 223,189 226,193 229,195 233,197 236,199 239,196 242,202 245,204 248,213 252,222 255,223 258,213 261,216 264,213 267,208 271,210 274,205 277,208 280,208 283,197 286,186 290,174 293,170 296,165 299,164 302,173 305,170 309,180 312,178 315,174 318,180 321,218 324,210 327,206 331,209 334,211 337,207 340,211 343,215 346,208 350,213 353,221 356,211 359,217 362,215 365,222 369,216 372,216 375,217 378,212 381,209 384,198 388,181 391,177 394,188 397,202 400,196 403,211 407,205 410,205 413,213 416,202 419,204 422,196 426,188 429,192 432,186 435,197 438,194 441,194 445,194 448,186 451,182 454,185 457,178 460,181 464,176 467,188 470,188 473,176 476,174 479,183 483,177 486,186 489,194 492,194 495,198 498,189 501,197 505,203 508,205 511,200 514,201 517,222 520,205 524,207 527,184 530,175 533,181 536,183 539,179 543,183 546,185 549,185 552,179 555,180 558,180 562,189 565,179 568,186 571,172 574,181 577,171 581,173 584,168 587,184 590,186 593,197 596,187 600,177 603,181 606,184 609,193 612,195 615,194 619,189 622,197 625,200 628,202 631,198 634,198 638,196 641,204 644,201 647,204 650,212 653,213 656,215 660,214 663,215 666,213 669,215 672,216 675,217 679,214 682,222 685,222 688,235 691,224 694,231 698,234 701,229 704,226 707,228 710,230 713,232 717,206 720,196 723,190 726,201 729,203 732,201 736,193 739,211 742,209 745,201 748,206 751,208 755,216 758,219 761,227 764,235 767,237 770,245 774,259 777,251 780,254 783,251 786,247 789,245 793,240 796,241 799,245 802,253" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="266" x2="802" y2="266" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="270" fill="#f85149" font-size="13" font-weight="700">Bear $12</text><line x1="8" y1="165" x2="802" y2="165" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="169" fill="#e6edf3" font-size="13" font-weight="700">Base $19</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $30</text><circle cx="802" cy="253" r="4.5" fill="#e6edf3"/><text x="796" y="241" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $13</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>SoFi Technologies, Inc. grew revenue +23.1% last year to $619M, though free cash flow was negative in the latest year. The stock is 56% below its 52-week high and its trend has turned down (death cross, 190 sessions old). Analysts lean mildly positive (12 of 32 are holds), with median target +50% away. Our call rests on the numbers: the long-horizon grade is 28 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>This is not one bad quarter: net income was positive in only 2 of the last five years, so the earnings record itself is unreliable.</li><li>The Business pillar (margins, cash consistency, balance sheet) grades 15 of 100, which at 40% of the Z4 Score is what pulls the whole grade to 28.</li><li>The price action agrees with the filing: 56% below the 52-week high with the trend turned down.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:11%"></i></div><b>11</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:55%"></i></div><b>55</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:15%"></i></div><b>15</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>SoFi Technologies, Inc. provides various financial services in the United States, Latin America, Canada, and Hong Kong. The company operates through three segments: Lending, Technology Platform, and Financial Services. It offers lending and financial services and products that allows its members to borrow, save, spend, invest, and protect money; and personal loans, student loans, home loans, and related services.</p>
+<p class="mut">San Francisco, CA, United States · 6,100 employees · sofi.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="113" width="47" height="17" rx="3" fill="#58a6ff"/><text x="37" y="108" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$103M</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="89" width="47" height="41" rx="3" fill="#58a6ff"/><text x="110" y="84" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$248M</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="67" width="47" height="63" rx="3" fill="#58a6ff"/><text x="183" y="62" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$377M</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="60" width="47" height="70" rx="3" fill="#58a6ff"/><text x="257" y="55" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$421M</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="46" width="47" height="84" rx="3" fill="#58a6ff"/><text x="330" y="41" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$503M</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$619M</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AXP</td><td class='v'>17.4</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>45</td><td class='v'>26</td></tr><tr><td>COF</td><td class='v'>9.8</td><td class='v'>n/a</td><td class='v'>+36%</td><td class='v'>43</td><td class='v'>72</td></tr><tr><td>MA</td><td class='v'>34.9</td><td class='v'>n/a</td><td class='v'>+16%</td><td class='v'>51</td><td class='v'>4</td></tr><tr><td>PYPL</td><td class='v'>11.0</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>34</td><td class='v'>40</td></tr><tr class="hl"><td>SOFI</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>28</td><td class='v'>n/a</td></tr><tr><td>SYF</td><td class='v'>6.9</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>46</td><td class='v'>75</td></tr><tr><td>V</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+15%</td><td class='v'>59</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Credit Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$619M</div><div class="mut">+23.1% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-4.0B</div><div class="mut">Positive 0 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">5%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+18.0%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="SOFI-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>23.1</td><td class='mut'>Sector peer median 17.4</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-56%</td><td class="mut">Price vs 200-day average: -23%</td></tr>
+</table>
+<p>At 23.1x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$12</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:6.4%;width:3.6%;background:#f85149"></div><div class="rrpct" style="left:calc(6.4% - 8px);transform:translateX(-100%);color:#f85149">-7%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$19</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:25.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(35.0% + 8px);color:#58a6ff">+50%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$30</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:65.9%;background:#3fb950"></div><div class="rrpct" style="left:calc(75.9% + 8px);color:#3fb950">+132%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $13</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$12 (-7%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$19 (+50%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$30 (+132%)</td></tr>
+</table>
+<p class="mut">32 analysts: 6 strong buy · 10 buy · 12 hold · 3 sell · 1 strong sell (Finnhub, monthly). Targets span 87% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 29, 2027</b> (yfinance). Consensus expects about $0.20 of EPS on $1.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 190 sessions ago. RSI is 36; volume ran 1.1x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 56% from its high and 29% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Disagreement.</b> Analyst targets span $12 to $30: the future here is genuinely contested, not settled.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +50% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>SOFI: Strong Sell</h2>
+<p><span class="zb zb5">Strong Sell</span> at $12.94, against a base target of $19 (+50%), a bear target of $12 (-7%) and a bull target of $30.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

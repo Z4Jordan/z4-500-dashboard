@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBOE pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="CBOE.html">Overview</a> · <a href="CBOE-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>CBOE <span style="color:#8b949e;font-size:20px">Cboe Global Markets</span></h1>
+<div><span class="big">$371.25</span> <span style="color:#3fb950">+0.4% today</span>
+<span class="mut">· Financials · Financial Data & Stock Exchanges · Chicago, IL</span></div>
+<p>Cboe Global Markets, Inc., through its subsidiaries, operates as a derivatives and securities exchange network that delivers trading, clearing, and investment solutions in the United States and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$357</b> (-4%) · Bear $299 (-19%) · Bull $461 (+24%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ Value Score 12 of 100: among its sector's priciest</div><div class="vwhy">▸ Nothing is broken: the trend is intact</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>65 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>12 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.5 of 5 · 2 of 25 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,240 11,242 14,241 17,241 21,246 24,243 27,241 30,248 33,246 36,242 40,246 43,247 46,243 49,240 52,238 55,238 59,238 62,240 65,244 68,247 71,242 74,244 78,239 81,234 84,233 87,230 90,227 93,225 97,223 100,220 103,222 106,221 109,217 112,218 116,224 119,226 122,230 125,229 128,229 131,230 135,225 138,223 141,219 144,221 147,213 150,220 154,225 157,223 160,219 163,210 166,208 169,207 172,205 176,203 179,201 182,202 185,201 188,193 191,195 195,188 198,192 201,195 204,191 207,193 210,207 214,209 217,203 220,203 223,201 226,200 229,206 233,209 236,209 239,212 242,210 245,216 248,213 252,220 255,211 258,212 261,213 264,203 267,197 271,197 274,196 277,198 280,197 283,192 286,192 290,187 293,183 296,193 299,188 302,193 305,195 309,192 312,189 315,194 318,189 321,187 324,192 327,165 331,153 334,147 337,145 340,153 343,143 346,141 350,135 353,124 356,132 359,128 362,124 365,128 369,130 372,139 375,134 378,137 381,144 384,147 388,157 391,191 394,217 397,207 400,206 403,211 407,212 410,202 413,191 416,196 419,197 422,199 426,228 429,239 432,244 435,237 438,236 441,244 445,249 448,251 451,262 454,251 457,246 460,244 464,248 467,235 470,228 473,225 476,225 479,215 483,218 486,215 489,215 492,219 495,214 498,218 501,211 505,207 508,207 511,203 514,195 517,184 520,195 524,181 527,194 530,204 533,208 536,203 539,206 543,207 546,210 549,201 552,199 555,196 558,197 562,201 565,212 568,198 571,191 574,184 577,183 581,179 584,178 587,181 590,191 593,183 596,197 600,193 603,193 606,198 609,199 612,204 615,211 619,207 622,222 625,222 628,225 631,219 634,221 638,225 641,223 644,225 647,234 650,239 653,231 656,217 660,215 663,221 666,214 669,214 672,210 675,197 679,187 682,194 685,199 688,191 691,183 694,176 698,184 701,176 704,172 707,162 710,149 713,155 717,166 720,170 723,176 726,154 729,140 732,145 736,144 739,136 742,136 745,137 748,124 751,120 755,120 758,113 761,111 764,119 767,129 770,131 774,131 777,135 780,126 783,138 786,138 789,130 793,124 796,119 799,118 802,116" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="191" x2="802" y2="191" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="195" fill="#f85149" font-size="13" font-weight="700">Bear $299</text><line x1="8" y1="131" x2="802" y2="131" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="135" fill="#e6edf3" font-size="13" font-weight="700">Base $357</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $461</text><circle cx="802" cy="116" r="4.5" fill="#e6edf3"/><text x="796" y="104" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $371</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Cboe Global Markets grew revenue +15.1% last year to $4.7B at a 52% gross margin, and turned $1.7B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +23% versus its 200-day average. Analysts lean mildly positive (12 of 25 are holds), with median target -4% away. Quality is not the question here; price is. The business grades 65 of 100 while the price, against its sector, grades 12: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 52% gross margin, free cash flow positive 5 of the last 5 years, and debt of just 0.9 years of that cash flow.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 12 of 100, near the expensive end of this board.</li><li>The stock trades +23% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:75%"></i></div><b>75</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:33%"></i></div><b>33</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:76%"></i></div><b>76</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:72%"></i></div><b>72</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Cboe Global Markets, Inc., through its subsidiaries, operates as a derivatives and securities exchange network that delivers trading, clearing, and investment solutions in the United States and internationally. It operates through five segments: Options, North American Equities, Europe and Asia Pacific, Futures, and Global FX.</p>
+<p class="mut">Chicago, IL, United States · 1,661 employees · cboe.com</p>
+<p><b>Customer concentration:</b> in fiscal 2025, its largest customer was 10% of revenue; its top 10 customers together were 57% (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="55" width="47" height="75" rx="3" fill="#58a6ff"/><text x="37" y="50" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="53" width="47" height="77" rx="3" fill="#58a6ff"/><text x="110" y="48" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="183" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.0B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="47" width="47" height="83" rx="3" fill="#58a6ff"/><text x="257" y="42" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="330" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.1B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>CBOE</td><td class='v'>26.4</td><td class='v'>52%</td><td class='v'>+15%</td><td class='v'>65</td><td class='v'>12</td></tr><tr><td>CME</td><td class='v'>26.2</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>53</td><td class='v'>41</td></tr><tr><td>COIN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>36</td><td class='v'>n/a</td></tr><tr><td>ICE</td><td class='v'>24.1</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>45</td><td class='v'>26</td></tr><tr><td>MCO</td><td class='v'>30.0</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>58</td><td class='v'>8</td></tr><tr><td>MSCI</td><td class='v'>35.0</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>NDAQ</td><td class='v'>30.4</td><td class='v'>64%</td><td class='v'>+12%</td><td class='v'>54</td><td class='v'>15</td></tr><tr><td>SPGI</td><td class='v'>27.9</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>52</td><td class='v'>11</td></tr></table>
+<p class="mut">Peers are every Financial Data & Stock Exchanges name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.7B</div><div class="mut">+15.1% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">52%</div><div class="mut">Operating 31%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.7B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">21%</div><div class="mut">Debt is 0.86 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="CBOE-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>26.4</td><td class='mut'>Sector peer median 27.9</td></tr>
+<tr><td>Value Score</td><td class='v'>12 of 100</td><td class='mut'>Sector-relative price: P/E 26.4 · price/book 6.5 · dividend yield 0.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 21%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-1%</td><td class="mut">Price vs 200-day average: 23%</td></tr>
+</table>
+<p>At 26.4x trailing earnings against a peer median of 27.9x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 26.4 · price/book 6.5 · dividend yield 0.7%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$299</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:0.3%;width:9.7%;background:#f85149"></div><div class="rrpct" style="left:calc(0.3% - 8px);transform:translateX(-100%);color:#f85149">-19%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$357</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:8.1%;width:1.9%;background:#58a6ff"></div><div class="rrpct" style="left:calc(8.1% - 8px);transform:translateX(-100%);color:#58a6ff">-4%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$461</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:12.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(22.1% + 8px);color:#3fb950">+24%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $371</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$299 (-19%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$357 (-4%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$461 (+24%)</td></tr>
+</table>
+<p class="mut">25 analysts: 2 strong buy · 10 buy · 12 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 45% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 05, 2027</b> (yfinance). Consensus expects about $3.61 of EPS on $726M of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 31 sessions old. RSI is 64; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Customer concentration.</b> Its largest customer was 10% of revenue in fiscal 2025; the loss or pause of that relationship is a real revenue event.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>CBOE: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $371.25, against a base target of $357 (-4%), a bear target of $299 (-19%) and a bull target of $461.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($299), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

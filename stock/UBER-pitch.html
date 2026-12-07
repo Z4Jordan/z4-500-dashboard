@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UBER pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="UBER.html">Overview</a> · <a href="UBER-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>UBER <span style="color:#8b949e;font-size:20px">Uber</span></h1>
+<div><span class="big">$64.56</span> <span style="color:#f85149">-1.2% today</span>
+<span class="mut">· Industrials · Software - Application · San Francisco, CA</span></div>
+<p>Uber Technologies, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$99</b> (+54%) · Bear $70 (+8%) · Bull $150 (+132%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Profitable in only 3 of the last 5 years</div><div class="vwhy">▸ Down 30% from its high and in a downtrend</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>38 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>58 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 16 of 58 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,188 11,187 14,183 17,193 21,207 24,203 27,204 30,213 33,216 36,221 40,219 43,220 46,215 49,216 52,215 55,215 59,214 62,213 65,214 68,211 71,216 74,203 78,201 81,197 84,203 87,205 90,203 93,206 97,206 100,205 103,208 106,207 109,211 112,212 116,213 119,215 122,219 125,214 128,218 131,216 135,224 138,236 141,232 144,233 147,236 150,237 154,244 157,243 160,247 163,245 166,239 169,238 172,236 176,245 179,243 182,239 185,233 188,231 191,230 195,229 198,228 201,231 204,232 207,236 210,240 214,233 217,238 220,237 223,234 226,225 229,228 233,232 236,236 239,232 242,240 245,238 248,245 252,249 255,247 258,241 261,242 264,241 267,241 271,242 274,240 277,242 280,245 283,240 286,238 290,226 293,228 296,227 299,226 302,226 305,231 309,233 312,234 315,229 318,235 321,234 324,234 327,232 331,236 334,238 337,221 340,228 343,231 346,229 350,229 353,233 356,233 359,232 362,232 365,235 369,234 372,236 375,241 378,246 381,245 384,244 388,245 391,236 394,242 397,242 400,240 403,245 407,246 410,246 413,250 416,248 419,250 422,239 426,237 429,244 432,242 435,243 438,248 441,236 445,240 448,229 451,231 454,241 457,239 460,234 464,240 467,234 470,236 473,234 476,234 479,235 483,241 486,239 489,235 492,240 495,241 498,242 501,246 505,250 508,258 511,252 514,245 517,243 520,246 524,246 527,242 530,241 533,252 536,245 539,233 543,224 546,223 549,232 552,230 555,230 558,233 562,234 565,224 568,223 571,222 574,221 577,218 581,223 584,227 587,222 590,231 593,232 596,229 600,230 603,230 606,238 609,244 612,239 615,242 619,239 622,243 625,244 628,244 631,245 634,244 638,247 641,248 644,249 647,248 650,252 653,248 656,251 660,253 663,252 666,248 669,249 672,251 675,246 679,242 682,242 685,243 688,249 691,243 694,246 698,247 701,250 704,253 707,249 710,256 713,257 717,258 720,260 723,259 726,260 729,256 732,256 736,247 739,250 742,251 745,243 748,246 751,245 755,249 758,247 761,247 764,250 767,250 770,259 774,265 777,263 780,261 783,257 786,256 789,258 793,258 796,257 799,260 802,262" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="247" x2="802" y2="247" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="251" fill="#f85149" font-size="13" font-weight="700">Bear $70</text><line x1="8" y1="165" x2="802" y2="165" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="169" fill="#e6edf3" font-size="13" font-weight="700">Base $99</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $150</text><circle cx="802" cy="262" r="4.5" fill="#e6edf3"/><text x="796" y="250" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $65</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Uber grew revenue +18.3% last year to $52.0B, and turned $9.8B of it into free cash flow. The stock is 30% below its 52-week high and its trend has turned down (death cross, 230 sessions old). Analysts remain firmly behind it: 16 of 58 strong buys, median target +54% away. Our call rests on the numbers: the long-horizon grade is 38 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>This is not one bad quarter: net income was positive in only 3 of the last five years, so the earnings record itself is unreliable.</li><li>The price action agrees with the filing: 30% below the 52-week high with the trend turned down.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:5%"></i></div><b>5</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:78%"></i></div><b>78</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:27%"></i></div><b>27</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:41%"></i></div><b>41</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Uber Technologies, Inc. develops and operates proprietary technology applications in the United States, Canada, Latin America, Europe, the Middle East, Africa, and the Asia Pacific. The company operates through three segments: Mobility, Delivery, and Freight.</p>
+<p class="mut">San Francisco, CA, United States · 37,300 employees · uber.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="108" width="47" height="22" rx="3" fill="#58a6ff"/><text x="37" y="103" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="95" width="47" height="35" rx="3" fill="#58a6ff"/><text x="110" y="90" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="67" width="47" height="63" rx="3" fill="#58a6ff"/><text x="183" y="62" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$31.9B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="56" width="47" height="74" rx="3" fill="#58a6ff"/><text x="257" y="51" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$37.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="330" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$44.0B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$52.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ADBE</td><td class='v'>12.2</td><td class='v'>89%</td><td class='v'>+11%</td><td class='v'>49</td><td class='v'>89</td></tr><tr><td>ADP</td><td class='v'>28.4</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr><td>ADSK</td><td class='v'>27.5</td><td class='v'>91%</td><td class='v'>+18%</td><td class='v'>53</td><td class='v'>64</td></tr><tr><td>ANT</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>CDNS</td><td class='v'>58.2</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>55</td><td class='v'>25</td></tr><tr><td>CRM</td><td class='v'>16.4</td><td class='v'>78%</td><td class='v'>+10%</td><td class='v'>56</td><td class='v'>85</td></tr><tr><td>DDOG</td><td class='v'>259.1</td><td class='v'>80%</td><td class='v'>+28%</td><td class='v'>55</td><td class='v'>17</td></tr><tr><td>FICO</td><td class='v'>18.0</td><td class='v'>n/a</td><td class='v'>+27%</td><td class='v'>35</td><td class='v'>75</td></tr><tr><td>INTU</td><td class='v'>15.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>44</td><td class='v'>86</td></tr><tr><td>MSTR</td><td class='v'>n/a</td><td class='v'>69%</td><td class='v'>+3%</td><td class='v'>34</td><td class='v'>n/a</td></tr><tr><td>NOW</td><td class='v'>50.6</td><td class='v'>78%</td><td class='v'>+21%</td><td class='v'>50</td><td class='v'>50</td></tr><tr><td>PAYX</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+16%</td><td class='v'>50</td><td class='v'>55</td></tr><tr><td>PTC</td><td class='v'>22.0</td><td class='v'>83%</td><td class='v'>-0%</td><td class='v'>47</td><td class='v'>58</td></tr><tr><td>ROP</td><td class='v'>19.4</td><td class='v'>69%</td><td class='v'>+12%</td><td class='v'>47</td><td class='v'>n/a</td></tr><tr><td>SHOP</td><td class='v'>85.9</td><td class='v'>48%</td><td class='v'>+30%</td><td class='v'>42</td><td class='v'>22</td></tr><tr><td>SNOW</td><td class='v'>n/a</td><td class='v'>67%</td><td class='v'>+29%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>TYL</td><td class='v'>53.7</td><td class='v'>46%</td><td class='v'>+9%</td><td class='v'>48</td><td class='v'>48</td></tr><tr class="hl"><td>UBER</td><td class='v'>37.8</td><td class='v'>n/a</td><td class='v'>+18%</td><td class='v'>38</td><td class='v'>58</td></tr><tr><td>WDAY</td><td class='v'>35.0</td><td class='v'>n/a</td><td class='v'>+13%</td><td class='v'>34</td><td class='v'>68</td></tr></table>
+<p class="mut">Peers are every Software - Application name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$52.0B</div><div class="mut">+18.3% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$9.8B</div><div class="mut">Positive 4 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">37%</div><div class="mut">Debt is 1.08 years of FCF</div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+17.7%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="UBER-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>37.8</td><td class='mut'>Sector peer median 28.4</td></tr>
+<tr><td>Value Score</td><td class='v'>58 of 100</td><td class='mut'>Sector-relative price: P/E 37.8 · price/sales 2.3 · FCF yield 7.4%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 4 of the last 5 years, debt 1.1 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-30%</td><td class="mut">Price vs 200-day average: -10%</td></tr>
+</table>
+<p>At 37.8x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$70</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:4.2%;background:#f85149"></div><div class="rrpct" style="left:calc(14.2% + 8px);color:#f85149">+8%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$99</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:26.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(36.8% + 8px);color:#58a6ff">+54%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$150</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:66.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(76.2% + 8px);color:#3fb950">+132%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $65</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$70 (+8%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$99 (+54%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$150 (+132%)</td></tr>
+</table>
+<p class="mut">58 analysts: 16 strong buy · 34 buy · 7 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 81% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 03, 2027</b> (yfinance). Consensus expects about $0.97 of EPS on $15.7B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 230 sessions ago. RSI is 40; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 30% from its high and 15% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Disagreement.</b> Analyst targets span $70 to $150: the future here is genuinely contested, not settled.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +54% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>UBER: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $64.56, against a base target of $99 (+54%), a bear target of $70 (+8%) and a bull target of $150.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

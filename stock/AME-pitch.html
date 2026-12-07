@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AME pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="AME.html">Overview</a> · <a href="AME-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>AME <span style="color:#8b949e;font-size:20px">Ametek</span></h1>
+<div><span class="big">$241.52</span> <span style="color:#f85149">-0.5% today</span>
+<span class="mut">· Industrials · Specialty Industrial Machinery · Berwyn, PA</span></div>
+<p>AMETEK, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$288</b> (+19%) · Bear $217 (-10%) · Bull $329 (+36%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Z4 Score 60 of 100: the middle of this board</div><div class="vwhy">▸ Value Score 24 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>60 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>24 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.8 of 5 · 2 of 25 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,253 11,252 14,253 17,258 21,250 24,245 27,248 30,246 33,248 36,252 40,248 43,246 46,241 49,237 52,237 55,237 59,236 62,239 65,242 68,236 71,232 74,227 78,232 81,234 84,233 87,235 90,231 93,232 97,225 100,224 103,229 106,216 109,213 112,216 116,217 119,216 122,212 125,205 128,210 131,203 135,201 138,203 141,200 144,196 147,194 150,194 154,190 157,202 160,200 163,194 166,192 169,195 172,193 176,197 179,188 182,194 185,187 188,184 191,180 195,190 198,191 201,205 204,213 207,208 210,206 214,209 217,224 220,226 223,226 226,224 229,229 233,231 236,235 239,229 242,221 245,224 248,231 252,235 255,236 258,226 261,219 264,219 267,219 271,220 274,198 277,193 280,190 283,191 286,191 290,199 293,198 296,188 299,187 302,193 305,198 309,190 312,194 315,194 318,201 321,203 324,189 327,198 331,198 334,191 337,179 340,191 343,195 346,195 350,197 353,196 356,195 359,202 362,206 365,214 369,208 372,211 375,208 378,200 381,205 384,207 388,206 391,210 394,203 397,202 400,201 403,205 407,206 410,199 413,213 416,205 419,204 422,197 426,195 429,196 432,185 435,178 438,191 441,189 445,179 448,185 451,185 454,178 457,186 460,190 464,186 467,195 470,196 473,193 476,191 479,195 483,191 486,192 489,186 492,186 495,189 498,185 501,186 505,179 508,177 511,175 514,178 517,189 520,181 524,178 527,174 530,156 533,155 536,161 539,157 543,159 546,153 549,149 552,153 555,155 558,156 562,164 565,175 568,182 571,182 574,177 577,178 581,172 584,175 587,187 590,189 593,196 596,193 600,191 603,185 606,185 609,187 612,191 615,178 619,192 622,190 625,194 628,190 631,184 634,178 638,171 641,169 644,167 647,162 650,160 653,162 656,167 660,164 663,160 666,160 669,156 672,165 675,167 679,165 682,163 685,162 688,168 691,165 694,166 698,168 701,167 704,162 707,182 710,180 713,175 717,169 720,166 723,160 726,178 729,177 732,165 736,185 739,210 742,200 745,183 748,183 751,181 755,179 758,177 761,188 764,190 767,188 770,196 774,211 777,196 780,203 783,203 786,198 789,188 793,176 796,177 799,175 802,178" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="220" x2="802" y2="220" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="224" fill="#f85149" font-size="13" font-weight="700">Bear $217</text><line x1="8" y1="96" x2="802" y2="96" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="100" fill="#e6edf3" font-size="13" font-weight="700">Base $288</text><line x1="8" y1="25" x2="802" y2="25" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="29" fill="#3fb950" font-size="13" font-weight="700">Bull $329</text><circle cx="802" cy="178" r="4.5" fill="#e6edf3"/><text x="796" y="166" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $242</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Ametek grew revenue +6.6% last year to $7.4B, and turned $1.7B of it into free cash flow. The stock is 6% below its 52-week high and its trend is intact, +3% versus its 200-day average. Analysts lean mildly positive (8 of 25 are holds), with median target +19% away. Our call rests on the numbers: the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 60 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 24 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:92%"></i></div><b>92</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:34%"></i></div><b>34</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:45%"></i></div><b>45</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:63%"></i></div><b>63</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>AMETEK, Inc. manufactures and sells electronic instruments (EIG) and electromechanical (EMG) devices in the United States and internationally. It operates through EIG and EMG segments.</p>
+<p class="mut">Berwyn, PA, United States · 22,500 employees · ametek.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="66" width="47" height="64" rx="3" fill="#58a6ff"/><text x="37" y="61" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="110" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="183" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="257" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.6B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="33" width="47" height="97" rx="3" fill="#58a6ff"/><text x="330" y="28" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.9B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.4B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>AME</td><td class='v'>34.1</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>60</td><td class='v'>24</td></tr><tr><td>CMI</td><td class='v'>18.6</td><td class='v'>25%</td><td class='v'>-1%</td><td class='v'>57</td><td class='v'>79</td></tr><tr><td>DOV</td><td class='v'>24.6</td><td class='v'>40%</td><td class='v'>+4%</td><td class='v'>53</td><td class='v'>n/a</td></tr><tr><td>EMR</td><td class='v'>34.9</td><td class='v'>53%</td><td class='v'>+5%</td><td class='v'>62</td><td class='v'>37</td></tr><tr><td>ETN</td><td class='v'>34.3</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>61</td><td class='v'>29</td></tr><tr><td>GEV</td><td class='v'>20.7</td><td class='v'>20%</td><td class='v'>+9%</td><td class='v'>61</td><td class='v'>56</td></tr><tr><td>GNRC</td><td class='v'>45.0</td><td class='v'>38%</td><td class='v'>-2%</td><td class='v'>53</td><td class='v'>30</td></tr><tr><td>IEX</td><td class='v'>32.9</td><td class='v'>45%</td><td class='v'>+6%</td><td class='v'>68</td><td class='v'>38</td></tr><tr><td>IR</td><td class='v'>24.8</td><td class='v'>44%</td><td class='v'>+6%</td><td class='v'>48</td><td class='v'>48</td></tr><tr><td>ITW</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>54</td><td class='v'>42</td></tr><tr><td>NDSN</td><td class='v'>34.1</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>66</td><td class='v'>31</td></tr><tr><td>OTIS</td><td class='v'>19.7</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>29</td><td class='v'>80</td></tr><tr><td>PH</td><td class='v'>32.7</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>61</td><td class='v'>32</td></tr><tr><td>ROK</td><td class='v'>32.1</td><td class='v'>50%</td><td class='v'>+8%</td><td class='v'>57</td><td class='v'>42</td></tr><tr><td>XYL</td><td class='v'>22.2</td><td class='v'>38%</td><td class='v'>+6%</td><td class='v'>42</td><td class='v'>68</td></tr></table>
+<p class="mut">Peers are every Specialty Industrial Machinery name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$7.4B</div><div class="mut">+6.6% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.7B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">14%</div><div class="mut">Debt is 1.37 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.52%</div><div class="mut">Payout 17% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="AME-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>34.1</td><td class='mut'>Sector peer median 32.1</td></tr>
+<tr><td>Value Score</td><td class='v'>24 of 100</td><td class='mut'>Sector-relative price: P/E 34.1 · price/sales 6.8 · FCF yield 3.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 1.4 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-6%</td><td class="mut">Price vs 200-day average: 3%</td></tr>
+</table>
+<p>At 34.1x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 34.1 · price/sales 6.8 · FCF yield 3.1%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$217</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:4.9%;width:5.1%;background:#f85149"></div><div class="rrpct" style="left:calc(4.9% - 8px);transform:translateX(-100%);color:#f85149">-10%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$288</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(19.7% + 8px);color:#58a6ff">+19%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$329</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:18.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(28.1% + 8px);color:#3fb950">+36%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $242</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$217 (-10%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$288 (+19%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$329 (+36%)</td></tr>
+</table>
+<p class="mut">25 analysts: 2 strong buy · 15 buy · 8 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 39% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 02, 2027</b> (yfinance). Consensus expects about $2.30 of EPS on $2.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 351 sessions old. RSI is 54; volume ran 0.5x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>We could be wrong, against the street.</b> The median analyst target is +19% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>AME: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $241.52, against a base target of $288 (+19%), a bear target of $217 (-10%) and a bull target of $329.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYF pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="SYF.html">Overview</a> · <a href="SYF-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>SYF <span style="color:#8b949e;font-size:20px">Synchrony Financial</span></h1>
+<div><span class="big">$66.01</span> <span style="color:#f85149">-0.8% today</span>
+<span class="mut">· Financials · Credit Services · Stamford, CT</span></div>
+<p>Synchrony Financial, together with its subsidiaries, operates as a consumer financial services company in the United States.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$88</b> (+33%) · Bear $63 (-5%) · Bull $103 (+56%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ P/E 7 against peers at 17</div><div class="vwhy">▸ Z4 Score 46 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>46 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>75 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.8 of 5 · 6 of 28 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,164 11,165 14,168 17,161 21,141 24,135 27,143 30,148 33,147 36,148 40,146 43,140 46,133 49,135 52,132 55,133 59,140 62,142 65,147 68,140 71,128 74,119 78,124 81,123 84,128 87,169 90,178 93,179 97,180 100,166 103,189 106,183 109,177 112,186 116,181 119,206 122,204 125,204 128,209 131,204 135,201 138,194 141,201 144,192 147,199 150,200 154,205 157,216 160,214 163,209 166,206 169,209 172,203 176,228 179,218 182,206 185,199 188,227 191,230 195,230 198,226 201,228 204,241 207,238 210,248 214,249 217,256 220,257 223,256 226,250 229,250 233,248 236,244 239,242 242,237 245,235 248,240 252,248 255,245 258,233 261,232 264,231 267,226 271,228 274,211 277,208 280,208 283,200 286,190 290,188 293,192 296,174 299,173 302,178 305,172 309,184 312,186 315,183 318,186 321,193 324,187 327,189 331,198 334,199 337,191 340,197 343,202 346,219 350,215 353,221 356,213 359,212 362,214 365,224 369,209 372,209 375,210 378,209 381,208 384,212 388,212 391,216 394,215 397,228 400,216 403,215 407,217 410,207 413,223 416,207 419,201 422,194 426,190 429,197 432,190 435,188 438,191 441,184 445,171 448,171 451,172 454,186 457,182 460,184 464,180 467,189 470,230 473,211 476,206 479,202 483,199 486,197 489,196 492,200 495,201 498,208 501,204 505,210 508,204 511,190 514,179 517,192 520,179 524,187 527,175 530,168 533,165 536,169 539,169 543,171 546,170 549,164 552,161 555,155 558,157 562,158 565,163 568,180 571,164 574,161 577,157 581,162 584,161 587,172 590,178 593,180 596,170 600,162 603,161 606,169 609,176 612,187 615,184 619,185 622,184 625,190 628,193 631,190 634,190 638,203 641,215 644,210 647,202 650,210 653,209 656,213 660,210 663,208 666,208 669,206 672,207 675,197 679,202 682,198 685,198 688,209 691,195 694,197 698,194 701,199 704,195 707,189 710,198 713,191 717,190 720,188 723,178 726,188 729,179 732,189 736,190 739,193 742,195 745,198 748,207 751,205 755,207 758,204 761,207 764,214 767,216 770,223 774,230 777,229 780,229 783,224 786,218 789,227 793,234 796,233 799,237 802,240" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="257" x2="802" y2="257" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="261" fill="#f85149" font-size="13" font-weight="700">Bear $63</text><line x1="8" y1="113" x2="802" y2="113" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="117" fill="#e6edf3" font-size="13" font-weight="700">Base $88</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $103</text><circle cx="802" cy="240" r="4.5" fill="#e6edf3"/><text x="796" y="228" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $66</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Synchrony Financial reported revenue of n/a last year. The stock is 24% below its 52-week high and its trend is tangled around its long averages. Analysts lean mildly positive (10 of 28 are holds), with median target +33% away. Quality and price agree for once: the business grades 46 of 100 and its price, against sector peers, grades 75.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>On trailing earnings the stock is cheaper than its own peer group (6.9x against a 17.4x median), unusual for the fastest grower in the set.</li><li>The long-horizon grade is 46 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:45%"></i></div><b>45</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:32%"></i></div><b>32</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Synchrony Financial, together with its subsidiaries, operates as a consumer financial services company in the United States. The company provides credit products, such as credit cards, commercial credit products, and consumer installment loans.</p>
+<p class="mut">Stamford, CT, United States · 20,000 employees · synchrony.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AXP</td><td class='v'>17.4</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>45</td><td class='v'>26</td></tr><tr><td>COF</td><td class='v'>9.8</td><td class='v'>n/a</td><td class='v'>+36%</td><td class='v'>43</td><td class='v'>72</td></tr><tr><td>MA</td><td class='v'>34.9</td><td class='v'>n/a</td><td class='v'>+16%</td><td class='v'>51</td><td class='v'>4</td></tr><tr><td>PYPL</td><td class='v'>11.0</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>34</td><td class='v'>40</td></tr><tr><td>SOFI</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>28</td><td class='v'>n/a</td></tr><tr class="hl"><td>SYF</td><td class='v'>6.9</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>46</td><td class='v'>75</td></tr><tr><td>V</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+15%</td><td class='v'>59</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Credit Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">n/a</div><div class="mut"></div></div><div class="stat"><div class="k">Return on equity</div><div class="n">21%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.03%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="SYF-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>6.9</td><td class='mut'>Sector peer median 17.4</td></tr>
+<tr><td>Value Score</td><td class='v'>75 of 100</td><td class='mut'>Sector-relative price: P/E 6.9 · price/book 1.3 · dividend yield 2.0%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 21%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-24%</td><td class="mut">Price vs 200-day average: -9%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 6.9x, against a peer median of 17.4x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$63</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:7.7%;width:2.3%;background:#f85149"></div><div class="rrpct" style="left:calc(7.7% - 8px);transform:translateX(-100%);color:#f85149">-5%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$88</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:16.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(26.7% + 8px);color:#58a6ff">+33%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$103</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:28.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(38.0% + 8px);color:#3fb950">+56%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $66</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$63 (-5%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$88 (+33%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$103 (+56%)</td></tr>
+</table>
+<p class="mut">28 analysts: 6 strong buy · 11 buy · 10 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 46% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 26, 2027</b> (yfinance). Consensus expects about $1.98 of EPS on $3.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 7 sessions. RSI is 30; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 24% from its high and 17% in three months.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>SYF: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $66.01, against a base target of $88 (+33%), a bear target of $63 (-5%) and a bull target of $103.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

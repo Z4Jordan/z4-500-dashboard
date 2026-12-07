@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCHP pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="MCHP.html">Overview</a> · <a href="MCHP-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>MCHP <span style="color:#8b949e;font-size:20px">Microchip Technology</span></h1>
+<div><span class="big">$62.50</span> <span style="color:#f85149">-6.5% today</span>
+<span class="mut">· Information Technology · Semiconductors · Chandler, AZ</span></div>
+<p>Microchip Technology Incorporated develops, manufactures, and sells smart, connected, and secure embedded control solutions in the Americas, Europe, and Asia.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$85</b> (+36%) · Bear $62 (-1%) · Bull $120 (+92%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ Analysts are already bullish: little left to re-rate</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>53 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>47 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 9 of 33 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,234 11,230 14,224 17,226 21,222 24,218 27,225 30,225 33,229 36,236 40,236 43,233 46,228 49,231 52,231 55,233 59,234 62,234 65,237 68,233 71,225 74,197 78,200 81,202 84,196 87,202 90,200 93,198 97,199 100,198 103,203 106,192 109,195 112,198 116,197 119,196 122,177 125,181 128,193 131,185 135,191 138,185 141,186 144,193 147,199 150,190 154,176 157,182 160,184 163,182 166,182 169,189 172,187 176,189 179,192 182,193 185,195 188,196 191,198 195,208 198,214 201,221 204,232 207,231 210,230 214,228 217,240 220,242 223,236 226,233 229,232 233,238 236,239 239,234 242,229 245,231 248,234 252,242 255,249 258,233 261,230 264,229 267,223 271,222 274,211 277,209 280,207 283,200 286,197 290,197 293,188 296,181 299,175 302,173 305,168 309,138 312,142 315,152 318,161 321,140 324,130 327,126 331,121 334,110 337,93 340,98 343,107 346,108 350,112 353,116 356,115 359,126 362,130 365,134 369,126 372,136 375,126 378,109 381,114 384,117 388,122 391,133 394,113 397,115 400,116 403,145 407,134 410,133 413,146 416,128 419,120 422,101 426,118 429,124 432,103 435,92 438,127 441,130 445,124 448,146 451,142 454,134 457,144 460,158 464,148 467,160 470,155 473,145 476,144 479,160 483,149 486,152 489,169 492,172 495,173 498,163 501,157 505,170 508,179 511,183 514,191 517,207 520,194 524,196 527,193 530,173 533,183 536,196 539,158 543,170 546,172 549,177 552,184 555,178 558,174 562,182 565,186 568,191 571,190 574,195 577,197 581,195 584,190 587,200 590,198 593,205 596,200 600,199 603,195 606,198 609,199 612,205 615,195 619,205 622,205 625,212 628,207 631,198 634,193 638,189 641,190 644,193 647,178 650,181 653,178 656,182 660,179 663,169 666,168 669,169 672,181 675,190 679,190 682,196 685,195 688,206 691,195 694,196 698,194 701,189 704,184 707,194 710,195 713,189 717,173 720,175 723,169 726,183 729,188 732,181 736,191 739,229 742,253 745,242 748,246 751,239 755,239 758,241 761,252 764,249 767,248 770,253 774,264 777,241 780,259 783,254 786,244 789,238 793,229 796,238 799,220 802,236" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="238" x2="802" y2="238" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="242" fill="#f85149" font-size="13" font-weight="700">Bear $62</text><line x1="8" y1="153" x2="802" y2="153" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="157" fill="#e6edf3" font-size="13" font-weight="700">Base $85</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $120</text><circle cx="802" cy="236" r="4.5" fill="#e6edf3"/><text x="796" y="224" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $62</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Microchip Technology grew revenue +7.1% last year to $4.7B at a 58% gross margin, and turned $871M of it into free cash flow. The stock is 38% below its 52-week high and its trend has turned down (death cross, 55 sessions old). Analysts remain firmly behind it: 9 of 33 strong buys, median target +36% away. Quality is not the question here; price is. The business grades 53 of 100 while the price, against its sector, grades 47: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 58% gross margin, free cash flow positive 5 of the last 5 years, and debt of just 6.3 years of that cash flow.</li><li>The street already loves it (4.1 of 5, median target +36%). When everyone agrees, the agreement is in the price.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:70%"></i></div><b>70</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:52%"></i></div><b>52</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Microchip Technology Incorporated develops, manufactures, and sells smart, connected, and secure embedded control solutions in the Americas, Europe, and Asia. It operates in two segments, Semiconductor Products and Technology Licensing.</p>
+<p class="mut">Chandler, AZ, United States · 17,900 employees · microchip.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="63" width="47" height="67" rx="3" fill="#58a6ff"/><text x="37" y="58" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="46" width="47" height="84" rx="3" fill="#58a6ff"/><text x="110" y="41" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.8B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="183" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.4B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="257" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.6B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="76" width="47" height="54" rx="3" fill="#58a6ff"/><text x="330" y="71" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.4B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="72" width="47" height="58" rx="3" fill="#58a6ff"/><text x="403" y="67" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ADI</td><td class='v'>34.3</td><td class='v'>67%</td><td class='v'>+38%</td><td class='v'>70</td><td class='v'>44</td></tr><tr><td>ALAB</td><td class='v'>80.2</td><td class='v'>76%</td><td class='v'>+115%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>AMD</td><td class='v'>98.1</td><td class='v'>50%</td><td class='v'>+34%</td><td class='v'>66</td><td class='v'>17</td></tr><tr><td>ARM</td><td class='v'>183.4</td><td class='v'>98%</td><td class='v'>+23%</td><td class='v'>58</td><td class='v'>9</td></tr><tr><td>AVGO</td><td class='v'>40.5</td><td class='v'>68%</td><td class='v'>+24%</td><td class='v'>64</td><td class='v'>30</td></tr><tr><td>CBRS</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>INTC</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-0%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr class="hl"><td>MCHP</td><td class='v'>47.0</td><td class='v'>58%</td><td class='v'>+7%</td><td class='v'>53</td><td class='v'>47</td></tr><tr><td>MPWR</td><td class='v'>73.8</td><td class='v'>55%</td><td class='v'>+26%</td><td class='v'>72</td><td class='v'>15</td></tr><tr><td>MRVL</td><td class='v'>96.8</td><td class='v'>51%</td><td class='v'>+42%</td><td class='v'>64</td><td class='v'>20</td></tr><tr><td>MU</td><td class='v'>9.8</td><td class='v'>81%</td><td class='v'>+256%</td><td class='v'>74</td><td class='v'>79</td></tr><tr><td>NVDA</td><td class='v'>17.6</td><td class='v'>71%</td><td class='v'>+65%</td><td class='v'>73</td><td class='v'>58</td></tr><tr><td>NXPI</td><td class='v'>21.1</td><td class='v'>55%</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>69</td></tr><tr><td>ON</td><td class='v'>39.8</td><td class='v'>33%</td><td class='v'>-15%</td><td class='v'>56</td><td class='v'>61</td></tr><tr><td>QCOM</td><td class='v'>12.8</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>48</td><td class='v'>79</td></tr><tr><td>SWKS</td><td class='v'>71.7</td><td class='v'>41%</td><td class='v'>-3%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>TSM</td><td class='v'>n/a*</td><td class='v'>56%</td><td class='v'>+34%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr><td>TXN</td><td class='v'>36.5</td><td class='v'>57%</td><td class='v'>+13%</td><td class='v'>64</td><td class='v'>32</td></tr></table>
+<p class="mut">Peers are every Semiconductors name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.7B</div><div class="mut">+7.1% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">58%</div><div class="mut">Operating 10%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$871M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">4%</div><div class="mut">Debt is 6.31 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="MCHP-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>47.0</td><td class='mut'>Sector peer median 47.0</td></tr>
+<tr><td>Value Score</td><td class='v'>47 of 100</td><td class='mut'>Sector-relative price: P/E 47.0 · price/sales 6.1 · FCF yield 3.3%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 6.3 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-38%</td><td class="mut">Price vs 200-day average: -19%</td></tr>
+</table>
+<p>At 47.0x trailing earnings against a peer median of 47.0x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$62</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.6%;width:0.4%;background:#f85149"></div><div class="rrpct" style="left:calc(9.6% - 8px);transform:translateX(-100%);color:#f85149">-1%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$85</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:18.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(28.0% + 8px);color:#58a6ff">+36%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$120</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:46.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(56.0% + 8px);color:#3fb950">+92%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $62</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$62 (-1%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$85 (+36%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$120 (+92%)</td></tr>
+</table>
+<p class="mut">33 analysts: 9 strong buy · 17 buy · 7 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 68% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 04, 2027</b> (yfinance). Consensus expects about $0.92 of EPS on $1.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 55 sessions ago. RSI is 48; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 38% from its high and 15% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 87% annualized (91th percentile of this board), beta 2.3: position size matters more than usual.</li><li><b>The dividend outruns the cash.</b> The payout is 113% of free cash flow: the streak is being defended with money the business did not generate this year.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>MCHP: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $62.50, against a base target of $85 (+36%), a bear target of $62 (-1%) and a bull target of $120.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($62), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

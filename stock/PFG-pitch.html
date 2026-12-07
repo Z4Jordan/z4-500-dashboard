@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PFG pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="PFG.html">Overview</a> · <a href="PFG-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>PFG <span style="color:#8b949e;font-size:20px">Principal Financial Group</span></h1>
+<div><span class="big">$109.73</span> <span style="color:#3fb950">+0.3% today</span>
+<span class="mut">· Financials · Asset Management · Des Moines, IA</span></div>
+<p>Principal Financial Group, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$112</b> (+2%) · Bear $86 (-22%) · Bull $125 (+14%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Nothing is broken: the trend is intact</div><div class="vwhy">▸ Z4 Score 50 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>50 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>Trap flagged</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>2.7 of 5 · 0 of 23 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,253 11,245 14,248 17,241 21,230 24,223 27,232 30,228 33,234 36,235 40,235 43,237 46,235 49,234 52,234 55,235 59,236 62,237 65,241 68,234 71,229 74,222 78,227 81,222 84,230 87,230 90,237 93,225 97,226 100,240 103,239 106,226 109,220 112,225 116,215 119,219 122,210 125,206 128,206 131,199 135,203 138,197 141,202 144,192 147,200 150,212 154,216 157,229 160,229 163,221 166,218 169,220 172,201 176,217 179,205 182,206 185,191 188,202 191,200 195,212 198,213 201,213 204,219 207,228 210,233 214,237 217,248 220,250 223,246 226,239 229,245 233,249 236,254 239,246 242,239 245,234 248,233 252,243 255,237 258,226 261,227 264,227 267,221 271,221 274,204 277,215 280,217 283,208 286,205 290,202 293,206 296,194 299,194 302,196 305,187 309,189 312,177 315,175 318,173 321,175 324,168 327,167 331,176 334,168 337,165 340,173 343,170 346,172 350,169 353,171 356,169 359,170 362,160 365,167 369,158 372,152 375,152 378,148 381,148 384,155 388,154 391,153 394,151 397,162 400,150 403,140 407,141 410,133 413,119 416,116 419,108 422,111 426,108 429,113 432,117 435,108 438,102 441,132 445,139 448,127 451,123 454,126 457,120 460,110 464,101 467,99 470,110 473,105 476,102 479,95 483,99 486,98 489,97 492,93 495,103 498,117 501,124 505,129 508,118 511,107 514,92 517,97 520,93 524,94 527,87 530,86 533,88 536,85 539,96 543,94 546,98 549,94 552,88 555,93 558,98 562,97 565,105 568,112 571,110 574,104 577,106 581,102 584,103 587,107 590,114 593,118 596,107 600,63 603,73 606,82 609,88 612,83 615,76 619,72 622,64 625,74 628,77 631,68 634,74 638,90 641,88 644,87 647,84 650,84 653,88 656,99 660,98 663,99 666,104 669,112 672,117 675,111 679,125 682,122 685,123 688,125 691,116 694,116 698,127 701,121 704,118 707,109 710,118 713,109 717,99 720,100 723,90 726,101 729,94 732,95 736,70 739,94 742,105 745,80 748,82 751,89 755,98 758,95 761,102 764,107 767,113 770,130 774,144 777,127 780,122 783,120 786,110 789,115 793,115 796,115 799,113 802,111" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="241" x2="802" y2="241" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="245" fill="#f85149" font-size="13" font-weight="700">Bear $86</text><line x1="8" y1="99" x2="802" y2="99" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="103" fill="#e6edf3" font-size="13" font-weight="700">Base $112</text><line x1="8" y1="28" x2="802" y2="28" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="32" fill="#3fb950" font-size="13" font-weight="700">Bull $125</text><circle cx="802" cy="111" r="4.5" fill="#e6edf3"/><text x="796" y="99" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $110</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Principal Financial Group grew revenue -3.1% last year to $15.6B. The stock is 7% below its 52-week high and its trend is intact, +5% versus its 200-day average. Analysts are lukewarm, with median target +2% away. Quality is not the question here; a signal is. The business grades 50 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The stock trades +5% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li><li>The long-horizon grade is 50 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:94%"></i></div><b>94</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:10%"></i></div><b>10</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Principal Financial Group, Inc. provides retirement, asset management, and insurance products and services to businesses, individuals, and institutional clients worldwide. The company operates through Retirement and Income Solutions, Principal Asset Management, and Benefits and Protection segments. The Retirement and Income Solutions segment provides retirement, and related financial products and services.</p>
+<p class="mut">Des Moines, IA, United States · 19,700 employees · principal.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="37" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.7B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="110" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="183" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="49" width="47" height="81" rx="3" fill="#58a6ff"/><text x="257" y="44" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.7B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$16.1B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="403" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.6B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AMP</td><td class='v'>11.2</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>45</td><td class='v'>n/a</td></tr><tr><td>APO</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>36</td><td class='v'>31</td></tr><tr><td>ARES</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+44%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>BEN</td><td class='v'>17.3</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>59</td><td class='v'>64</td></tr><tr><td>BLK</td><td class='v'>26.1</td><td class='v'>n/a</td><td class='v'>+19%</td><td class='v'>45</td><td class='v'>24</td></tr><tr><td>BX</td><td class='v'>27.1</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>45</td><td class='v'>38</td></tr><tr><td>IVZ</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>KKR</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-11%</td><td class='v'>34</td><td class='v'>n/a</td></tr><tr><td>NTRS</td><td class='v'>17.6</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>59</td><td class='v'>41</td></tr><tr class="hl"><td>PFG</td><td class='v'>12.2</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>RJF</td><td class='v'>13.6</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>37</td><td class='v'>45</td></tr><tr><td>STT</td><td class='v'>13.3</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>58</td><td class='v'>61</td></tr><tr><td>TROW</td><td class='v'>10.6</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>52</td><td class='v'>78</td></tr></table>
+<p class="mut">Peers are every Asset Management name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$15.6B</div><div class="mut">-3.1% year over year</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">11%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.91%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">-3.8%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="PFG-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>12.2</td><td class='mut'>Sector peer median 13.6</td></tr>
+<tr><td>Value Score</td><td class='v'>trap flagged</td><td class='mut'>Sector-relative price: P/E 12.2 · price/book 2.0 · dividend yield 2.9%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Failed</td><td class='mut'>Quality gate failed: equity is under 4% of assets.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-7%</td><td class="mut">Price vs 200-day average: 5%</td></tr>
+</table>
+<p>At 12.2x trailing earnings against a peer median of 13.6x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+<p><b>Why the trap flag:</b> Quality gate failed: equity is under 4% of assets. The latest filed year shows negative trailing earnings.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$86</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-0.8%;width:10.8%;background:#f85149"></div><div class="rrpct" style="left:calc(-0.8% - 8px);transform:translateX(-100%);color:#f85149">-22%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$112</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:1.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(11.0% + 8px);color:#58a6ff">+2%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$125</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:7.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(17.0% + 8px);color:#3fb950">+14%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $110</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$86 (-22%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$112 (+2%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$125 (+14%)</td></tr>
+</table>
+<p class="mut">23 analysts: 0 strong buy · 2 buy · 13 hold · 7 sell · 1 strong sell (Finnhub, monthly). Targets span 36% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 08, 2027</b> (yfinance). Consensus expects about $2.40 of EPS on $4.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 315 sessions old. RSI is 49; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The filing itself.</b> Quality gate failed: equity is under 4% of assets. A stock can screen cheap for years on numbers like these; value traps are named for exactly this shape.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>PFG: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $109.73, against a base target of $112 (+2%), a bear target of $86 (-22%) and a bull target of $125.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($86), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

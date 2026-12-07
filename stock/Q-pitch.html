@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="Q.html">Overview</a> · <a href="Q-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>Q <span style="color:#8b949e;font-size:20px">Qnity Electronics</span></h1>
+<div><span class="big">$115.47</span> <span style="color:#f85149">-5.1% today</span>
+<span class="mut">· Information Technology · Semiconductor Equipment & Materials · Wilmington, DE</span></div>
+<p>Qnity Electronics, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$172</b> (+49%) · Bear $150 (+30%) · Bull $216 (+87%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ P/E 44 against peers at 29: priced for perfection</div><div class="vwhy">▸ Analysts are already bullish: little left to re-rate</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>54 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>55 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.2 of 5 · 4 of 17 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,254 11,257 14,253 17,251 21,249 24,252 27,262 30,266 33,263 36,267 40,262 43,261 46,257 49,255 52,254 55,253 59,254 62,253 65,257 68,251 71,251 74,241 78,242 81,244 84,242 87,241 90,243 93,243 97,237 100,230 103,234 106,220 109,227 112,232 116,231 119,226 122,221 125,225 128,232 131,224 135,225 138,233 141,238 144,228 147,216 150,209 154,200 157,210 160,205 163,204 166,199 169,203 172,202 176,205 179,196 182,190 185,182 188,178 191,183 195,197 198,190 201,197 204,207 207,200 210,201 214,197 217,213 220,209 223,204 226,201 229,201 233,204 236,212 239,199 242,193 245,190 248,203 252,205 255,213 258,198 261,193 264,196 267,192 271,192 274,174 277,173 280,172 283,164 286,168 290,170 293,170 296,162 299,158 302,164 305,156 309,155 312,147 315,148 318,159 321,153 324,154 327,149 331,153 334,144 337,139 340,149 343,142 346,132 350,106 353,117 356,113 359,125 362,139 365,146 369,132 372,133 375,126 378,112 381,122 384,122 388,127 391,134 394,128 397,129 400,129 403,151 407,147 410,147 413,155 416,139 419,136 422,118 426,134 429,126 432,104 435,93 438,118 441,122 445,107 448,123 451,123 454,114 457,132 460,152 464,143 467,154 470,151 473,149 476,148 479,153 483,152 486,155 489,163 492,161 495,165 498,157 501,157 505,157 508,164 511,167 514,176 517,184 520,172 524,170 527,167 530,152 533,163 536,167 539,159 543,165 546,158 549,151 552,151 555,151 558,154 562,166 565,179 568,166 571,174 574,179 577,178 581,179 584,179 587,190 590,191 593,198 596,194 600,193 603,189 606,184 609,180 612,184 615,179 619,195 622,199 625,199 628,195 631,190 634,187 638,181 641,182 644,186 647,182 650,181 653,180 656,180 660,175 663,170 666,170 669,166 672,173 675,178 679,178 682,184 685,185 688,187 691,191 694,198 698,192 701,193 704,190 707,210 710,208 713,200 717,192 720,185 723,185 726,196 729,198 732,192 736,192 739,207 742,195 745,181 748,184 751,178 755,185 758,193 761,199 764,200 767,197 770,201 774,219 777,199 780,208 783,210 786,206 789,199 793,190 796,195 799,187 802,198" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="137" x2="802" y2="137" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="141" fill="#f85149" font-size="13" font-weight="700">Bear $150</text><line x1="8" y1="98" x2="802" y2="98" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="102" fill="#e6edf3" font-size="13" font-weight="700">Base $172</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $216</text><circle cx="802" cy="198" r="4.5" fill="#e6edf3"/><text x="796" y="186" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $115</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Qnity Electronics grew revenue +9.7% last year to $4.8B, and turned $988M of it into free cash flow. The stock is 34% below its 52-week high and its trend has turned down (death cross, 37 sessions old). Analysts remain firmly behind it: 4 of 17 strong buys, median target +49% away. Quality is not the question here; price is. The business grades 54 of 100 while the price, against its sector, grades 55: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>At 43.6x trailing earnings against a peer median of 29.3x, the price already pays for years of flawless execution.</li><li>The street already loves it (4.2 of 5, median target +49%). When everyone agrees, the agreement is in the price.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:24%"></i></div><b>24</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:65%"></i></div><b>65</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:70%"></i></div><b>70</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:55%"></i></div><b>55</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Qnity Electronics, Inc. provides materials and solutions to the semiconductor and electronics industries in the United States, rest of Americas, Europe, the Middle East, Africa, Asia Pacific, China, South Korea, Taiwan, and internationally. The company operates in two segments, Semiconductor Technologies and Interconnect Solutions.</p>
+<p class="mut">Wilmington, DE, United States · 10,000 employees · qnityelectronics.com</p>
+<p><b>Customer concentration:</b> in fiscal 2025, Taiwan Semiconductor Manufacturing accounted for 8% of revenue; its top 10 customers together were 34% (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="26" y="42" width="94" height="88" rx="3" fill="#58a6ff"/><text x="73" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.0B</text><text x="73" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="173" y="36" width="94" height="94" rx="3" fill="#58a6ff"/><text x="220" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.3B</text><text x="220" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="320" y="26" width="94" height="104" rx="3" fill="#58a6ff"/><text x="367" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.8B</text><text x="367" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AMAT</td><td class='v'>27.8</td><td class='v'>49%</td><td class='v'>+4%</td><td class='v'>76</td><td class='v'>46</td></tr><tr><td>ASML</td><td class='v'>n/a</td><td class='v'>53%</td><td class='v'>+16%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr><td>KLAC</td><td class='v'>36.5</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>75</td><td class='v'>35</td></tr><tr><td>LRCX</td><td class='v'>29.3</td><td class='v'>50%</td><td class='v'>+26%</td><td class='v'>76</td><td class='v'>44</td></tr><tr class="hl"><td>Q</td><td class='v'>43.6</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>54</td><td class='v'>55</td></tr><tr><td>TER</td><td class='v'>27.1</td><td class='v'>58%</td><td class='v'>+13%</td><td class='v'>67</td><td class='v'>44</td></tr></table>
+<p class="mut">Peers are every Semiconductor Equipment & Materials name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.8B</div><div class="mut">+9.7% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$988M</div><div class="mut">Positive 3 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">10%</div><div class="mut">Debt is 4.08 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.05%</div><div class="mut">Payout 1% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="Q-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>43.6</td><td class='mut'>Sector peer median 29.3</td></tr>
+<tr><td>Value Score</td><td class='v'>55 of 100</td><td class='mut'>Sector-relative price: P/E 43.6 · price/sales 4.4 · FCF yield 3.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 3 of the last 5 years, debt 4.1 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-34%</td><td class="mut">Price vs 200-day average: -12%</td></tr>
+</table>
+<p>At 43.6x trailing earnings against a peer median of 29.3x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$150</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:15.0%;background:#f85149"></div><div class="rrpct" style="left:calc(25.0% + 8px);color:#f85149">+30%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$172</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:24.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(34.7% + 8px);color:#58a6ff">+49%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$216</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:43.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(53.5% + 8px);color:#3fb950">+87%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $115</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$150 (+30%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$172 (+49%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$216 (+87%)</td></tr>
+</table>
+<p class="mut">17 analysts: 4 strong buy · 12 buy · 1 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 38% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 25, 2027</b> (yfinance). Consensus expects about $1.28 of EPS on $1.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 37 sessions ago. RSI is 49; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 34% from its high and 4% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>Q: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $115.47, against a base target of $172 (+49%), a bear target of $150 (+30%) and a bull target of $216.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($150), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

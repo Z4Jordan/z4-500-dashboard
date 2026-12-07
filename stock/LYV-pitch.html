@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LYV pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="LYV.html">Overview</a> · <a href="LYV-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>LYV <span style="color:#8b949e;font-size:20px">Live Nation Entertainment</span></h1>
+<div><span class="big">$191.65</span> <span style="color:#3fb950">+1.2% today</span>
+<span class="mut">· Communication Services · Entertainment · Beverly Hills, CA</span></div>
+<p>Live Nation Entertainment, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$211</b> (+10%) · Bear $145 (-24%) · Bull $221 (+15%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Nothing is broken: the trend is intact</div><div class="vwhy">▸ Z4 Score 48 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>48 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 8 of 31 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,248 11,249 14,253 17,250 21,251 24,242 27,239 30,243 33,252 36,257 40,250 43,244 46,243 49,236 52,233 55,231 59,235 62,236 65,240 68,233 71,233 74,232 78,236 81,227 84,231 87,223 90,231 93,229 97,232 100,235 103,246 106,248 109,252 112,228 116,226 119,229 122,227 125,226 128,232 131,237 135,244 138,241 141,252 144,245 147,226 150,222 154,217 157,207 160,197 163,199 166,204 169,200 172,185 176,197 179,198 182,206 185,198 188,187 191,188 195,187 198,196 201,193 204,203 207,177 210,178 214,177 217,192 220,209 223,201 226,204 229,202 233,209 236,223 239,215 242,213 245,207 248,220 252,232 255,224 258,213 261,213 264,204 267,192 271,197 274,183 277,183 280,191 283,177 286,176 290,204 293,191 296,202 299,203 302,211 305,207 309,211 312,202 315,202 318,207 321,211 324,198 327,197 331,199 334,200 337,171 340,177 343,184 346,184 350,177 353,170 356,165 359,168 362,172 365,184 369,181 372,176 375,178 378,175 381,175 384,173 388,170 391,164 394,172 397,181 400,190 403,192 407,194 410,185 413,172 416,159 419,159 422,149 426,154 429,161 432,162 435,164 438,169 441,161 445,151 448,140 451,131 454,130 457,127 460,120 464,129 467,127 470,132 473,131 476,139 479,129 483,134 486,142 489,138 492,137 495,136 498,144 501,144 505,149 508,146 511,140 514,136 517,126 520,128 524,154 527,133 530,128 533,128 536,133 539,136 543,125 546,129 549,123 552,121 555,115 558,126 562,138 565,127 568,133 571,133 574,126 577,120 581,131 584,136 587,134 590,138 593,146 596,139 600,145 603,156 606,164 609,165 612,165 615,165 619,161 622,165 625,162 628,170 631,173 634,168 638,166 641,168 644,162 647,163 650,160 653,162 656,167 660,174 663,169 666,164 669,160 672,163 675,162 679,164 682,166 685,162 688,169 691,159 694,164 698,163 701,152 704,154 707,153 710,156 713,158 717,160 720,159 723,144 726,144 729,146 732,141 736,129 739,135 742,151 745,147 748,143 751,138 755,138 758,142 761,144 764,148 767,134 770,140 774,152 777,136 780,128 783,133 786,132 789,128 793,113 796,109 799,112 802,106" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="234" x2="802" y2="234" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="238" fill="#f85149" font-size="13" font-weight="700">Bear $145</text><line x1="8" y1="53" x2="802" y2="53" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="57" fill="#e6edf3" font-size="13" font-weight="700">Base $211</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $221</text><circle cx="802" cy="106" r="4.5" fill="#e6edf3"/><text x="796" y="94" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $192</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Live Nation Entertainment grew revenue +8.8% last year to $25.2B, and turned $334M of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +12% versus its 200-day average. Analysts lean mildly positive (5 of 31 are holds), with median target +10% away. Quality is not the question here; a signal is. The business grades 48 of 100, mid-board, and the price carries no Value Score yet: not enough priced inputs against its sector to call it cheap or dear. Owners can hold; new money waits for a signal.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The stock trades +12% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li><li>The long-horizon grade is 48 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:66%"></i></div><b>66</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:51%"></i></div><b>51</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:34%"></i></div><b>34</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Live Nation Entertainment, Inc. operates as a live entertainment company worldwide. The company operates through Concerts, Ticketing, and Sponsorship & Advertising segments. Its Concerts segment promotes live music events in its owned or operated venues, and in rented third-party venues. This segment operates and manages music venues; produces music festivals; creates associated content; and offers management and other services to artists.</p>
+<p class="mut">Beverly Hills, CA, United States · 17,700 employees · livenationentertainment.com</p>
+<p><b>Customer concentration:</b> no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="122" width="47" height="8" rx="3" fill="#58a6ff"/><text x="37" y="117" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.9B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="104" width="47" height="26" rx="3" fill="#58a6ff"/><text x="110" y="99" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="61" width="47" height="69" rx="3" fill="#58a6ff"/><text x="183" y="56" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$16.7B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="257" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$22.7B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$23.2B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$25.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 23 Communication Services names on this board: 26% in golden trends, median 3-month return -1.1%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>DIS</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>41</td><td class='v'>39</td></tr><tr><td>FOX</td><td class='v'>13.0</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>54</td><td class='v'>74</td></tr><tr><td>FOXA</td><td class='v'>14.5</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>54</td><td class='v'>66</td></tr><tr class="hl"><td>LYV</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>48</td><td class='v'>n/a</td></tr><tr><td>NFLX</td><td class='v'>16.8</td><td class='v'>n/a</td><td class='v'>+16%</td><td class='v'>40</td><td class='v'>44</td></tr><tr><td>SKYD</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-1%</td><td class='v'>23</td><td class='v'>n/a</td></tr><tr><td>TKO</td><td class='v'>56.0</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>43</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Entertainment name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$25.2B</div><div class="mut">+8.8% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$334M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">183%</div><div class="mut">Debt is 24.58 years of FCF</div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+14.7%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="LYV-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">0%</td><td class="mut">Price vs 200-day average: 12%</td></tr>
+</table>
+<p>There are no trailing earnings to put a P/E on, and no price signal strong enough to act on in either direction. That combination is what a Hold is for.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$145</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-2.2%;width:12.2%;background:#f85149"></div><div class="rrpct" style="left:calc(-2.2% - 8px);transform:translateX(-100%);color:#f85149">-24%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$211</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(15.0% + 8px);color:#58a6ff">+10%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$221</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:7.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(17.7% + 8px);color:#3fb950">+15%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $192</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$145 (-24%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$211 (+10%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$221 (+15%)</td></tr>
+</table>
+<p class="mut">31 analysts: 8 strong buy · 16 buy · 5 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 37% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 18, 2027</b> (yfinance). Consensus expects about $-1.40 of EPS on $6.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 187 sessions old. RSI is 67; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>LYV: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $191.65, against a base target of $211 (+10%), a bear target of $145 (-24%) and a bull target of $221.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($145), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

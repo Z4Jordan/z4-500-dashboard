@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROK pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ROK.html">Overview</a> · <a href="ROK-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ROK <span style="color:#8b949e;font-size:20px">Rockwell Automation</span></h1>
+<div><span class="big">$402.62</span> <span style="color:#f85149">-1.1% today</span>
+<span class="mut">· Industrials · Specialty Industrial Machinery · Milwaukee, WI</span></div>
+<p>Rockwell Automation, Inc., together with its subsidiaries, provides industrial automation and digital transformation solutions in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$447</b> (+11%) · Bear $295 (-27%) · Bull $520 (+29%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ Z4 Score 57 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>57 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>42 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.6 of 5 · 5 of 33 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,152 11,151 14,153 17,155 21,145 24,142 27,150 30,154 33,154 36,166 40,164 43,160 46,157 49,157 52,157 55,156 59,159 62,162 65,167 68,157 71,151 74,142 78,146 81,152 84,145 87,141 90,138 93,138 97,134 100,140 103,151 106,135 109,130 112,137 116,135 119,135 122,140 125,128 128,133 131,126 135,124 138,125 141,149 144,140 147,145 150,143 154,149 157,174 160,161 163,167 166,159 169,160 172,157 176,167 179,149 182,152 185,142 188,146 191,142 195,156 198,171 201,176 204,185 207,179 210,181 214,182 217,197 220,195 223,191 226,198 229,201 233,200 236,201 239,198 242,194 245,195 248,201 252,204 255,207 258,197 261,186 264,190 267,188 271,186 274,165 277,159 280,158 283,146 286,149 290,157 293,151 296,138 299,140 302,144 305,147 309,145 312,153 315,147 318,153 321,154 324,145 327,146 331,154 334,117 337,93 340,104 343,98 346,96 350,97 353,97 356,96 359,104 362,115 365,130 369,115 372,111 375,99 378,95 381,95 384,96 388,100 391,94 394,87 397,89 400,88 403,104 407,99 410,90 413,111 416,93 419,91 422,87 426,84 429,92 432,76 435,72 438,94 441,90 445,71 448,73 451,68 454,54 457,67 460,79 464,67 467,81 470,87 473,83 476,78 479,90 483,81 486,89 489,82 492,89 495,92 498,86 501,93 505,90 508,88 511,84 514,79 517,91 520,79 524,70 527,69 530,106 533,101 536,110 539,110 543,116 546,104 549,100 552,106 555,102 558,105 562,117 565,117 568,119 571,113 574,121 577,121 581,119 584,117 587,120 590,126 593,133 596,125 600,122 603,116 606,121 609,124 612,129 615,122 619,132 622,134 625,136 628,141 631,135 634,126 638,123 641,117 644,117 647,116 650,119 653,119 656,115 660,107 663,95 666,94 669,99 672,108 675,116 679,118 682,116 685,118 688,127 691,129 694,124 698,126 701,123 704,112 707,127 710,124 713,121 717,111 720,106 723,98 726,114 729,110 732,103 736,106 739,171 742,177 745,163 748,155 751,145 755,147 758,149 761,166 764,159 767,154 770,168 774,190 777,168 780,169 783,166 786,156 789,155 793,142 796,149 799,143 802,147" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="260" x2="802" y2="260" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="264" fill="#f85149" font-size="13" font-weight="700">Bear $295</text><line x1="8" y1="101" x2="802" y2="101" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="105" fill="#e6edf3" font-size="13" font-weight="700">Base $447</text><line x1="8" y1="25" x2="802" y2="25" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="29" fill="#3fb950" font-size="13" font-weight="700">Bull $520</text><circle cx="802" cy="147" r="4.5" fill="#e6edf3"/><text x="796" y="135" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $403</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Rockwell Automation grew revenue +7.8% last year to $9.0B at a 50% gross margin, and turned $1.7B of it into free cash flow. The stock is 18% below its 52-week high and its trend is tangled around its long averages. Analysts lean mildly positive (17 of 33 are holds), with median target +11% away. Quality is not the question here; price is. The business grades 57 of 100 while the price, against its sector, grades 42: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 50% gross margin, free cash flow positive 5 of the last 5 years, and debt of just 1.5 years of that cash flow.</li><li>The long-horizon grade is 57 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:77%"></i></div><b>77</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:27%"></i></div><b>27</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:32%"></i></div><b>32</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:74%"></i></div><b>74</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Rockwell Automation, Inc., together with its subsidiaries, provides industrial automation and digital transformation solutions in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. It operates in three segments: Intelligent Devices, Software & Control, and Lifecycle Services.</p>
+<p class="mut">Milwaukee, WI, United States · 27,000 employees · rockwellautomation.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="50" width="47" height="80" rx="3" fill="#58a6ff"/><text x="37" y="45" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.0B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="41" width="47" height="89" rx="3" fill="#58a6ff"/><text x="110" y="36" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.8B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="183" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.1B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="257" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="27" width="47" height="103" rx="3" fill="#58a6ff"/><text x="403" y="22" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.0B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AME</td><td class='v'>34.1</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>60</td><td class='v'>24</td></tr><tr><td>CMI</td><td class='v'>18.6</td><td class='v'>25%</td><td class='v'>-1%</td><td class='v'>57</td><td class='v'>79</td></tr><tr><td>DOV</td><td class='v'>24.6</td><td class='v'>40%</td><td class='v'>+4%</td><td class='v'>53</td><td class='v'>n/a</td></tr><tr><td>EMR</td><td class='v'>34.9</td><td class='v'>53%</td><td class='v'>+5%</td><td class='v'>62</td><td class='v'>37</td></tr><tr><td>ETN</td><td class='v'>34.3</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>61</td><td class='v'>29</td></tr><tr><td>GEV</td><td class='v'>20.7</td><td class='v'>20%</td><td class='v'>+9%</td><td class='v'>61</td><td class='v'>56</td></tr><tr><td>GNRC</td><td class='v'>45.0</td><td class='v'>38%</td><td class='v'>-2%</td><td class='v'>53</td><td class='v'>30</td></tr><tr><td>IEX</td><td class='v'>32.9</td><td class='v'>45%</td><td class='v'>+6%</td><td class='v'>68</td><td class='v'>38</td></tr><tr><td>IR</td><td class='v'>24.8</td><td class='v'>44%</td><td class='v'>+6%</td><td class='v'>48</td><td class='v'>48</td></tr><tr><td>ITW</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>54</td><td class='v'>42</td></tr><tr><td>NDSN</td><td class='v'>34.1</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>66</td><td class='v'>31</td></tr><tr><td>OTIS</td><td class='v'>19.7</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>29</td><td class='v'>80</td></tr><tr><td>PH</td><td class='v'>32.7</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>61</td><td class='v'>32</td></tr><tr class="hl"><td>ROK</td><td class='v'>32.1</td><td class='v'>50%</td><td class='v'>+8%</td><td class='v'>57</td><td class='v'>42</td></tr><tr><td>XYL</td><td class='v'>22.2</td><td class='v'>38%</td><td class='v'>+6%</td><td class='v'>42</td><td class='v'>68</td></tr></table>
+<p class="mut">Peers are every Specialty Industrial Machinery name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$9.0B</div><div class="mut">+7.8% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">50%</div><div class="mut"></div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.7B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">40%</div><div class="mut">Debt is 1.51 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ROK-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>32.1</td><td class='mut'>Sector peer median 32.1</td></tr>
+<tr><td>Value Score</td><td class='v'>42 of 100</td><td class='mut'>Sector-relative price: P/E 32.1 · price/sales 5.0 · FCF yield 3.8%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 1.5 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-18%</td><td class="mut">Price vs 200-day average: -5%</td></tr>
+</table>
+<p>At 32.1x trailing earnings against a peer median of 32.1x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$295</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-3.4%;width:13.4%;background:#f85149"></div><div class="rrpct" style="left:calc(-3.4% - 8px);transform:translateX(-100%);color:#f85149">-27%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$447</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(15.5% + 8px);color:#58a6ff">+11%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$520</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:14.6%;background:#3fb950"></div><div class="rrpct" style="left:calc(24.6% + 8px);color:#3fb950">+29%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $403</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$295 (-27%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$447 (+11%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$520 (+29%)</td></tr>
+</table>
+<p class="mut">33 analysts: 5 strong buy · 11 buy · 17 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 50% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 04, 2027</b> (yfinance). Consensus expects about $3.01 of EPS on $2.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 11 sessions. RSI is 50; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ROK: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $402.62, against a base target of $447 (+11%), a bear target of $295 (-27%) and a bull target of $520.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($295), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

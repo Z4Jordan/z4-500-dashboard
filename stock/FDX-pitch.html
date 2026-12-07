@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FDX pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="FDX.html">Overview</a> · <a href="FDX-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>FDX <span style="color:#8b949e;font-size:20px">FedEx</span></h1>
+<div><span class="big">$324.28</span> <span style="color:#f85149">-0.2% today</span>
+<span class="mut">· Industrials · Integrated Freight & Logistics · Memphis, TN</span></div>
+<p>FedEx Corporation, together with its subsidiaries, provides transportation, e-commerce, and business services in the United States and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$360</b> (+11%) · Bear $160 (-51%) · Bull $425 (+31%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Free cash flow $5.1B, positive 5 of 5 years</div><div class="vwhy">▸ P/E 20 against peers at 26</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>52 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>89 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 8 of 34 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,214 11,213 14,212 17,213 21,206 24,206 27,206 30,207 33,206 36,207 40,203 43,202 46,199 49,197 52,197 55,196 59,199 62,200 65,202 68,199 71,195 74,188 78,188 81,187 84,184 87,185 90,186 93,184 97,184 100,187 103,193 106,188 109,186 112,190 116,190 119,184 122,183 125,179 128,177 131,168 135,154 138,148 141,147 144,143 147,146 150,144 154,144 157,143 160,139 163,138 166,133 169,133 172,129 176,132 179,130 182,133 185,129 188,130 191,129 195,133 198,132 201,140 204,150 207,148 210,149 214,147 217,153 220,155 223,154 226,152 229,156 233,151 236,149 239,152 242,148 245,150 248,156 252,160 255,162 258,151 261,149 264,147 267,149 271,151 274,139 277,136 280,138 283,140 286,141 290,145 293,133 296,125 299,124 302,123 305,129 309,124 312,128 315,128 318,126 321,127 324,117 327,124 331,150 334,146 337,136 340,137 343,135 346,134 350,136 353,141 356,134 359,137 362,141 365,137 369,129 372,127 375,123 378,119 381,110 384,111 388,110 391,104 394,113 397,117 400,114 403,111 407,112 410,110 413,122 416,104 419,104 422,104 426,106 429,115 432,115 435,112 438,122 441,123 445,111 448,121 451,115 454,126 457,125 460,126 464,129 467,126 470,129 473,128 476,125 479,126 483,126 486,126 489,121 492,126 495,132 498,124 501,119 505,124 508,124 511,128 514,127 517,130 520,130 524,131 527,130 530,126 533,128 536,124 539,121 543,115 546,118 549,114 552,102 555,106 558,109 562,112 565,112 568,114 571,115 574,107 577,107 581,105 584,109 587,110 590,113 593,115 596,123 600,116 603,117 606,125 609,130 612,127 615,127 619,125 622,129 625,135 628,132 631,134 634,141 638,141 641,145 644,156 647,150 650,147 653,149 656,151 660,149 663,146 666,147 669,147 672,147 675,145 679,145 682,144 685,146 688,145 691,141 694,143 698,143 701,138 704,139 707,133 710,138 713,137 717,131 720,133 723,130 726,125 729,120 732,120 736,110 739,122 742,130 745,120 748,119 751,116 755,119 758,115 761,112 764,119 767,120 770,124 774,133 777,127 780,129 783,129 786,126 789,122 793,116 796,115 799,114 802,115" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="266" x2="802" y2="266" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="270" fill="#f85149" font-size="13" font-weight="700">Bear $160</text><line x1="8" y1="82" x2="802" y2="82" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="86" fill="#e6edf3" font-size="13" font-weight="700">Base $360</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $425</text><circle cx="802" cy="115" r="4.5" fill="#e6edf3"/><text x="796" y="103" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $324</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>FedEx grew revenue +7.7% last year to $94.7B, and turned $5.1B of it into free cash flow. The stock sits close to its 52-week high and its trend is tangled around its long averages. Analysts lean mildly positive (7 of 34 are holds), with median target +11% away. Quality and price agree for once: the business grades 52 of 100 and its price, against sector peers, grades 89.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The growth is funded by the business itself: $5.1B of free cash flow last year, positive in each of the last five.</li><li>On trailing earnings the stock is cheaper than its own peer group (19.9x against a 26.4x median), unusual for the fastest grower in the set.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:82%"></i></div><b>82</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:32%"></i></div><b>32</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>FedEx Corporation, together with its subsidiaries, provides transportation, e-commerce, and business services in the United States and internationally. The company operates through two segments, Express U.S. Domestic and Express International.</p>
+<p class="mut">Memphis, TN, United States · 300,000 employees · fedex.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="37" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$84.0B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="28" width="47" height="102" rx="3" fill="#58a6ff"/><text x="110" y="23" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$93.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="31" width="47" height="99" rx="3" fill="#58a6ff"/><text x="183" y="26" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$90.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="257" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$87.7B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="330" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$87.9B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$94.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CHRW</td><td class='v'>26.4</td><td class='v'>n/a</td><td class='v'>-8%</td><td class='v'>61</td><td class='v'>74</td></tr><tr><td>EXPD</td><td class='v'>26.2</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>63</td><td class='v'>57</td></tr><tr class="hl"><td>FDX</td><td class='v'>19.9</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>52</td><td class='v'>89</td></tr><tr><td>FDXF</td><td class='v'>37.8</td><td class='v'>n/a</td><td class='v'>-1%</td><td class='v'>29</td><td class='v'>n/a</td></tr><tr><td>JBHT</td><td class='v'>33.4</td><td class='v'>n/a</td><td class='v'>-1%</td><td class='v'>58</td><td class='v'>61</td></tr><tr><td>UPS</td><td class='v'>22.9</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>52</td><td class='v'>77</td></tr></table>
+<p class="mut">Peers are every Integrated Freight & Logistics name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$94.7B</div><div class="mut">+7.7% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$5.1B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">0%</div><div class="mut">Debt is 4.00 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">1.80%</div><div class="mut">Payout 27% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="FDX-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>19.9</td><td class='mut'>Sector peer median 26.4</td></tr>
+<tr><td>Value Score</td><td class='v'>89 of 100</td><td class='mut'>Sector-relative price: P/E 19.9 · price/sales 0.8 · FCF yield 6.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 4.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-4%</td><td class="mut">Price vs 200-day average: 5%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 19.9x, against a peer median of 26.4x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$160</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-15.3%;width:25.3%;background:#f85149"></div><div class="rrpct" style="left:calc(-15.3% - 8px);transform:translateX(-100%);color:#f85149">-51%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$360</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(15.4% + 8px);color:#58a6ff">+11%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$425</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:15.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(25.5% + 8px);color:#3fb950">+31%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $324</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$160 (-51%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$360 (+11%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$425 (+31%)</td></tr>
+</table>
+<p class="mut">34 analysts: 8 strong buy · 17 buy · 7 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 75% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 02, 2027</b> (yfinance). Consensus expects about $6.46 of EPS on $25.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 22 sessions. RSI is 59; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>FDX: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $324.28, against a base target of $360 (+11%), a bear target of $160 (-51%) and a bull target of $425.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPWR pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="MPWR.html">Overview</a> · <a href="MPWR-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>MPWR <span style="color:#8b949e;font-size:20px">Monolithic Power Systems</span></h1>
+<div><span class="big">$1,339.74</span> <span style="color:#f85149">-8.1% today</span>
+<span class="mut">· Information Technology · Semiconductors · West Palm Beach, FL</span></div>
+<p>Monolithic Power Systems, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$1,810</b> (+35%) · Bear $1,500 (+12%) · Bull $2,163 (+61%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ P/E 74 against peers at 47: priced for perfection</div><div class="vwhy">▸ Value Score 15 of 100: among its sector's priciest</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>72 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>15 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.3 of 5 · 8 of 23 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,256 11,254 14,251 17,255 21,251 24,251 27,258 30,257 33,257 36,264 40,261 43,259 46,258 49,258 52,256 55,258 59,261 62,262 65,265 68,259 71,256 74,246 78,255 81,255 84,255 87,253 90,250 93,250 97,245 100,241 103,241 106,233 109,232 112,235 116,234 119,229 122,216 125,212 128,223 131,214 135,216 138,221 141,217 144,203 147,208 150,220 154,209 157,217 160,214 163,214 166,211 169,214 172,208 176,211 179,206 182,203 185,213 188,220 191,220 195,233 198,228 201,232 204,243 207,235 210,236 214,234 217,241 220,237 223,232 226,234 229,233 233,229 236,234 239,233 242,228 245,224 248,236 252,237 255,247 258,229 261,224 264,224 267,212 271,210 274,187 277,183 280,179 283,175 286,177 290,179 293,169 296,157 299,153 302,145 305,147 309,133 312,125 315,134 318,150 321,146 324,129 327,135 331,137 334,134 337,122 340,136 343,131 346,120 350,132 353,122 356,129 359,141 362,153 365,157 369,141 372,139 375,134 378,120 381,128 384,125 388,138 391,143 394,127 397,114 400,122 403,154 407,139 410,145 413,156 416,134 419,136 422,122 426,151 429,161 432,139 435,144 438,165 441,163 445,163 448,187 451,187 454,173 457,183 460,191 464,180 467,194 470,186 473,175 476,179 479,190 483,174 486,179 489,188 492,186 495,183 498,173 501,170 505,170 508,182 511,181 514,192 517,199 520,186 524,165 527,180 530,182 533,180 536,177 539,169 543,173 546,169 549,165 552,177 555,169 558,167 562,182 565,189 568,187 571,186 574,192 577,188 581,188 584,187 587,197 590,195 593,203 596,204 600,205 603,203 606,204 609,207 612,211 615,201 619,219 622,219 625,218 628,214 631,205 634,193 638,173 641,178 644,182 647,176 650,179 653,178 656,179 660,177 663,162 666,154 669,155 672,164 675,175 679,172 682,185 685,185 688,199 691,198 694,206 698,197 701,198 704,192 707,214 710,219 713,214 717,205 720,206 723,208 726,205 729,199 732,183 736,196 739,221 742,210 745,171 748,177 751,154 755,160 758,171 761,186 764,185 767,186 770,189 774,219 777,182 780,210 783,209 786,195 789,185 793,164 796,175 799,158 802,181" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="150" x2="802" y2="150" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="154" fill="#f85149" font-size="13" font-weight="700">Bear $1,500</text><line x1="8" y1="90" x2="802" y2="90" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="94" fill="#e6edf3" font-size="13" font-weight="700">Base $1,810</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $2,163</text><circle cx="802" cy="181" r="4.5" fill="#e6edf3"/><text x="796" y="169" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $1,340</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Monolithic Power Systems grew revenue +26.4% last year to $2.8B at a 55% gross margin, and turned $666M of it into free cash flow. The stock is 20% below its 52-week high and its trend has turned down (death cross, 32 sessions old). Analysts remain firmly behind it: 8 of 23 strong buys, median target +35% away. Quality is not the question here; price is. The business grades 72 of 100 while the price, against its sector, grades 15: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 55% gross margin, free cash flow positive 5 of the last 5 years.</li><li>At 73.8x trailing earnings against a peer median of 47.0x, the price already pays for years of flawless execution.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 15 of 100, near the expensive end of this board.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:74%"></i></div><b>74</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:94%"></i></div><b>94</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:51%"></i></div><b>51</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:69%"></i></div><b>69</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally.</p>
+<p class="mut">West Palm Beach, FL, United States · 4,501 employees · monolithicpower.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="99" width="47" height="31" rx="3" fill="#58a6ff"/><text x="37" y="94" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$844M</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="85" width="47" height="45" rx="3" fill="#58a6ff"/><text x="110" y="80" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="63" width="47" height="67" rx="3" fill="#58a6ff"/><text x="183" y="58" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.8B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="62" width="47" height="68" rx="3" fill="#58a6ff"/><text x="257" y="57" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="330" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.2B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.8B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ADI</td><td class='v'>34.3</td><td class='v'>67%</td><td class='v'>+38%</td><td class='v'>70</td><td class='v'>44</td></tr><tr><td>ALAB</td><td class='v'>80.2</td><td class='v'>76%</td><td class='v'>+115%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>AMD</td><td class='v'>98.1</td><td class='v'>50%</td><td class='v'>+34%</td><td class='v'>66</td><td class='v'>17</td></tr><tr><td>ARM</td><td class='v'>183.4</td><td class='v'>98%</td><td class='v'>+23%</td><td class='v'>58</td><td class='v'>9</td></tr><tr><td>AVGO</td><td class='v'>40.5</td><td class='v'>68%</td><td class='v'>+24%</td><td class='v'>64</td><td class='v'>30</td></tr><tr><td>CBRS</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>INTC</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-0%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>MCHP</td><td class='v'>47.0</td><td class='v'>58%</td><td class='v'>+7%</td><td class='v'>53</td><td class='v'>47</td></tr><tr class="hl"><td>MPWR</td><td class='v'>73.8</td><td class='v'>55%</td><td class='v'>+26%</td><td class='v'>72</td><td class='v'>15</td></tr><tr><td>MRVL</td><td class='v'>96.8</td><td class='v'>51%</td><td class='v'>+42%</td><td class='v'>64</td><td class='v'>20</td></tr><tr><td>MU</td><td class='v'>9.8</td><td class='v'>81%</td><td class='v'>+256%</td><td class='v'>74</td><td class='v'>79</td></tr><tr><td>NVDA</td><td class='v'>17.6</td><td class='v'>71%</td><td class='v'>+65%</td><td class='v'>73</td><td class='v'>58</td></tr><tr><td>NXPI</td><td class='v'>21.1</td><td class='v'>55%</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>69</td></tr><tr><td>ON</td><td class='v'>39.8</td><td class='v'>33%</td><td class='v'>-15%</td><td class='v'>56</td><td class='v'>61</td></tr><tr><td>QCOM</td><td class='v'>12.8</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>48</td><td class='v'>79</td></tr><tr><td>SWKS</td><td class='v'>71.7</td><td class='v'>41%</td><td class='v'>-3%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>TSM</td><td class='v'>n/a*</td><td class='v'>56%</td><td class='v'>+34%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr><td>TXN</td><td class='v'>36.5</td><td class='v'>57%</td><td class='v'>+13%</td><td class='v'>64</td><td class='v'>32</td></tr></table>
+<p class="mut">Peers are every Semiconductors name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$2.8B</div><div class="mut">+26.4% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">55%</div><div class="mut">Operating 26%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$666M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">18%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="MPWR-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>73.8</td><td class='mut'>Sector peer median 47.0</td></tr>
+<tr><td>Value Score</td><td class='v'>15 of 100</td><td class='mut'>Sector-relative price: P/E 73.8 · price/sales 17.6 · FCF yield 1.0%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-20%</td><td class="mut">Price vs 200-day average: 0%</td></tr>
+</table>
+<p>At 73.8x trailing earnings against a peer median of 47.0x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 73.8 · price/sales 17.6 · FCF yield 1.0%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$1,500</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.0%;background:#f85149"></div><div class="rrpct" style="left:calc(16.0% + 8px);color:#f85149">+12%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$1,810</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:17.6%;background:#58a6ff"></div><div class="rrpct" style="left:calc(27.6% + 8px);color:#58a6ff">+35%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$2,163</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:30.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(40.7% + 8px);color:#3fb950">+61%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $1,340</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$1,500 (+12%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$1,810 (+35%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$2,163 (+61%)</td></tr>
+</table>
+<p class="mut">23 analysts: 8 strong buy · 13 buy · 2 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 36% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 04, 2027</b> (yfinance). Consensus expects about $9.42 of EPS on $1.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 32 sessions ago. RSI is 52; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 20% from its high and 10% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 109% annualized (96th percentile of this board), beta 2.8: position size matters more than usual.</li><li><b>Still priced for greatness on sales.</b> At 17.6x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>MPWR: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $1,339.74, against a base target of $1,810 (+35%), a bear target of $1,500 (+12%) and a bull target of $2,163.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($1,500), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

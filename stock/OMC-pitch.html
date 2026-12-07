@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMC pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="OMC.html">Overview</a> · <a href="OMC-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>OMC <span style="color:#8b949e;font-size:20px">Omnicom Group</span></h1>
+<div><span class="big">$93.47</span> <span style="color:#3fb950">+1.3% today</span>
+<span class="mut">· Communication Services · Advertising Agencies · New York, NY</span></div>
+<p>Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$100</b> (+7%) · Bear $77 (-18%) · Bull $130 (+39%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Nothing is broken: the trend is intact</div><div class="vwhy">▸ Z4 Score 48 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>48 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>58 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 3 of 19 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,254 11,243 14,244 17,244 21,229 24,219 27,219 30,218 33,217 36,210 40,214 43,216 46,218 49,222 52,217 55,217 59,215 62,214 65,214 68,212 71,223 74,218 78,226 81,221 84,220 87,223 90,226 93,216 97,214 100,218 103,224 106,222 109,220 112,218 116,216 119,224 122,229 125,232 128,227 131,229 135,260 138,256 141,256 144,253 147,250 150,242 154,255 157,262 160,256 163,260 166,252 169,213 172,205 176,214 179,208 182,207 185,200 188,198 191,198 195,200 198,196 201,200 204,199 207,203 210,213 214,214 217,222 220,222 223,219 226,220 229,228 233,229 236,232 239,230 242,231 245,229 248,231 252,236 255,231 258,231 261,231 264,233 267,229 271,230 274,225 277,233 280,233 283,228 286,227 290,223 293,219 296,219 299,219 302,221 305,221 309,226 312,229 315,228 318,225 321,228 324,226 327,225 331,227 334,223 337,225 340,225 343,225 346,232 350,228 353,235 356,244 359,247 362,239 365,244 369,243 372,236 375,232 378,234 381,233 384,235 388,240 391,229 394,231 397,237 400,230 403,231 407,232 410,230 413,233 416,227 419,223 422,224 426,221 429,224 432,243 435,238 438,237 441,234 445,235 448,236 451,233 454,237 457,225 460,216 464,211 467,208 470,216 473,208 476,204 479,202 483,208 486,208 489,196 492,205 495,202 498,214 501,213 505,219 508,212 511,202 514,188 517,202 520,212 524,216 527,214 530,204 533,205 536,202 539,192 543,194 546,189 549,191 552,180 555,183 558,191 562,188 565,184 568,185 571,183 574,178 577,181 581,182 584,182 587,181 590,183 593,189 596,204 600,194 603,201 606,207 609,217 612,213 615,215 619,207 622,211 625,213 628,216 631,221 634,224 638,225 641,225 644,227 647,222 650,226 653,230 656,231 660,227 663,229 666,225 669,226 672,227 675,221 679,221 682,219 685,213 688,214 691,205 694,206 698,210 701,204 704,206 707,198 710,198 713,209 717,213 720,216 723,204 726,203 729,193 732,196 736,180 739,182 742,184 745,177 748,175 751,175 755,183 758,179 761,178 764,180 767,178 770,187 774,189 777,181 780,174 783,168 786,163 789,169 793,165 796,160 799,163 802,158" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="219" x2="802" y2="219" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="223" fill="#f85149" font-size="13" font-weight="700">Bear $77</text><line x1="8" y1="134" x2="802" y2="134" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="138" fill="#e6edf3" font-size="13" font-weight="700">Base $100</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $130</text><circle cx="802" cy="158" r="4.5" fill="#e6edf3"/><text x="796" y="146" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $93</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Omnicom Group grew revenue +10.1% last year to $17.3B, and turned $2.8B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +18% versus its 200-day average. Analysts lean mildly positive (7 of 19 are holds), with median target +7% away. Quality is not the question here; price is. The business grades 48 of 100 while the price, against its sector, grades 58: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The stock trades +18% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li><li>The long-horizon grade is 48 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:66%"></i></div><b>66</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:42%"></i></div><b>42</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:64%"></i></div><b>64</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:35%"></i></div><b>35</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services. It provides a range of services in the areas of media and advertising, precision marketing, public relations, healthcare, branding and retail commerce, experiential, execution, and support.</p>
+<p class="mut">New York, NY, United States · 120,000 employees · omc.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="51" width="47" height="79" rx="3" fill="#58a6ff"/><text x="37" y="46" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.2B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="110" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="183" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="257" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.7B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="330" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 23 Communication Services names on this board: 26% in golden trends, median 3-month return -1.1%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>APP</td><td class='v'>26.1</td><td class='v'>n/a</td><td class='v'>+70%</td><td class='v'>53</td><td class='v'>n/a</td></tr><tr class="hl"><td>OMC</td><td class='v'>90.8</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>48</td><td class='v'>58</td></tr></table>
+<p class="mut">Peers are every Advertising Agencies name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$17.3B</div><div class="mut">+10.1% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.8B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-0%</div><div class="mut">Debt is 3.33 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.15%</div><div class="mut">Payout 20% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="OMC-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>90.8</td><td class='mut'>Sector peer median 90.8</td></tr>
+<tr><td>Value Score</td><td class='v'>58 of 100</td><td class='mut'>Sector-relative price: P/E 90.8 · price/sales 1.0 · FCF yield 11.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 3.3 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">0%</td><td class="mut">Price vs 200-day average: 18%</td></tr>
+</table>
+<p>At 90.8x trailing earnings against a peer median of 90.8x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$77</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.2%;width:8.8%;background:#f85149"></div><div class="rrpct" style="left:calc(1.2% - 8px);transform:translateX(-100%);color:#f85149">-18%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$100</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:3.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(13.5% + 8px);color:#58a6ff">+7%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$130</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:19.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(29.5% + 8px);color:#3fb950">+39%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $93</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$77 (-18%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$100 (+7%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$130 (+39%)</td></tr>
+</table>
+<p class="mut">19 analysts: 3 strong buy · 8 buy · 7 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 52% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 17, 2027</b> (yfinance). Consensus expects about $2.98 of EPS on $6.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 99 sessions old. RSI is 67; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>OMC: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $93.47, against a base target of $100 (+7%), a bear target of $77 (-18%) and a bull target of $130.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($77), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

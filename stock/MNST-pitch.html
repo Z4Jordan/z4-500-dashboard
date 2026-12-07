@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MNST pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="MNST.html">Overview</a> · <a href="MNST-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>MNST <span style="color:#8b949e;font-size:20px">Monster Beverage</span></h1>
+<div><span class="big">$45.15</span> <span style="color:#3fb950">+3.2% today</span>
+<span class="mut">· Consumer Staples · Beverages - Non-Alcoholic · Corona, CA</span></div>
+<p>Monster Beverage Corporation, through its subsidiaries, engages in development, marketing, sale, and distribution of energy drink beverages and concentrates in the United States and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$50</b> (+12%) · Bear $37 (-18%) · Bull $57 (+26%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Free cash flow $2.0B, positive 5 of 5 years</div><div class="vwhy">▸ Trend intact, +4% versus its 200-day average</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>67 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.8 of 5 · 8 of 33 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,246 11,244 14,242 17,245 21,243 24,250 27,242 30,238 33,235 36,240 40,234 43,230 46,222 49,222 52,224 55,224 59,223 62,224 65,228 68,230 71,233 74,233 78,230 81,228 84,224 87,223 90,218 93,222 97,221 100,220 103,202 106,201 109,205 112,199 116,204 119,202 122,205 125,210 128,206 131,204 135,199 138,202 141,200 144,196 147,205 150,209 154,205 157,203 160,202 163,194 166,193 169,199 172,189 176,184 179,180 182,181 185,174 188,181 191,204 195,215 198,217 201,228 204,233 207,233 210,228 214,223 217,226 220,225 223,226 226,223 229,242 233,244 236,244 239,242 242,248 245,246 248,253 252,254 255,257 258,250 261,249 264,251 267,241 271,251 274,236 277,230 280,233 283,236 286,236 290,237 293,235 296,227 299,225 302,235 305,232 309,223 312,219 315,227 318,225 321,226 324,226 327,225 331,236 334,232 337,225 340,231 343,176 346,175 350,178 353,178 356,178 359,171 362,164 365,175 369,173 372,176 375,173 378,170 381,160 384,167 388,166 391,161 394,165 397,161 400,164 403,158 407,164 410,155 413,149 416,145 419,140 422,138 426,140 429,147 432,149 435,140 438,136 441,130 445,124 448,121 451,115 454,123 457,116 460,115 464,116 467,118 470,128 473,120 476,116 479,118 483,113 486,115 489,102 492,115 495,126 498,132 501,125 505,137 508,137 511,127 514,114 517,117 520,114 524,121 527,137 530,133 533,132 536,133 539,154 543,148 546,150 549,145 552,138 555,136 558,150 562,130 565,130 568,129 571,126 574,114 577,116 581,125 584,137 587,136 590,146 593,156 596,162 600,166 603,169 606,176 609,179 612,176 615,173 619,164 622,160 625,160 628,161 631,159 634,167 638,164 641,168 644,181 647,176 650,190 653,191 656,192 660,187 663,178 666,172 669,175 672,179 675,170 679,170 682,169 685,174 688,164 691,152 694,148 698,136 701,134 704,138 707,131 710,143 713,140 717,151 720,149 723,141 726,131 729,123 732,132 736,115 739,125 742,148 745,149 748,152 751,151 755,150 758,140 761,147 764,162 767,157 770,167 774,170 777,184 780,186 783,182 786,182 789,184 793,183 796,170 799,169 802,154" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="242" x2="802" y2="242" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="246" fill="#f85149" font-size="13" font-weight="700">Bear $37</text><line x1="8" y1="96" x2="802" y2="96" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="100" fill="#e6edf3" font-size="13" font-weight="700">Base $50</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $57</text><circle cx="802" cy="154" r="4.5" fill="#e6edf3"/><text x="796" y="142" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $45</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Monster Beverage grew revenue +10.7% last year to $8.3B at a 56% gross margin, and turned $2.0B of it into free cash flow. The stock is 10% below its 52-week high and its trend is intact, +4% versus its 200-day average. Analysts lean mildly positive (13 of 33 are holds), with median target +12% away. On quality against price, the balance favors owning it here, sized as a long-horizon position rather than a trade.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The growth is funded by the business itself: $2.0B of free cash flow last year, positive in each of the last five.</li><li>The chart is not fighting the call: the trend is golden and the price holds +4% over its 200-day average.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:92%"></i></div><b>92</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:59%"></i></div><b>59</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:43%"></i></div><b>43</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:70%"></i></div><b>70</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Monster Beverage Corporation, through its subsidiaries, engages in development, marketing, sale, and distribution of energy drink beverages and concentrates in the United States and internationally. The company operates through four segments: Monster Energy Drinks, Strategic Brands, Alcohol Brands, and Other.</p>
+<p class="mut">Corona, CA, United States · 5,773 employees · monsterbevcorp.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="73" width="47" height="57" rx="3" fill="#58a6ff"/><text x="37" y="68" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="61" width="47" height="69" rx="3" fill="#58a6ff"/><text x="110" y="56" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="51" width="47" height="79" rx="3" fill="#58a6ff"/><text x="183" y="46" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="41" width="47" height="89" rx="3" fill="#58a6ff"/><text x="257" y="36" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.1B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="330" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.5B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 33 Consumer Staples names on this board: 66% in golden trends, median 3-month return +8.8%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>KDP</td><td class='v'>32.3</td><td class='v'>54%</td><td class='v'>+8%</td><td class='v'>49</td><td class='v'>n/a</td></tr><tr><td>KO</td><td class='v'>28.1</td><td class='v'>62%</td><td class='v'>+2%</td><td class='v'>69</td><td class='v'>24</td></tr><tr class="hl"><td>MNST</td><td class='v'>n/a</td><td class='v'>56%</td><td class='v'>+11%</td><td class='v'>67</td><td class='v'>n/a</td></tr><tr><td>PEP</td><td class='v'>17.4</td><td class='v'>54%</td><td class='v'>+2%</td><td class='v'>41</td><td class='v'>58</td></tr></table>
+<p class="mut">Peers are every Beverages - Non-Alcoholic name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$8.3B</div><div class="mut">+10.7% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">56%</div><div class="mut">Operating 29%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.0B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">23%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="MNST-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-10%</td><td class="mut">Price vs 200-day average: 4%</td></tr>
+</table>
+<p>The valuation case is in the scenario slide below.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$37</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.0%;width:9.0%;background:#f85149"></div><div class="rrpct" style="left:calc(1.0% - 8px);transform:translateX(-100%);color:#f85149">-18%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$50</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.9%;background:#58a6ff"></div><div class="rrpct" style="left:calc(15.9% + 8px);color:#58a6ff">+12%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$57</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:13.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(23.1% + 8px);color:#3fb950">+26%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $45</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$37 (-18%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$50 (+12%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$57 (+26%)</td></tr>
+</table>
+<p class="mut">33 analysts: 8 strong buy · 12 buy · 13 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 40% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 25, 2027</b> (yfinance). Consensus expects about $0.27 of EPS on $2.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 431 sessions old. RSI is 55; volume ran 1.0x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Still priced for greatness on sales.</b> At 9.2x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>MNST: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $45.15, against a base target of $50 (+12%), a bear target of $37 (-18%) and a bull target of $57.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

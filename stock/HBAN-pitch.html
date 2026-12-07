@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HBAN pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="HBAN.html">Overview</a> · <a href="HBAN-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>HBAN <span style="color:#8b949e;font-size:20px">Huntington Bancshares</span></h1>
+<div><span class="big">$14.30</span> <span style="color:#f85149">-0.3% today</span>
+<span class="mut">· Financials · Banks - Regional · Columbus, OH</span></div>
+<p>Huntington Bancshares Incorporated operates as the bank holding company for The Huntington National Bank that provides commercial, consumer, and mortgage banking services.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$19</b> (+33%) · Bear $17 (+19%) · Bull $22 (+57%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Z4 Score 40 of 100: below the middle of this board</div><div class="vwhy">▸ Value Score 81 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>40 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>81 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 5 of 27 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,195 11,200 14,199 17,198 21,183 24,173 27,176 30,178 33,181 36,178 40,178 43,175 46,169 49,174 52,174 55,174 59,178 62,181 65,184 68,181 71,170 74,158 78,163 81,154 84,160 87,169 90,180 93,175 97,168 100,166 103,167 106,146 109,176 112,184 116,184 119,182 122,192 125,186 128,181 131,170 135,156 138,139 141,139 144,132 147,139 150,151 154,168 157,185 160,187 163,181 166,170 169,171 172,166 176,192 179,193 182,186 185,179 188,199 191,194 195,200 198,198 201,202 204,213 207,218 210,221 214,231 217,235 220,242 223,240 226,237 229,241 233,239 236,241 239,236 242,231 245,229 248,232 252,242 255,243 258,226 261,220 264,222 267,218 271,220 274,207 277,200 280,206 283,199 286,200 290,198 293,201 296,193 299,187 302,190 305,194 309,194 312,206 315,202 318,201 321,208 324,195 327,199 331,212 334,205 337,199 340,211 343,213 346,218 350,221 353,234 356,230 359,233 362,228 365,231 369,221 372,221 375,219 378,215 381,216 384,213 388,207 391,221 394,210 397,218 400,202 403,202 407,203 410,194 413,193 416,183 419,175 422,183 426,180 429,189 432,189 435,183 438,174 441,169 445,160 448,163 451,162 454,164 457,154 460,161 464,160 467,157 470,172 473,164 476,161 479,159 483,161 486,154 489,142 492,150 495,156 498,152 501,150 505,174 508,175 511,180 514,176 517,189 520,183 524,184 527,175 530,169 533,168 536,175 539,170 543,168 546,163 549,161 552,163 555,160 558,159 562,166 565,180 568,185 571,184 574,184 577,186 581,184 584,189 587,187 590,194 593,201 596,188 600,183 603,184 606,191 609,195 612,192 615,189 619,191 622,192 625,217 628,211 631,211 634,207 638,217 641,225 644,227 647,218 650,228 653,228 656,229 660,231 663,227 666,228 669,227 672,231 675,226 679,227 682,225 685,229 688,233 691,226 694,228 698,230 701,221 704,216 707,218 710,216 713,216 717,216 720,216 723,209 726,214 729,208 732,212 736,206 739,219 742,223 745,210 748,213 751,211 755,216 758,213 761,218 764,230 767,238 770,244 774,256 777,244 780,242 783,239 786,235 789,239 793,244 796,245 799,254 802,255" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="180" x2="802" y2="180" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="184" fill="#f85149" font-size="13" font-weight="700">Bear $17</text><line x1="8" y1="124" x2="802" y2="124" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="128" fill="#e6edf3" font-size="13" font-weight="700">Base $19</text><line x1="8" y1="27" x2="802" y2="27" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="31" fill="#3fb950" font-size="13" font-weight="700">Bull $22</text><circle cx="802" cy="255" r="4.5" fill="#e6edf3"/><text x="796" y="243" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $14</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Huntington Bancshares grew revenue +6.4% last year to $1.6B, and turned $2.2B of it into free cash flow. The stock is 24% below its 52-week high and its trend has turned down (death cross, 43 sessions old). Analysts lean mildly positive (8 of 27 are holds), with median target +33% away. Quality is not the question here; price is. The business grades 40 of 100 while the price, against its sector, grades 81: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 40 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 81 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:23%"></i></div><b>23</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Huntington Bancshares Incorporated operates as the bank holding company for The Huntington National Bank that provides commercial, consumer, and mortgage banking services. It offers financial products and services to consumer and business customers, including deposits, lending, payments, mortgage banking, dealer financing, investment management, trust, brokerage, insurance, and other financial products and services.</p>
+<p class="mut">Columbus, OH, United States · 25,898 employees · huntington.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="71" width="47" height="59" rx="3" fill="#58a6ff"/><text x="37" y="66" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$884M</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="56" width="47" height="74" rx="3" fill="#58a6ff"/><text x="110" y="51" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.1B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="183" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="257" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="33" width="47" height="97" rx="3" fill="#58a6ff"/><text x="330" y="28" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.5B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.6B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CFG</td><td class='v'>11.9</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>61</td><td class='v'>77</td></tr><tr><td>FITB</td><td class='v'>17.0</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>65</td><td class='v'>62</td></tr><tr class="hl"><td>HBAN</td><td class='v'>11.8</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>40</td><td class='v'>81</td></tr><tr><td>KEY</td><td class='v'>10.6</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>46</td><td class='v'>87</td></tr><tr><td>MTB</td><td class='v'>10.8</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>51</td><td class='v'>82</td></tr><tr><td>PNC</td><td class='v'>11.3</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>57</td><td class='v'>74</td></tr><tr><td>RF</td><td class='v'>10.3</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>52</td><td class='v'>84</td></tr><tr><td>TFC</td><td class='v'>11.8</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>45</td><td class='v'>83</td></tr><tr><td>USB</td><td class='v'>11.1</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>62</td><td class='v'>79</td></tr></table>
+<p class="mut">Peers are every Banks - Regional name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$1.6B</div><div class="mut">+6.4% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.2B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">9%</div><div class="mut">Debt is 7.77 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">3.14%</div><div class="mut">Payout 41% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="HBAN-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>11.8</td><td class='mut'>Sector peer median 11.3</td></tr>
+<tr><td>Value Score</td><td class='v'>81 of 100</td><td class='mut'>Sector-relative price: P/E 11.8 · price/book 0.9 · dividend yield 3.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 9%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-24%</td><td class="mut">Price vs 200-day average: -12%</td></tr>
+</table>
+<p>At 11.8x trailing earnings against a peer median of 11.3x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$17</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.4%;background:#f85149"></div><div class="rrpct" style="left:calc(19.4% + 8px);color:#f85149">+19%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$19</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:16.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(26.4% + 8px);color:#58a6ff">+33%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$22</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:28.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(38.7% + 8px);color:#3fb950">+57%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $14</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$17 (+19%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$19 (+33%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$22 (+57%)</td></tr>
+</table>
+<p class="mut">27 analysts: 5 strong buy · 14 buy · 8 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 29% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 21, 2027</b> (yfinance). Consensus expects about $0.40 of EPS on $2.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 43 sessions ago. RSI is 34; volume ran 1.4x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 24% from its high and 15% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>HBAN: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $14.30, against a base target of $19 (+33%), a bear target of $17 (+19%) and a bull target of $22.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($17), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

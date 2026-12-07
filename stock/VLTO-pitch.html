@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLTO pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="VLTO.html">Overview</a> · <a href="VLTO-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>VLTO <span style="color:#8b949e;font-size:20px">Veralto</span></h1>
+<div><span class="big">$120.33</span> <span style="color:#3fb950">+0.5% today</span>
+<span class="mut">· Industrials · Pollution & Treatment Controls · Waltham, MA</span></div>
+<p>Veralto Corporation provides water analytics, water treatment, marking and coding, and packaging and color solutions worldwide.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$127</b> (+6%) · Bear $100 (-17%) · Bull $136 (+13%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ Nothing is broken: the trend is intact</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>56 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>42 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 7 of 24 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,171 11,174 14,184 17,190 21,192 24,188 27,188 30,182 33,186 36,183 40,180 43,180 46,174 49,172 52,173 55,175 59,176 62,177 65,183 68,189 71,186 74,183 78,181 81,175 84,171 87,174 90,175 93,172 97,169 100,171 103,178 106,174 109,176 112,177 116,174 119,180 122,188 125,188 128,187 131,176 135,193 138,219 141,222 144,223 147,214 150,213 154,204 157,217 160,214 163,216 166,207 169,208 172,212 176,214 179,210 182,206 185,191 188,193 191,194 195,201 198,205 201,203 204,207 207,208 210,217 214,219 217,226 220,224 223,220 226,221 229,225 233,227 236,231 239,232 242,239 245,238 248,241 252,246 255,242 258,231 261,233 264,233 267,230 271,230 274,223 277,226 280,227 283,221 286,214 290,215 293,222 296,220 299,223 302,226 305,229 309,230 312,231 315,237 318,243 321,227 324,232 327,235 331,232 334,233 337,238 340,230 343,238 346,239 350,239 353,242 356,245 359,247 362,239 365,240 369,241 372,242 375,238 378,242 381,248 384,253 388,258 391,252 394,257 397,247 400,247 403,242 407,246 410,241 413,256 416,256 419,253 422,256 426,250 429,256 432,250 435,255 438,248 441,240 445,233 448,226 451,232 454,230 457,223 460,213 464,213 467,211 470,217 473,215 476,212 479,211 483,216 486,220 489,206 492,208 495,211 498,223 501,219 505,218 508,215 511,206 514,188 517,186 520,204 524,206 527,203 530,196 533,193 536,190 539,188 543,193 546,190 549,195 552,192 555,191 558,195 562,198 565,181 568,183 571,186 574,184 577,186 581,187 584,188 587,187 590,187 593,194 596,193 600,190 603,197 606,200 609,204 612,209 615,206 619,197 622,200 625,199 628,201 631,205 634,202 638,199 641,199 644,197 647,193 650,197 653,195 656,205 660,204 663,203 666,195 669,196 672,199 675,196 679,194 682,188 685,185 688,178 691,176 694,176 698,178 701,175 704,175 707,159 710,162 713,166 717,167 720,168 723,163 726,133 729,113 732,110 736,107 739,109 742,107 745,103 748,102 751,100 755,105 758,102 761,93 764,101 767,104 770,111 774,109 777,104 780,99 783,94 786,94 789,98 793,106 796,94 799,96 802,93" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="180" x2="802" y2="180" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="184" fill="#f85149" font-size="13" font-weight="700">Bear $100</text><line x1="8" y1="64" x2="802" y2="64" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="68" fill="#e6edf3" font-size="13" font-weight="700">Base $127</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $136</text><circle cx="802" cy="93" r="4.5" fill="#e6edf3"/><text x="796" y="81" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $120</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Veralto grew revenue +6.0% last year to $5.5B at a 60% gross margin, and turned $1.0B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +26% versus its 200-day average. Analysts lean mildly positive (8 of 24 are holds), with median target +6% away. Quality is not the question here; price is. The business grades 56 of 100 while the price, against its sector, grades 42: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 60% gross margin, free cash flow positive 5 of the last 5 years, and debt of just 2.6 years of that cash flow.</li><li>The stock trades +26% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:25%"></i></div><b>25</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:63%"></i></div><b>63</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:72%"></i></div><b>72</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Veralto Corporation provides water analytics, water treatment, marking and coding, and packaging and color solutions worldwide. It operates through two segments, Water Quality (WQ) and Product Quality & Innovation (PQI).</p>
+<p class="mut">Waltham, MA, United States · 17,000 employees · veralto.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="16" y="42" width="56" height="88" rx="3" fill="#58a6ff"/><text x="44" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="44" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="104" y="38" width="56" height="92" rx="3" fill="#58a6ff"/><text x="132" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.9B</text><text x="132" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="192" y="36" width="56" height="94" rx="3" fill="#58a6ff"/><text x="220" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.0B</text><text x="220" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="280" y="32" width="56" height="98" rx="3" fill="#58a6ff"/><text x="308" y="27" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.2B</text><text x="308" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="368" y="26" width="56" height="104" rx="3" fill="#58a6ff"/><text x="396" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.5B</text><text x="396" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>VLTO</td><td class='v'>29.7</td><td class='v'>60%</td><td class='v'>+6%</td><td class='v'>56</td><td class='v'>42</td></tr></table>
+<p class="mut">Peers are every Pollution & Treatment Controls name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$5.5B</div><div class="mut">+6.0% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">60%</div><div class="mut">Operating 23%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.0B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">30%</div><div class="mut">Debt is 2.64 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="VLTO-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>29.7</td><td class='mut'>Sector peer median 29.7</td></tr>
+<tr><td>Value Score</td><td class='v'>42 of 100</td><td class='mut'>Sector-relative price: P/E 29.7 · price/sales 5.1 · FCF yield 3.6%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 2.6 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">0%</td><td class="mut">Price vs 200-day average: 26%</td></tr>
+</table>
+<p>At 29.7x trailing earnings against a peer median of 29.7x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$100</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.6%;width:8.4%;background:#f85149"></div><div class="rrpct" style="left:calc(1.6% - 8px);transform:translateX(-100%);color:#f85149">-17%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$127</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:2.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(12.8% + 8px);color:#58a6ff">+6%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$136</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(16.5% + 8px);color:#3fb950">+13%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $120</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$100 (-17%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$127 (+6%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$136 (+13%)</td></tr>
+</table>
+<p class="mut">24 analysts: 7 strong buy · 9 buy · 8 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 29% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 02, 2027</b> (yfinance). Consensus expects about $1.15 of EPS on $1.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 70 sessions old. RSI is 66; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>VLTO: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $120.33, against a base target of $127 (+6%), a bear target of $100 (-17%) and a bull target of $136.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($100), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

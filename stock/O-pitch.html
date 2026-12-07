@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="O.html">Overview</a> · <a href="O-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>O <span style="color:#8b949e;font-size:20px">Realty Income</span></h1>
+<div><span class="big">$60.25</span> <span style="color:#3fb950">+1.1% today</span>
+<span class="mut">· Real Estate · REIT - Retail · San Diego, CA</span></div>
+<p>Realty Income Corporation, an S&P 500 company, is real estate partner to the world's leading companies.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$63</b> (+5%) · Bear $59 (-2%) · Bull $74 (+23%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ The 5.1% dividend yield is the bait, not the case</div><div class="vwhy">▸ Z4 Score 45 of 100: below the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>45 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.5 of 5 · 4 of 32 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,226 11,223 14,235 17,237 21,241 24,236 27,231 30,227 33,233 36,230 40,240 43,244 46,241 49,248 52,241 55,241 59,240 62,237 65,241 68,232 71,227 74,231 78,232 81,222 84,223 87,216 90,213 93,202 97,198 100,191 103,189 106,187 109,197 112,198 116,201 119,196 122,205 125,197 128,191 131,197 135,188 138,178 141,169 144,170 147,172 150,164 154,158 157,155 160,146 163,138 166,152 169,148 172,141 176,136 179,138 182,143 185,137 188,130 191,124 195,134 198,140 201,152 204,150 207,151 210,151 214,153 217,150 220,156 223,151 226,159 229,170 233,174 236,191 239,192 242,196 245,200 248,197 252,193 255,189 258,186 261,179 264,175 267,179 271,175 274,169 277,165 280,160 283,164 286,159 290,158 293,151 296,146 299,148 302,157 305,164 309,156 312,164 315,170 318,162 321,164 324,152 327,156 331,160 334,159 337,154 340,177 343,175 346,171 350,169 353,180 356,175 359,184 362,178 365,174 369,172 372,172 375,175 378,170 381,173 384,178 388,179 391,197 394,193 397,195 400,195 403,184 407,192 410,180 413,171 416,173 419,165 422,170 426,170 429,186 432,190 435,186 438,177 441,172 445,172 448,161 451,161 454,170 457,171 460,150 464,157 467,149 470,157 473,157 476,156 479,147 483,151 486,156 489,131 492,131 495,137 498,139 501,138 505,141 508,132 511,134 514,131 517,133 520,144 524,147 527,151 530,157 533,159 536,163 539,161 543,168 546,168 549,160 552,157 555,159 558,162 562,164 565,157 568,155 571,160 574,155 577,158 581,164 584,169 587,167 590,171 593,170 596,169 600,166 603,172 606,174 609,183 612,189 615,189 619,192 622,198 625,214 628,212 631,219 634,219 638,220 641,230 644,231 647,230 650,232 653,234 656,240 660,248 663,242 666,246 669,241 672,250 675,241 679,241 682,236 685,233 688,231 691,227 694,222 698,228 701,219 704,229 707,212 710,213 713,211 717,214 720,220 723,210 726,210 729,203 732,204 736,186 739,184 742,188 745,184 748,183 751,183 755,186 758,191 761,193 764,199 767,196 770,203 774,199 777,193 780,183 783,176 786,173 789,179 793,188 796,182 799,180 802,173" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="186" x2="802" y2="186" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="190" fill="#f85149" font-size="13" font-weight="700">Bear $59</text><line x1="8" y1="144" x2="802" y2="144" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="148" fill="#e6edf3" font-size="13" font-weight="700">Base $63</text><line x1="8" y1="29" x2="802" y2="29" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="33" fill="#3fb950" font-size="13" font-weight="700">Bull $74</text><circle cx="802" cy="173" r="4.5" fill="#e6edf3"/><text x="796" y="161" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $60</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Realty Income grew revenue +9.1% last year to $5.7B. The stock is 7% below its 52-week high and its trend has turned down (death cross, 45 sessions old). Analysts are lukewarm, with median target +5% away. Our call rests on the numbers: the long-horizon grade is 45 of 100, below the middle of this board; the 5.1% dividend yield is the bait, not the case; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>A 5.1% yield in a loss-making year is paid out of cash flow and reserves, not out of earnings. Yield is the reason most holders stay; it is not a reason the stock is cheap.</li><li>The long-horizon grade is 45 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:64%"></i></div><b>64</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:22%"></i></div><b>22</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:51%"></i></div><b>51</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:43%"></i></div><b>43</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Realty Income Corporation, an S&P 500 company, is real estate partner to the world's leading companies. Founded in 1969, they serve their clients as a full-service real estate capital provider. As of June 30, 2026, they have a portfolio of over 15,500 properties in all 50 U.S. states, the U.K., and eight other countries in Europe.</p>
+<p class="mut">San Diego, CA, United States · 544 employees · realtyincome.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="100" width="47" height="30" rx="3" fill="#58a6ff"/><text x="37" y="95" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="93" width="47" height="37" rx="3" fill="#58a6ff"/><text x="110" y="88" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.1B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="70" width="47" height="60" rx="3" fill="#58a6ff"/><text x="183" y="65" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="57" width="47" height="73" rx="3" fill="#58a6ff"/><text x="257" y="52" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.1B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 25 Real Estate names on this board: 40% in golden trends, median 3-month return +1.1%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>KIM</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>46</td><td class='v'>n/a</td></tr><tr class="hl"><td>O</td><td class='v'>41.5</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>45</td><td class='v'>n/a</td></tr><tr><td>REG</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>SPG</td><td class='v'>16.8</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>63</td><td class='v'>66</td></tr></table>
+<p class="mut">Peers are every REIT - Retail name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$5.7B</div><div class="mut">+9.1% year over year</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">3%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">5.13%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+19.8%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="O-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>41.5</td><td class='mut'>Sector peer median 41.5</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-7%</td><td class="mut">Price vs 200-day average: 1%</td></tr>
+</table>
+<p>At 41.5x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$59</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.0%;width:1.0%;background:#f85149"></div><div class="rrpct" style="left:calc(9.0% - 8px);transform:translateX(-100%);color:#f85149">-2%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$63</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:2.3%;background:#58a6ff"></div><div class="rrpct" style="left:calc(12.3% + 8px);color:#58a6ff">+5%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$74</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:11.4%;background:#3fb950"></div><div class="rrpct" style="left:calc(21.4% + 8px);color:#3fb950">+23%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $60</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$59 (-2%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$63 (+5%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$74 (+23%)</td></tr>
+</table>
+<p class="mut">32 analysts: 4 strong buy · 8 buy · 19 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 24% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 23, 2027</b> (yfinance). Consensus expects about $0.43 of EPS on $1.5B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 45 sessions ago. RSI is 63; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Still priced for greatness on sales.</b> At 9.2x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>O: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $60.25, against a base target of $63 (+5%), a bear target of $59 (-2%) and a bull target of $74.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

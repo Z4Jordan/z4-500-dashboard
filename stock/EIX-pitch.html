@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EIX pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="EIX.html">Overview</a> · <a href="EIX-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>EIX <span style="color:#8b949e;font-size:20px">Edison International</span></h1>
+<div><span class="big">$64.37</span> <span style="color:#3fb950">+0.3% today</span>
+<span class="mut">· Utilities · Utilities - Regulated Electric · Rosemead, CA</span></div>
+<p>Edison International, through its subsidiaries, engages in the generation and distribution of electric power.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$64</b> (-1%) · Bear $42 (-35%) · Bull $86 (+34%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ It screens cheap and fails the quality gate</div><div class="vwhy">▸ The 5.1% dividend yield is the bait, not the case</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>43 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>Trap flagged</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>2.6 of 5 · 1 of 25 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,195 11,192 14,203 17,200 21,195 24,193 27,191 30,187 33,191 36,185 40,181 43,182 46,179 49,182 52,182 55,185 59,182 62,181 65,182 68,178 71,179 74,180 78,186 81,180 84,173 87,178 90,174 93,169 97,170 100,165 103,178 106,176 109,174 112,174 116,169 119,164 122,166 125,166 128,166 131,174 135,170 138,160 141,158 144,157 147,158 150,149 154,141 157,130 160,118 163,118 166,127 169,112 172,106 176,101 179,98 182,98 185,103 188,101 191,102 195,105 198,105 201,119 204,116 207,122 210,120 214,117 217,120 220,116 223,110 226,110 229,112 233,116 236,127 239,122 242,119 245,119 248,121 252,124 255,116 258,109 261,107 264,107 267,107 271,107 274,98 277,90 280,91 283,108 286,108 290,114 293,113 296,117 299,118 302,122 305,124 309,119 312,127 315,129 318,132 321,132 324,124 327,122 331,126 334,127 337,127 340,129 343,127 346,118 350,114 353,118 356,117 359,125 362,129 365,117 369,122 372,119 375,115 378,114 381,112 384,120 388,121 391,126 394,116 397,116 400,111 403,103 407,117 410,114 413,113 416,109 419,105 422,110 426,110 429,116 432,111 435,109 438,105 441,99 445,96 448,91 451,92 454,97 457,103 460,91 464,95 467,86 470,91 473,92 476,89 479,85 483,81 486,81 489,73 492,76 495,78 498,73 501,61 505,65 508,64 511,70 514,64 517,70 520,70 524,99 527,109 530,113 533,126 536,131 539,124 543,128 546,117 549,120 552,113 555,109 558,110 562,97 565,98 568,92 571,108 574,95 577,91 581,92 584,97 587,116 590,202 593,177 596,196 600,190 603,187 606,174 609,184 612,188 615,192 619,191 622,199 625,198 628,194 631,195 634,197 638,197 641,205 644,210 647,210 650,216 653,205 656,204 660,203 663,203 666,201 669,201 672,195 675,196 679,190 682,189 685,189 688,190 691,189 694,187 698,188 701,184 704,180 707,176 710,179 713,177 717,175 720,171 723,168 726,171 729,166 732,167 736,157 739,160 742,168 745,164 748,164 751,165 755,165 758,164 761,154 764,152 767,148 770,148 774,153 777,152 780,153 783,146 786,146 789,150 793,151 796,146 799,142 802,141" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="263" x2="802" y2="263" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="267" fill="#f85149" font-size="13" font-weight="700">Bear $42</text><line x1="8" y1="146" x2="802" y2="146" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="150" fill="#e6edf3" font-size="13" font-weight="700">Base $64</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $86</text><circle cx="802" cy="141" r="4.5" fill="#e6edf3"/><text x="796" y="129" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $64</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Edison International grew revenue +9.8% last year to $19.3B, though free cash flow was negative in the latest year. The stock is 19% below its 52-week high and its trend has turned down (death cross, 49 sessions old). Analysts are lukewarm, with median target -1% away. Our call rests on the numbers: the quality gate fails on the filing itself (trailing earnings are not positive, so there is no meaningful P/E); the 5.1% dividend yield is the bait, not the case.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The Value model flags it as a trap: the cheapness depends on earnings coming back, and the quality gate (positive trailing earnings, consistent cash profits, manageable debt) says the filing does not support that yet. The valuation slide shows the gate in detail.</li><li>A 5.1% yield in a loss-making year is paid out of cash flow and reserves, not out of earnings. Yield is the reason most holders stay; it is not a reason the stock is cheap.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:5%"></i></div><b>5</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:78%"></i></div><b>78</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:35%"></i></div><b>35</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Edison International, through its subsidiaries, engages in the generation and distribution of electric power. The company supplies and delivers through its electrical infrastructure to an approximately 50,000 square-mile area of southern, central, and coastal California. It serves residential, commercial, industrial, public authorities, agricultural, street lighting, and other sectors.</p>
+<p class="mut">Rosemead, CA, United States · 13,725 employees · edison.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="57" width="47" height="73" rx="3" fill="#58a6ff"/><text x="37" y="52" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="50" width="47" height="80" rx="3" fill="#58a6ff"/><text x="110" y="45" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.9B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="183" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="257" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$16.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="330" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$19.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 30 Utilities names on this board: 23% in golden trends, median 3-month return +5.2%, median RSI 59.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AEE</td><td class='v'>20.0</td><td class='v'>n/a</td><td class='v'>+15%</td><td class='v'>42</td><td class='v'>n/a</td></tr><tr><td>AEP</td><td class='v'>19.2</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>54</td><td class='v'>n/a</td></tr><tr><td>CMS</td><td class='v'>21.4</td><td class='v'>n/a</td><td class='v'>+13%</td><td class='v'>35</td><td class='v'>n/a</td></tr><tr><td>CNP</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>35</td><td class='v'>n/a</td></tr><tr><td>D</td><td class='v'>20.5</td><td class='v'>n/a</td><td class='v'>+17%</td><td class='v'>42</td><td class='v'>n/a</td></tr><tr><td>DTE</td><td class='v'>22.7</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>DUK</td><td class='v'>20.3</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>ED</td><td class='v'>20.5</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr class="hl"><td>EIX</td><td class='v'>6.3</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>43</td><td class='v'>n/a</td></tr><tr><td>ES</td><td class='v'>18.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>ETR</td><td class='v'>28.1</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>46</td><td class='v'>n/a</td></tr><tr><td>EVRG</td><td class='v'>23.4</td><td class='v'>n/a</td><td class='v'>+0%</td><td class='v'>54</td><td class='v'>n/a</td></tr><tr><td>EXC</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>31</td><td class='v'>n/a</td></tr><tr><td>FE</td><td class='v'>25.7</td><td class='v'>n/a</td><td class='v'>+12%</td><td class='v'>37</td><td class='v'>n/a</td></tr><tr><td>LNT</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>47</td><td class='v'>n/a</td></tr><tr><td>NEE</td><td class='v'>22.2</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>52</td><td class='v'>n/a</td></tr><tr><td>PCG</td><td class='v'>10.6</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>32</td><td class='v'>n/a</td></tr><tr><td>PEG</td><td class='v'>19.0</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>26</td><td class='v'>n/a</td></tr><tr><td>PNW</td><td class='v'>19.8</td><td class='v'>n/a</td><td class='v'>+4%</td><td class='v'>41</td><td class='v'>n/a</td></tr><tr><td>PPL</td><td class='v'>22.5</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>37</td><td class='v'>n/a</td></tr><tr><td>SO</td><td class='v'>24.5</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>34</td><td class='v'>n/a</td></tr><tr><td>WEC</td><td class='v'>24.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>XEL</td><td class='v'>19.1</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>42</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Utilities - Regulated Electric name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$19.3B</div><div class="mut">+9.8% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-715M</div><div class="mut">Positive 0 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">25%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">5.14%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="EIX-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>6.3</td><td class='mut'>Sector peer median 21.4</td></tr>
+<tr><td>Value Score</td><td class='v'>trap flagged</td><td class='mut'>Sector-relative price: P/E 6.3 · price/sales 1.2 · FCF yield -2.6%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Failed</td><td class='mut'>Quality gate failed: free cash flow was not positive in the latest year; free cash flow was positive in fewer than 3 of the last 5 years.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-19%</td><td class="mut">Price vs 200-day average: -3%</td></tr>
+</table>
+<p>At 6.3x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+<p><b>Why the trap flag:</b> Quality gate failed: free cash flow was not positive in the latest year; free cash flow was positive in fewer than 3 of the last 5 years. The latest filed year shows negative trailing earnings.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$42</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-7.4%;width:17.4%;background:#f85149"></div><div class="rrpct" style="left:calc(-7.4% - 8px);transform:translateX(-100%);color:#f85149">-35%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$64</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.3%;width:0.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(9.3% - 8px);transform:translateX(-100%);color:#58a6ff">-1%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$86</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:16.8%;background:#3fb950"></div><div class="rrpct" style="left:calc(26.8% + 8px);color:#3fb950">+34%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $64</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$42 (-35%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$64 (-1%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$86 (+34%)</td></tr>
+</table>
+<p class="mut">25 analysts: 1 strong buy · 1 buy · 13 hold · 7 sell · 3 strong sell (Finnhub, monthly). Targets span 68% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 17, 2027</b> (yfinance). Consensus expects about $1.25 of EPS on $4.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 49 sessions ago. RSI is 69; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The filing itself.</b> Quality gate failed: free cash flow was not positive in the latest year; free cash flow was positive in fewer than 3 of the last 5 years. A stock can screen cheap for years on numbers like these; value traps are named for exactly this shape.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>EIX: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $64.37, against a base target of $64 (-1%), a bear target of $42 (-35%) and a bull target of $86.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>Trailing earnings back in positive territory clears the quality gate and forces a fresh look.</li><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

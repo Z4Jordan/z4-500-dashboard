@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STE pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="STE.html">Overview</a> · <a href="STE-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>STE <span style="color:#8b949e;font-size:20px">Steris</span></h1>
+<div><span class="big">$260.36</span> <span style="color:#3fb950">+1.7% today</span>
+<span class="mut">· Health Care · Medical Devices · Mentor, OH</span></div>
+<p>STERIS plc provides infection prevention products and services in the United States, Ireland, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$285</b> (+9%) · Bear $244 (-6%) · Bull $305 (+17%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ Analysts are already bullish: little left to re-rate</div><div class="vwhy">▸ Nothing is broken: the trend is intact</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>49 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>50 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 3 of 13 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,126 11,121 14,125 17,134 21,131 24,144 27,145 30,141 33,143 36,146 40,146 43,140 46,138 49,138 52,137 55,138 59,136 62,138 65,142 68,149 71,135 74,128 78,130 81,127 84,135 87,126 90,128 93,119 97,111 100,110 103,132 106,126 109,126 112,129 116,121 119,122 122,126 125,125 128,123 131,119 135,125 138,119 141,162 144,145 147,159 150,161 154,163 157,162 160,153 163,158 166,150 169,146 172,147 176,154 179,155 182,145 185,138 188,143 191,153 195,162 198,163 201,173 204,190 207,196 210,208 214,209 217,228 220,224 223,214 226,212 229,220 233,217 236,212 239,210 242,208 245,205 248,205 252,213 255,213 258,210 261,212 264,215 267,212 271,214 274,201 277,204 280,207 283,202 286,202 290,209 293,212 296,200 299,198 302,213 305,205 309,205 312,208 315,207 318,213 321,228 324,219 327,224 331,229 334,227 337,224 340,226 343,239 346,251 350,232 353,231 356,221 359,229 362,227 365,224 369,221 372,213 375,219 378,220 381,227 384,222 388,228 391,231 394,234 397,233 400,229 403,228 407,232 410,226 413,236 416,238 419,238 422,241 426,240 429,255 432,248 435,253 438,247 441,238 445,231 448,220 451,225 454,231 457,227 460,215 464,225 467,221 470,233 473,220 476,220 479,217 483,235 486,229 489,209 492,216 495,223 498,229 501,231 505,231 508,224 511,214 514,189 517,179 520,187 524,193 527,184 530,184 533,184 536,186 539,174 543,171 546,172 549,176 552,177 555,183 558,190 562,185 565,175 568,178 571,173 574,173 577,176 581,175 584,183 587,182 590,184 593,191 596,189 600,196 603,200 606,213 609,220 612,226 615,230 619,224 622,231 625,232 628,236 631,242 634,238 638,234 641,231 644,234 647,234 650,229 653,230 656,231 660,233 663,234 666,229 669,234 672,232 675,230 679,222 682,212 685,215 688,216 691,201 694,204 698,206 701,199 704,207 707,184 710,184 713,188 717,192 720,191 723,184 726,195 729,181 732,186 736,150 739,137 742,141 745,131 748,131 751,132 755,139 758,115 761,120 764,129 767,124 770,135 774,132 777,130 780,125 783,121 786,121 789,128 793,134 796,127 799,132 802,123" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="158" x2="802" y2="158" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="162" fill="#f85149" font-size="13" font-weight="700">Bear $244</text><line x1="8" y1="70" x2="802" y2="70" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="74" fill="#e6edf3" font-size="13" font-weight="700">Base $285</text><line x1="8" y1="27" x2="802" y2="27" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="31" fill="#3fb950" font-size="13" font-weight="700">Bull $305</text><circle cx="802" cy="123" r="4.5" fill="#e6edf3"/><text x="796" y="111" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $260</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Steris grew revenue +8.7% last year to $5.9B at a 44% gross margin, and turned $972M of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +16% versus its 200-day average. Analysts remain firmly behind it: 3 of 13 strong buys, median target +9% away. Quality is not the question here; price is. The business grades 49 of 100 while the price, against its sector, grades 50: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 44% gross margin, free cash flow positive 5 of the last 5 years, and debt of just 1.9 years of that cash flow.</li><li>The street already loves it (4.0 of 5, median target +9%). When everyone agrees, the agreement is in the price.</li><li>The stock trades +16% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:23%"></i></div><b>23</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:64%"></i></div><b>64</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:27%"></i></div><b>27</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:65%"></i></div><b>65</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>STERIS plc provides infection prevention products and services in the United States, Ireland, and internationally. It operates through three segments: Healthcare, Applied Sterilization Technologies, and Life Sciences.</p>
+<p class="mut">Mentor, OH, United States · 17,937 employees · steris.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="76" width="47" height="54" rx="3" fill="#58a6ff"/><text x="37" y="71" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="56" width="47" height="74" rx="3" fill="#58a6ff"/><text x="110" y="51" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="51" width="47" height="79" rx="3" fill="#58a6ff"/><text x="183" y="46" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="257" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.1B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.5B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.9B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 55 Health Care names on this board: 91% in golden trends, median 3-month return +8.6%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ABT</td><td class='v'>38.7</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>49</td><td class='v'>48</td></tr><tr><td>BSX</td><td class='v'>19.1</td><td class='v'>69%</td><td class='v'>+20%</td><td class='v'>34</td><td class='v'>72</td></tr><tr><td>DXCM</td><td class='v'>28.6</td><td class='v'>60%</td><td class='v'>+16%</td><td class='v'>58</td><td class='v'>57</td></tr><tr><td>EW</td><td class='v'>60.8</td><td class='v'>78%</td><td class='v'>+12%</td><td class='v'>74</td><td class='v'>12</td></tr><tr><td>GEHC</td><td class='v'>17.8</td><td class='v'>40%</td><td class='v'>+5%</td><td class='v'>53</td><td class='v'>n/a</td></tr><tr><td>MDT</td><td class='v'>23.2</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>42</td><td class='v'>65</td></tr><tr class="hl"><td>STE</td><td class='v'>32.8</td><td class='v'>44%</td><td class='v'>+9%</td><td class='v'>49</td><td class='v'>50</td></tr><tr><td>SYK</td><td class='v'>33.7</td><td class='v'>64%</td><td class='v'>+11%</td><td class='v'>46</td><td class='v'>48</td></tr><tr><td>ZBH</td><td class='v'>27.6</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>35</td><td class='v'>76</td></tr></table>
+<p class="mut">Peers are every Medical Devices name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$5.9B</div><div class="mut">+8.7% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">44%</div><div class="mut">Operating 19%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$972M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">11%</div><div class="mut">Debt is 1.86 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="STE-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>32.8</td><td class='mut'>Sector peer median 28.6</td></tr>
+<tr><td>Value Score</td><td class='v'>50 of 100</td><td class='mut'>Sector-relative price: P/E 32.8 · price/sales 4.1 · FCF yield 3.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 1.9 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-2%</td><td class="mut">Price vs 200-day average: 16%</td></tr>
+</table>
+<p>At 32.8x trailing earnings against a peer median of 28.6x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$244</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:6.9%;width:3.1%;background:#f85149"></div><div class="rrpct" style="left:calc(6.9% - 8px);transform:translateX(-100%);color:#f85149">-6%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$285</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:4.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(14.7% + 8px);color:#58a6ff">+9%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$305</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.6%;background:#3fb950"></div><div class="rrpct" style="left:calc(18.6% + 8px);color:#3fb950">+17%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $260</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$244 (-6%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$285 (+9%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$305 (+17%)</td></tr>
+</table>
+<p class="mut">13 analysts: 3 strong buy · 7 buy · 3 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 22% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 03, 2027</b> (yfinance). Consensus expects about $2.79 of EPS on $1.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 13 sessions old. RSI is 62; volume ran 0.5x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>STE: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $260.36, against a base target of $285 (+9%), a bear target of $244 (-6%) and a bull target of $305.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($244), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TTWO pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="TTWO.html">Overview</a> · <a href="TTWO-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>TTWO <span style="color:#8b949e;font-size:20px">Take-Two Interactive</span></h1>
+<div><span class="big">$232.38</span> <span style="color:#3fb950">+1.4% today</span>
+<span class="mut">· Communication Services · Electronic Gaming & Multimedia · New York, NY</span></div>
+<p>Take-Two Interactive Software, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$293</b> (+26%) · Bear $170 (-27%) · Bull $350 (+51%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Lost $1.62 a share last year</div><div class="vwhy">▸ Profitable in only 1 of the last 5 years</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>41 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.3 of 5 · 12 of 39 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,160 11,159 14,160 17,158 21,162 24,167 27,168 30,164 33,164 36,169 40,161 43,160 46,158 49,157 52,154 55,148 59,149 62,146 65,148 68,154 71,147 74,151 78,148 81,153 84,156 87,158 90,160 93,162 97,164 100,170 103,169 106,172 109,168 112,162 116,162 119,162 122,166 125,171 128,196 131,194 135,207 138,222 141,232 144,229 147,216 150,209 154,218 157,236 160,231 163,231 166,224 169,221 172,223 176,229 179,217 182,213 185,205 188,208 191,205 195,200 198,202 201,206 204,208 207,204 210,211 214,208 217,211 220,212 223,213 226,214 229,217 233,221 236,222 239,222 242,234 245,232 248,230 252,237 255,232 258,226 261,225 264,223 267,227 271,225 274,220 277,226 280,227 283,221 286,216 290,204 293,204 296,207 299,201 302,200 305,199 309,210 312,209 315,205 318,206 321,203 324,205 327,202 331,189 334,192 337,194 340,192 343,196 346,194 350,188 353,187 356,167 359,167 362,167 365,172 369,174 372,172 375,186 378,195 381,198 384,199 388,191 391,187 394,193 397,202 400,201 403,204 407,206 410,207 413,209 416,207 419,207 422,201 426,183 429,186 432,171 435,170 438,166 441,175 445,171 448,172 451,160 454,156 457,156 460,150 464,145 467,146 470,155 473,162 476,165 479,164 483,174 486,165 489,170 492,174 495,171 498,175 501,178 505,183 508,181 511,164 514,160 517,161 520,160 524,166 527,163 530,169 533,177 536,180 539,161 543,152 546,156 549,166 552,167 555,161 558,168 562,167 565,174 568,170 571,170 574,178 577,179 581,178 584,179 587,176 590,197 593,201 596,202 600,204 603,203 606,205 609,208 612,200 615,202 619,193 622,207 625,207 628,209 631,216 634,210 638,216 641,215 644,219 647,221 650,220 653,219 656,213 660,218 663,219 666,218 669,220 672,218 675,211 679,205 682,211 685,223 688,221 691,211 694,216 698,216 701,214 704,215 707,213 710,218 713,219 717,221 720,229 723,232 726,236 729,234 732,230 736,211 739,205 742,203 745,213 748,190 751,181 755,187 758,186 761,205 764,218 767,201 770,211 774,210 777,211 780,196 783,187 786,183 789,173 793,169 796,169 799,184 802,180" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="263" x2="802" y2="263" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="267" fill="#f85149" font-size="13" font-weight="700">Bear $170</text><line x1="8" y1="99" x2="802" y2="99" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="103" fill="#e6edf3" font-size="13" font-weight="700">Base $293</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $350</text><circle cx="802" cy="180" r="4.5" fill="#e6edf3"/><text x="796" y="168" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $232</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Take-Two Interactive grew revenue +18.2% last year to $6.7B at a 57% gross margin, and turned $462M of it into free cash flow. The stock is 10% below its 52-week high and its trend has turned down (death cross, 41 sessions old). Analysts remain firmly behind it: 12 of 39 strong buys, median target +26% away. Our call rests on the numbers: the long-horizon grade is 41 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The latest filed year is a loss: EPS of −$1.62, a net loss of $298M, an operating margin of -2%, return on equity of -8%. There is no trailing P/E because there are no trailing earnings.</li><li>This is not one bad quarter: net income was positive in only 1 of the last five years, so the earnings record itself is unreliable.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:27%"></i></div><b>27</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:81%"></i></div><b>81</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:37%"></i></div><b>37</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:29%"></i></div><b>29</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Take-Two Interactive Software, Inc. develops, publishes, and markets interactive entertainment solutions for consumers worldwide. The company develops and publishes action/adventure products under the Grand Theft Auto, LA Noire, Max Payne, Midnight Club, and Red Dead Redemption names, as well as other franchises.</p>
+<p class="mut">New York, NY, United States · 12,909 employees · take2games.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, its largest customer was 22% of revenue; its top 5 customers together were 81% (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="78" width="47" height="52" rx="3" fill="#58a6ff"/><text x="37" y="73" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="75" width="47" height="55" rx="3" fill="#58a6ff"/><text x="110" y="70" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="47" width="47" height="83" rx="3" fill="#58a6ff"/><text x="183" y="42" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="47" width="47" height="83" rx="3" fill="#58a6ff"/><text x="257" y="42" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="330" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 23 Communication Services names on this board: 26% in golden trends, median 3-month return -1.1%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>RBLX</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+36%</td><td class='v'>23</td><td class='v'>n/a</td></tr><tr class="hl"><td>TTWO</td><td class='v'>n/a</td><td class='v'>57%</td><td class='v'>+18%</td><td class='v'>41</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Electronic Gaming & Multimedia name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$6.7B</div><div class="mut">+18.2% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">57%</div><div class="mut">Operating -2%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$462M</div><div class="mut">Positive 2 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-8%</div><div class="mut">Debt is 5.39 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="TTWO-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-10%</td><td class="mut">Price vs 200-day average: 6%</td></tr>
+</table>
+<p>There is no honest P/E to quote: trailing earnings are negative. What screens as cheapness is the market pricing a recovery that the filing has not yet delivered.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$170</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-3.4%;width:13.4%;background:#f85149"></div><div class="rrpct" style="left:calc(-3.4% - 8px);transform:translateX(-100%);color:#f85149">-27%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$293</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:13.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(23.0% + 8px);color:#58a6ff">+26%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$350</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:25.3%;background:#3fb950"></div><div class="rrpct" style="left:calc(35.3% + 8px);color:#3fb950">+51%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $232</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$170 (-27%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$293 (+26%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$350 (+51%)</td></tr>
+</table>
+<p class="mut">39 analysts: 12 strong buy · 25 buy · 2 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 63% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 09, 2027</b> (yfinance). Consensus expects about $5.05 of EPS on $4.1B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 41 sessions ago. RSI is 58; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Customer concentration.</b> Its largest customer was 22% of revenue in fiscal 2026; the loss or pause of that relationship is a real revenue event.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +26% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>TTWO: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $232.38, against a base target of $293 (+26%), a bear target of $170 (-27%) and a bull target of $350.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

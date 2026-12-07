@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="T.html">Overview</a> · <a href="T-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>T <span style="color:#8b949e;font-size:20px">AT&T</span></h1>
+<div><span class="big">$22.90</span> <span style="color:#3fb950">+0.0% today</span>
+<span class="mut">· Communication Services · Telecom Services · Dallas, TX</span></div>
+<p>AT&T Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$27</b> (+18%) · Bear $19 (-17%) · Bull $34 (+48%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Z4 Score 38 of 100: below the middle of this board</div><div class="vwhy">▸ Value Score 84 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>38 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>84 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.8 of 5 · 8 of 32 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,178 11,180 14,186 17,191 21,193 24,194 27,190 30,194 33,198 36,193 40,195 43,197 46,194 49,192 52,189 55,189 59,187 62,187 65,186 68,190 71,188 74,194 78,199 81,196 84,199 87,199 90,205 93,200 97,199 100,202 103,203 106,202 109,201 112,201 116,203 119,210 122,194 125,178 128,161 131,160 135,152 138,146 141,144 144,147 147,147 150,143 154,127 157,122 160,124 163,124 166,136 169,136 172,134 176,126 179,129 182,136 185,142 188,134 191,134 195,124 198,119 201,119 204,124 207,141 210,138 214,147 217,143 220,138 223,138 226,136 229,143 233,138 236,129 239,122 242,121 245,122 248,120 252,117 255,122 258,119 261,129 264,129 267,129 271,133 274,144 277,151 280,153 283,166 286,166 290,168 293,154 296,152 299,157 302,162 305,160 309,151 312,157 315,167 318,159 321,164 324,158 327,158 331,159 334,162 337,167 340,171 343,173 346,177 350,172 353,179 356,181 359,190 362,184 365,176 369,176 372,170 375,171 378,175 381,177 384,177 388,178 391,182 394,181 397,198 400,210 403,210 407,214 410,210 413,203 416,206 419,197 422,202 426,204 429,215 432,221 435,220 438,209 441,216 445,215 448,210 451,224 454,241 457,245 460,243 464,243 467,235 470,235 473,236 476,230 479,224 483,228 486,226 489,217 492,220 495,218 498,213 501,201 505,202 508,184 511,179 514,176 517,187 520,198 524,197 527,192 530,195 533,200 536,190 539,189 543,185 546,178 549,182 552,177 555,172 558,175 562,172 565,168 568,168 571,166 574,160 577,158 581,157 584,164 587,155 590,156 593,155 596,156 600,152 603,160 606,161 609,168 612,162 615,154 619,147 622,144 625,157 628,164 631,164 634,163 638,169 641,166 644,163 647,164 650,172 653,178 656,180 660,181 663,181 666,182 669,179 672,178 675,172 679,210 682,205 685,200 688,197 691,189 694,190 698,194 701,191 704,214 707,201 710,230 713,231 717,230 720,233 723,230 726,222 729,222 732,223 736,216 739,216 742,219 745,216 748,214 751,209 755,210 758,210 761,207 764,208 767,214 770,215 774,208 777,208 780,199 783,198 786,194 789,196 793,201 796,197 799,199 802,199" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="260" x2="802" y2="260" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="264" fill="#f85149" font-size="13" font-weight="700">Bear $19</text><line x1="8" y1="135" x2="802" y2="135" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="139" fill="#e6edf3" font-size="13" font-weight="700">Base $27</text><line x1="8" y1="25" x2="802" y2="25" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="29" fill="#3fb950" font-size="13" font-weight="700">Bull $34</text><circle cx="802" cy="199" r="4.5" fill="#e6edf3"/><text x="796" y="187" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $23</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>AT&T grew revenue +2.7% last year to $125.6B, and turned $19.4B of it into free cash flow. The stock is 19% below its 52-week high and its trend has turned down (death cross, 28 sessions old). Analysts lean mildly positive (11 of 32 are holds), with median target +18% away. Quality is not the question here; price is. The business grades 38 of 100 while the price, against its sector, grades 84: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 38 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 84 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:18%"></i></div><b>18</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:31%"></i></div><b>31</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:41%"></i></div><b>41</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores.</p>
+<p class="mut">Dallas, TX, United States · 133,030 employees · att.com</p>
+<p><b>Customer concentration:</b> in fiscal 2025, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="37" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$143.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="33" width="47" height="97" rx="3" fill="#58a6ff"/><text x="110" y="28" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$134.0B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="183" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$120.7B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="41" width="47" height="89" rx="3" fill="#58a6ff"/><text x="257" y="36" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$122.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="41" width="47" height="89" rx="3" fill="#58a6ff"/><text x="330" y="36" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$122.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="39" width="47" height="91" rx="3" fill="#58a6ff"/><text x="403" y="34" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$125.6B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 23 Communication Services names on this board: 26% in golden trends, median 3-month return -1.1%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CHTR</td><td class='v'>15.7</td><td class='v'>n/a</td><td class='v'>-6%</td><td class='v'>41</td><td class='v'>n/a</td></tr><tr><td>CMCSA</td><td class='v'>7.7</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>40</td><td class='v'>94</td></tr><tr><td>ECHO</td><td class='v'>3.3</td><td class='v'>n/a</td><td class='v'>-5%</td><td class='v'>41</td><td class='v'>n/a</td></tr><tr class="hl"><td>T</td><td class='v'>12.4</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>38</td><td class='v'>84</td></tr><tr><td>TMUS</td><td class='v'>16.2</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>38</td><td class='v'>61</td></tr><tr><td>VZ</td><td class='v'>12.3</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>53</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Telecom Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$125.6B</div><div class="mut">+2.7% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$19.4B</div><div class="mut">Positive 4 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">17%</div><div class="mut">Debt is 7.00 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">5.23%</div><div class="mut">Payout 42% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="T-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>12.4</td><td class='mut'>Sector peer median 12.4</td></tr>
+<tr><td>Value Score</td><td class='v'>84 of 100</td><td class='mut'>Sector-relative price: P/E 12.4 · price/sales 1.2 · FCF yield 12.0%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 4 of the last 5 years, debt 7.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-19%</td><td class="mut">Price vs 200-day average: -5%</td></tr>
+</table>
+<p>At 12.4x trailing earnings against a peer median of 12.4x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$19</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.5%;width:8.5%;background:#f85149"></div><div class="rrpct" style="left:calc(1.5% - 8px);transform:translateX(-100%);color:#f85149">-17%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$27</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(19.0% + 8px);color:#58a6ff">+18%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$34</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:24.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(34.2% + 8px);color:#3fb950">+48%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $23</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$19 (-17%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$27 (+18%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$34 (+48%)</td></tr>
+</table>
+<p class="mut">32 analysts: 8 strong buy · 12 buy · 11 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 55% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 27, 2027</b> (yfinance). Consensus expects about $0.54 of EPS on $34.7B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 28 sessions ago. RSI is 55; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>T: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $22.90, against a base target of $27 (+18%), a bear target of $19 (-17%) and a bull target of $34.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($19), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

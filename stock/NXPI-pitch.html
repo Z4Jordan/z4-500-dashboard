@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NXPI pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="NXPI.html">Overview</a> · <a href="NXPI-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>NXPI <span style="color:#8b949e;font-size:20px">NXP Semiconductors</span></h1>
+<div><span class="big">$268.60</span> <span style="color:#f85149">-6.4% today</span>
+<span class="mut">· Information Technology · Semiconductors · Eindhoven</span></div>
+<p>NXP Semiconductors N.V.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$300</b> (+12%) · Bear $175 (-35%) · Bull $400 (+49%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Free cash flow $2.4B, positive 5 of 5 years</div><div class="vwhy">▸ P/E 21 against peers at 47</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>50 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>69 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 7 of 37 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,213 11,211 14,210 17,211 21,207 24,206 27,210 30,206 33,208 36,215 40,216 43,212 46,209 49,212 52,213 55,216 59,218 62,219 65,222 68,217 71,215 74,191 78,198 81,200 84,196 87,199 90,198 93,197 97,199 100,201 103,207 106,204 109,201 112,205 116,207 119,209 122,197 125,204 128,212 131,207 135,218 138,211 141,216 144,214 147,209 150,201 154,187 157,195 160,193 163,192 166,200 169,206 172,206 176,207 179,203 182,203 185,206 188,211 191,214 195,224 198,223 201,229 204,238 207,234 210,237 214,240 217,249 220,250 223,249 226,246 229,248 233,248 236,249 239,247 242,244 245,242 248,242 252,248 255,252 258,242 261,244 264,245 267,242 271,244 274,234 277,233 280,234 283,230 286,228 290,229 293,224 296,222 299,216 302,213 305,212 309,195 312,192 315,200 318,207 321,144 324,139 327,137 331,142 334,140 337,128 340,143 343,138 346,126 350,138 353,134 356,138 359,141 362,141 365,138 369,121 372,133 375,115 378,97 381,101 384,100 388,109 391,120 394,107 397,109 400,109 403,137 407,131 410,135 413,148 416,130 419,127 422,115 426,129 429,134 432,118 435,107 438,132 441,138 445,133 448,156 451,154 454,152 457,154 460,160 464,152 467,160 470,149 473,141 476,140 479,154 483,149 486,154 489,163 492,167 495,166 498,160 501,154 505,156 508,164 511,166 514,175 517,195 520,190 524,207 527,213 530,198 533,205 536,204 539,196 543,203 546,199 549,203 552,204 555,201 558,203 562,208 565,211 568,214 571,211 574,214 577,212 581,214 584,211 587,213 590,212 593,214 596,208 600,212 603,209 606,213 609,213 612,210 615,199 619,212 622,210 625,217 628,208 631,208 634,203 638,197 641,200 644,205 647,197 650,199 653,198 656,197 660,195 663,191 666,192 669,190 672,200 675,204 679,208 682,210 685,209 688,215 691,204 694,206 698,205 701,197 704,192 707,197 710,200 713,188 717,180 720,182 723,167 726,174 729,176 732,170 736,168 739,190 742,186 745,177 748,171 751,163 755,165 758,168 761,179 764,181 767,181 770,182 774,200 777,177 780,195 783,191 786,180 789,176 793,162 796,169 799,144 802,164" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="264" x2="802" y2="264" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="268" fill="#f85149" font-size="13" font-weight="700">Bear $175</text><line x1="8" y1="130" x2="802" y2="130" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="134" fill="#e6edf3" font-size="13" font-weight="700">Base $300</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $400</text><circle cx="802" cy="164" r="4.5" fill="#e6edf3"/><text x="796" y="152" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $269</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>NXP Semiconductors grew revenue -2.7% last year to $12.3B at a 55% gross margin, and turned $2.4B of it into free cash flow. The stock is 19% below its 52-week high and its trend is tangled around its long averages. Analysts lean mildly positive (9 of 37 are holds), with median target +12% away. Quality and price agree for once: the business grades 50 of 100 and its price, against sector peers, grades 69.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The growth is funded by the business itself: $2.4B of free cash flow last year, positive in each of the last five.</li><li>On trailing earnings the stock is cheaper than its own peer group (21.1x against a 47.0x median), unusual for the fastest grower in the set.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:35%"></i></div><b>35</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:43%"></i></div><b>43</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:64%"></i></div><b>64</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>NXP Semiconductors N.V. provides semiconductor products in the United States, Germany, Japan, South Korea, Taiwan, Singapore, the Netherlands, Mainland China, Hong Kong, and internationally.</p>
+<p class="mut">Eindhoven, Netherlands · 32,169 employees · nxp.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="63" width="47" height="67" rx="3" fill="#58a6ff"/><text x="37" y="58" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="110" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.1B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="27" width="47" height="103" rx="3" fill="#58a6ff"/><text x="183" y="22" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="257" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="32" width="47" height="98" rx="3" fill="#58a6ff"/><text x="330" y="27" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="34" width="47" height="96" rx="3" fill="#58a6ff"/><text x="403" y="29" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ADI</td><td class='v'>34.3</td><td class='v'>67%</td><td class='v'>+38%</td><td class='v'>70</td><td class='v'>44</td></tr><tr><td>ALAB</td><td class='v'>80.2</td><td class='v'>76%</td><td class='v'>+115%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>AMD</td><td class='v'>98.1</td><td class='v'>50%</td><td class='v'>+34%</td><td class='v'>66</td><td class='v'>17</td></tr><tr><td>ARM</td><td class='v'>183.4</td><td class='v'>98%</td><td class='v'>+23%</td><td class='v'>58</td><td class='v'>9</td></tr><tr><td>AVGO</td><td class='v'>40.5</td><td class='v'>68%</td><td class='v'>+24%</td><td class='v'>64</td><td class='v'>30</td></tr><tr><td>CBRS</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>INTC</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-0%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>MCHP</td><td class='v'>47.0</td><td class='v'>58%</td><td class='v'>+7%</td><td class='v'>53</td><td class='v'>47</td></tr><tr><td>MPWR</td><td class='v'>73.8</td><td class='v'>55%</td><td class='v'>+26%</td><td class='v'>72</td><td class='v'>15</td></tr><tr><td>MRVL</td><td class='v'>96.8</td><td class='v'>51%</td><td class='v'>+42%</td><td class='v'>64</td><td class='v'>20</td></tr><tr><td>MU</td><td class='v'>9.8</td><td class='v'>81%</td><td class='v'>+256%</td><td class='v'>74</td><td class='v'>79</td></tr><tr><td>NVDA</td><td class='v'>17.6</td><td class='v'>71%</td><td class='v'>+65%</td><td class='v'>73</td><td class='v'>58</td></tr><tr class="hl"><td>NXPI</td><td class='v'>21.1</td><td class='v'>55%</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>69</td></tr><tr><td>ON</td><td class='v'>39.8</td><td class='v'>33%</td><td class='v'>-15%</td><td class='v'>56</td><td class='v'>61</td></tr><tr><td>QCOM</td><td class='v'>12.8</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>48</td><td class='v'>79</td></tr><tr><td>SWKS</td><td class='v'>71.7</td><td class='v'>41%</td><td class='v'>-3%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>TSM</td><td class='v'>n/a*</td><td class='v'>56%</td><td class='v'>+34%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr><td>TXN</td><td class='v'>36.5</td><td class='v'>57%</td><td class='v'>+13%</td><td class='v'>64</td><td class='v'>32</td></tr></table>
+<p class="mut">Peers are every Semiconductors name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$12.3B</div><div class="mut">-2.7% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">55%</div><div class="mut">Operating 25%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.4B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">20%</div><div class="mut">Debt is 5.04 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="NXPI-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>21.1</td><td class='mut'>Sector peer median 47.0</td></tr>
+<tr><td>Value Score</td><td class='v'>69 of 100</td><td class='mut'>Sector-relative price: P/E 21.1 · price/sales 4.9 · FCF yield 4.0%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 5.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-19%</td><td class="mut">Price vs 200-day average: 8%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 21.1x, against a peer median of 47.0x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$175</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-7.4%;width:17.4%;background:#f85149"></div><div class="rrpct" style="left:calc(-7.4% - 8px);transform:translateX(-100%);color:#f85149">-35%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$300</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:5.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(15.8% + 8px);color:#58a6ff">+12%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$400</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:24.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(34.5% + 8px);color:#3fb950">+49%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $269</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$175 (-35%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$300 (+12%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$400 (+49%)</td></tr>
+</table>
+<p class="mut">37 analysts: 7 strong buy · 20 buy · 9 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 74% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 01, 2027</b> (yfinance). Consensus expects about $4.37 of EPS on $3.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> tangled, the two long averages within 2% of each other for 56 sessions. RSI is 55; volume ran 1.1x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Growth has stalled.</b> Revenue grew -2.7% last year; at this price, the story needs growth the filing does not currently show.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>NXPI: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $268.60, against a base target of $300 (+12%), a bear target of $175 (-35%) and a bull target of $400.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

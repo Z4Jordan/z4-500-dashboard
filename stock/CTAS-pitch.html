@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTAS pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="CTAS.html">Overview</a> · <a href="CTAS-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>CTAS <span style="color:#8b949e;font-size:20px">Cintas</span></h1>
+<div><span class="big">$222.38</span> <span style="color:#3fb950">+1.8% today</span>
+<span class="mut">· Industrials · Specialty Business Services · Cincinnati, OH</span></div>
+<p>Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$224</b> (+1%) · Bear $181 (-19%) · Bull $250 (+12%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Z4 Score 54 of 100: the middle of this board</div><div class="vwhy">▸ Value Score 13 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>54 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>13 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 6 of 27 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,203 11,196 14,206 17,206 21,199 24,191 27,194 30,192 33,194 36,195 40,188 43,194 46,183 49,186 52,185 55,185 59,185 62,187 65,193 68,201 71,200 74,195 78,196 81,187 84,180 87,180 90,181 93,177 97,174 100,174 103,178 106,174 109,180 112,180 116,178 119,185 122,190 125,189 128,184 131,186 135,186 138,181 141,177 144,173 147,176 150,164 154,161 157,172 160,178 163,174 166,170 169,166 172,161 176,165 179,165 182,169 185,165 188,158 191,157 195,157 198,161 201,149 204,152 207,159 210,171 214,165 217,178 220,176 223,180 226,179 229,199 233,208 236,214 239,210 242,217 245,221 248,241 252,250 255,242 258,241 261,233 264,227 267,234 271,238 274,227 277,228 280,226 283,224 286,223 290,222 293,219 296,215 299,216 302,222 305,226 309,219 312,223 315,228 318,228 321,228 324,226 327,239 331,246 334,240 337,240 340,238 343,246 346,252 350,250 353,255 356,249 359,242 362,226 365,232 369,234 372,231 375,230 378,234 381,238 384,229 388,234 391,230 394,229 397,225 400,211 403,212 407,228 410,212 413,210 416,207 419,221 422,225 426,220 429,238 432,235 435,239 438,240 441,235 445,240 448,232 451,240 454,237 457,226 460,208 464,216 467,207 470,211 473,217 476,212 479,202 483,200 486,179 489,143 492,148 495,155 498,159 501,156 505,151 508,144 511,131 514,121 517,117 520,142 524,148 527,149 530,150 533,156 536,154 539,152 543,153 546,146 549,151 552,158 555,160 558,164 562,160 565,150 568,149 571,148 574,139 577,146 581,143 584,147 587,147 590,154 593,157 596,163 600,156 603,157 606,157 609,158 612,162 615,154 619,156 622,161 625,160 628,164 631,164 634,166 638,161 641,179 644,164 647,159 650,157 653,164 656,171 660,170 663,176 666,170 669,169 672,166 675,155 679,152 682,145 685,142 688,136 691,124 694,123 698,126 701,114 704,106 707,96 710,96 713,91 717,120 720,125 723,111 726,107 729,94 732,97 736,83 739,90 742,100 745,98 748,93 751,88 755,87 758,89 761,94 764,99 767,100 770,108 774,105 777,95 780,90 783,85 786,83 789,90 793,94 796,96 799,109 802,99" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="206" x2="802" y2="206" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="210" fill="#f85149" font-size="13" font-weight="700">Bear $181</text><line x1="8" y1="93" x2="802" y2="93" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="97" fill="#e6edf3" font-size="13" font-weight="700">Base $224</text><line x1="8" y1="27" x2="802" y2="27" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="31" fill="#3fb950" font-size="13" font-weight="700">Bull $250</text><circle cx="802" cy="99" r="4.5" fill="#e6edf3"/><text x="796" y="87" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $222</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Cintas grew revenue +8.9% last year to $11.3B at a 51% gross margin, and turned $1.9B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +15% versus its 200-day average. Analysts lean mildly positive (11 of 27 are holds), with median target +1% away. Our call rests on the numbers: the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 54 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 13 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:23%"></i></div><b>23</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:36%"></i></div><b>36</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:76%"></i></div><b>76</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments. The company offers rental and servicing of uniforms and other garments, including flame resistant clothing, mats, mops and shop towels, and other ancillary items.</p>
+<p class="mut">Cincinnati, OH, United States · 48,100 employees · cintas.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="65" width="47" height="65" rx="3" fill="#58a6ff"/><text x="37" y="60" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.1B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="58" width="47" height="72" rx="3" fill="#58a6ff"/><text x="110" y="53" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.9B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="49" width="47" height="81" rx="3" fill="#58a6ff"/><text x="183" y="44" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.8B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="257" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.6B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="330" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$10.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CPRT</td><td class='v'>18.3</td><td class='v'>n/a</td><td class='v'>+0%</td><td class='v'>48</td><td class='v'>63</td></tr><tr class="hl"><td>CTAS</td><td class='v'>43.9</td><td class='v'>51%</td><td class='v'>+9%</td><td class='v'>54</td><td class='v'>13</td></tr><tr><td>GPN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>46</td><td class='v'>51</td></tr></table>
+<p class="mut">Peers are every Specialty Business Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$11.3B</div><div class="mut">+8.9% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">51%</div><div class="mut">Operating 23%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.9B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">39%</div><div class="mut">Debt is 1.29 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="CTAS-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>43.9</td><td class='mut'>Sector peer median 43.9</td></tr>
+<tr><td>Value Score</td><td class='v'>13 of 100</td><td class='mut'>Sector-relative price: P/E 43.9 · price/sales 7.7 · FCF yield 2.3%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 1.3 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-3%</td><td class="mut">Price vs 200-day average: 15%</td></tr>
+</table>
+<p>At 43.9x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 43.9 · price/sales 7.7 · FCF yield 2.3%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$181</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:0.7%;width:9.3%;background:#f85149"></div><div class="rrpct" style="left:calc(0.7% - 8px);transform:translateX(-100%);color:#f85149">-19%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$224</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:0.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(10.5% + 8px);color:#58a6ff">+1%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$250</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(16.2% + 8px);color:#3fb950">+12%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $222</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$181 (-19%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$224 (+1%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$250 (+12%)</td></tr>
+</table>
+<p class="mut">27 analysts: 6 strong buy · 9 buy · 11 hold · 0 sell · 1 strong sell (Finnhub, monthly). Targets span 32% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: December 17, 2026</b> (yfinance). Consensus expects about $1.36 of EPS on $3.0B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 85 sessions old. RSI is 51; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>CTAS: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $222.38, against a base target of $224 (+1%), a bear target of $181 (-19%) and a bull target of $250.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

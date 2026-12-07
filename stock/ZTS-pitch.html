@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZTS pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ZTS.html">Overview</a> · <a href="ZTS-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ZTS <span style="color:#8b949e;font-size:20px">Zoetis</span></h1>
+<div><span class="big">$81.50</span> <span style="color:#3fb950">+3.7% today</span>
+<span class="mut">· Health Care · Drug Manufacturers - Specialty & Generic · Parsippany, NJ</span></div>
+<p>Zoetis Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$85</b> (+4%) · Bear $73 (-10%) · Bull $115 (+41%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Z4 Score 37 of 100: below the middle of this board</div><div class="vwhy">▸ Value Score 78 of 100 against its sector</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>37 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>78 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.5 of 5 · 1 of 22 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,68 11,74 14,76 17,85 21,77 24,78 27,74 30,65 33,57 36,60 40,58 43,61 46,55 49,55 52,48 55,45 59,46 62,44 65,47 68,46 71,33 74,33 78,47 81,43 84,41 87,49 90,51 93,47 97,49 100,51 103,55 106,47 109,50 112,51 116,52 119,48 122,60 125,61 128,48 131,48 135,58 138,41 141,41 144,38 147,39 150,36 154,34 157,45 160,41 163,46 166,32 169,39 172,33 176,45 179,34 182,32 185,29 188,24 191,32 195,44 198,44 201,58 204,62 207,58 210,65 214,68 217,85 220,84 223,74 226,61 229,77 233,83 236,84 239,86 242,83 245,80 248,80 252,93 255,81 258,74 261,78 264,75 267,74 271,80 274,68 277,67 280,75 283,67 286,63 290,64 293,71 296,58 299,55 302,72 305,75 309,80 312,77 315,73 318,78 321,89 324,85 327,88 331,94 334,94 337,99 340,192 343,210 346,234 350,233 353,243 356,238 359,243 362,230 365,225 369,222 372,220 375,216 378,220 381,223 384,227 388,230 391,230 394,235 397,230 400,223 403,223 407,225 410,212 413,216 416,215 419,222 422,221 426,223 429,231 432,226 435,237 438,233 441,228 445,229 448,236 451,247 454,252 457,250 460,241 464,239 467,235 470,240 473,240 476,238 479,239 483,244 486,242 489,233 492,234 495,233 498,237 501,241 505,240 508,237 511,231 514,228 517,227 520,234 524,229 527,230 530,234 533,240 536,229 539,247 543,239 546,237 549,244 552,235 555,243 558,246 562,242 565,232 568,238 571,227 574,230 577,229 581,228 584,238 587,229 590,230 593,229 596,233 600,233 603,235 606,244 609,245 612,246 615,246 619,243 622,244 625,246 628,246 631,252 634,252 638,246 641,251 644,257 647,254 650,252 653,256 656,258 660,261 663,259 666,252 669,252 672,252 675,246 679,239 682,236 685,241 688,237 691,225 694,221 698,220 701,218 704,220 707,211 710,214 713,215 717,225 720,227 723,223 726,217 729,204 732,205 736,180 739,208 742,219 745,207 748,207 751,206 755,205 758,201 761,199 764,203 767,194 770,213 774,220 777,217 780,211 783,206 786,207 789,211 793,220 796,224 799,222 802,210" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="244" x2="802" y2="244" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="248" fill="#f85149" font-size="13" font-weight="700">Bear $73</text><line x1="8" y1="197" x2="802" y2="197" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="201" fill="#e6edf3" font-size="13" font-weight="700">Base $85</text><line x1="8" y1="78" x2="802" y2="78" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="82" fill="#3fb950" font-size="13" font-weight="700">Bull $115</text><circle cx="802" cy="210" r="4.5" fill="#e6edf3"/><text x="796" y="198" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $82</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Zoetis grew revenue +2.3% last year to $9.5B, and turned $2.3B of it into free cash flow. The stock is 37% below its 52-week high and its trend has turned down (death cross, 483 sessions old). Analysts are lukewarm, with median target +4% away. Quality is not the question here; price is. The business grades 37 of 100 while the price, against its sector, grades 78: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The long-horizon grade is 37 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li><li>Against its own sector on earnings, sales and cash-flow yield, the price grades 78 of 100.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:1%"></i></div><b>1</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:11%"></i></div><b>11</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:31%"></i></div><b>31</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:70%"></i></div><b>70</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Zoetis Inc. engages in the discovery, development, manufacture, and commercialization of medicines, vaccines, diagnostic products and services, biodevices, genetic tests, and precision animal health solutions for the animal health industry in the United States and internationally. The company commercializes products primarily across companion animals comprising dogs, cats, and horses; and species, including livestock, such as cattle, swine, poultry, fish, and sheep.</p>
+<p class="mut">Parsippany, NJ, United States · 14,500 employees · zoetis.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="57" width="47" height="73" rx="3" fill="#58a6ff"/><text x="37" y="52" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.7B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="110" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.8B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="42" width="47" height="88" rx="3" fill="#58a6ff"/><text x="183" y="37" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.1B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="257" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.5B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="29" width="47" height="101" rx="3" fill="#58a6ff"/><text x="330" y="24" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.5B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 55 Health Care names on this board: 91% in golden trends, median 3-month return +8.6%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>HIMS</td><td class='v'>n/a</td><td class='v'>74%</td><td class='v'>+59%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>VTRS</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-3%</td><td class='v'>61</td><td class='v'>n/a</td></tr><tr class="hl"><td>ZTS</td><td class='v'>13.7</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>37</td><td class='v'>78</td></tr></table>
+<p class="mut">Peers are every Drug Manufacturers - Specialty & Generic name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$9.5B</div><div class="mut">+2.3% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.3B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">78%</div><div class="mut">Debt is 3.96 years of FCF</div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+5.4%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ZTS-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>13.7</td><td class='mut'>Sector peer median 13.7</td></tr>
+<tr><td>Value Score</td><td class='v'>78 of 100</td><td class='mut'>Sector-relative price: P/E 13.7 · price/sales 3.5 · FCF yield 6.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 4.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-37%</td><td class="mut">Price vs 200-day average: -7%</td></tr>
+</table>
+<p>At 13.7x trailing earnings against a peer median of 13.7x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$73</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:4.8%;width:5.2%;background:#f85149"></div><div class="rrpct" style="left:calc(4.8% - 8px);transform:translateX(-100%);color:#f85149">-10%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$85</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:2.1%;background:#58a6ff"></div><div class="rrpct" style="left:calc(12.1% + 8px);color:#58a6ff">+4%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$115</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:20.6%;background:#3fb950"></div><div class="rrpct" style="left:calc(30.6% + 8px);color:#3fb950">+41%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $82</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$73 (-10%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$85 (+4%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$115 (+41%)</td></tr>
+</table>
+<p class="mut">22 analysts: 1 strong buy · 8 buy · 13 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 47% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 11, 2027</b> (yfinance). Consensus expects about $1.18 of EPS on $2.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 483 sessions ago. RSI is 52; volume ran 1.2x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 37% from its high and 8% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ZTS: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $81.50, against a base target of $85 (+4%), a bear target of $73 (-10%) and a bull target of $115.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($73), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

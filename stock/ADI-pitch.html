@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADI pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ADI.html">Overview</a> · <a href="ADI-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>ADI <span style="color:#8b949e;font-size:20px">Analog Devices</span></h1>
+<div><span class="big">$350.09</span> <span style="color:#f85149">-4.3% today</span>
+<span class="mut">· Information Technology · Semiconductors · Wilmington, MA</span></div>
+<p>Analog Devices, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$438</b> (+25%) · Bear $323 (-8%) · Bull $575 (+64%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Revenue +38% last year at 67% gross margins</div><div class="vwhy">▸ Free cash flow $5.5B, positive 5 of 5 years</div><div class="vwhy">▸ 12 of 38 analysts say Strong Buy</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>70 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>44 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.2 of 5 · 12 of 38 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,259 11,256 14,257 17,260 21,255 24,254 27,257 30,256 33,258 36,264 40,261 43,261 46,260 49,259 52,258 55,259 59,260 62,261 65,263 68,261 71,259 74,247 78,247 81,242 84,240 87,246 90,244 93,243 97,239 100,241 103,244 106,237 109,234 112,237 116,238 119,238 122,227 125,226 128,233 131,228 135,232 138,225 141,224 144,225 147,223 150,221 154,212 157,217 160,212 163,212 166,205 169,206 172,198 176,198 179,197 182,194 185,199 188,198 191,200 195,210 198,208 201,217 204,228 207,225 210,226 214,225 217,235 220,236 223,232 226,230 229,234 233,232 236,233 239,231 242,223 245,223 248,230 252,234 255,238 258,226 261,224 264,226 267,219 271,219 274,204 277,200 280,201 283,201 286,202 290,203 293,198 296,185 299,177 302,182 305,177 309,159 312,163 315,168 318,175 321,171 324,160 327,164 331,165 334,159 337,150 340,156 343,149 346,144 350,147 353,137 356,141 359,149 362,148 365,151 369,164 372,175 375,165 378,147 381,149 384,147 388,151 391,160 394,143 397,132 400,139 403,160 407,158 410,158 413,167 416,152 419,147 422,140 426,149 429,150 432,134 435,126 438,156 441,151 445,147 448,172 451,168 454,164 457,170 460,179 464,170 467,178 470,173 473,166 476,165 479,172 483,167 486,168 489,177 492,181 495,183 498,175 501,172 505,177 508,183 511,183 514,188 517,198 520,187 524,187 527,191 530,177 533,179 536,179 539,169 543,174 546,173 549,174 552,176 555,170 558,169 562,180 565,182 568,185 571,182 574,184 577,182 581,183 584,181 587,191 590,191 593,196 596,195 600,195 603,190 606,189 609,188 612,191 615,177 619,191 622,191 625,190 628,190 631,179 634,174 638,168 641,172 644,174 647,165 650,164 653,162 656,163 660,157 663,147 666,145 669,144 672,153 675,156 679,156 682,156 685,149 688,158 691,157 694,164 698,165 701,163 704,156 707,172 710,167 713,154 717,141 720,138 723,134 726,147 729,150 732,145 736,156 739,191 742,189 745,165 748,166 751,153 755,153 758,162 761,174 764,173 767,175 770,178 774,203 777,177 780,229 783,213 786,203 789,199 793,185 796,198 799,187 802,200" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="221" x2="802" y2="221" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="225" fill="#f85149" font-size="13" font-weight="700">Bear $323</text><line x1="8" y1="131" x2="802" y2="131" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="135" fill="#e6edf3" font-size="13" font-weight="700">Base $438</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $575</text><circle cx="802" cy="200" r="4.5" fill="#e6edf3"/><text x="796" y="188" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $350</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Analog Devices grew revenue +37.7% last year to $15.2B at a 67% gross margin, and turned $5.5B of it into free cash flow. The stock is 21% below its 52-week high and its trend is intact, -7% versus its 200-day average. Analysts remain firmly behind it: 12 of 38 strong buys, median target +25% away. On quality against price, the balance favors owning it here, sized as a long-horizon position rather than a trade.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>Growth and profitability together: revenue rose +38% to $15.2B at a 67% gross margin, the combination the Business pillar rewards most.</li><li>The growth is funded by the business itself: $5.5B of free cash flow last year, positive in each of the last five.</li><li>The street is aligned with the call: 12 of 38 analysts rate it Strong Buy and the median target is +25% away.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:92%"></i></div><b>92</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:79%"></i></div><b>79</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:69%"></i></div><b>69</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Analog Devices, Inc. design, manufacture, tests, and markets portfolio of solutions, including integrated circuits (ICs); software and subsystems; analog and mixed signal; and digital technologies products in the United States, rest of North and South America, Europe, Japan, China, and rest of Asia.</p>
+<p class="mut">Wilmington, MA, United States · 24,800 employees · analog.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="80" width="47" height="50" rx="3" fill="#58a6ff"/><text x="37" y="75" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.3B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="110" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.0B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="46" width="47" height="84" rx="3" fill="#58a6ff"/><text x="183" y="41" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="66" width="47" height="64" rx="3" fill="#58a6ff"/><text x="257" y="61" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="55" width="47" height="75" rx="3" fill="#58a6ff"/><text x="330" y="50" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.0B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$15.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>ADI</td><td class='v'>34.3</td><td class='v'>67%</td><td class='v'>+38%</td><td class='v'>70</td><td class='v'>44</td></tr><tr><td>ALAB</td><td class='v'>80.2</td><td class='v'>76%</td><td class='v'>+115%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>AMD</td><td class='v'>98.1</td><td class='v'>50%</td><td class='v'>+34%</td><td class='v'>66</td><td class='v'>17</td></tr><tr><td>ARM</td><td class='v'>183.4</td><td class='v'>98%</td><td class='v'>+23%</td><td class='v'>58</td><td class='v'>9</td></tr><tr><td>AVGO</td><td class='v'>40.5</td><td class='v'>68%</td><td class='v'>+24%</td><td class='v'>64</td><td class='v'>30</td></tr><tr><td>CBRS</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>INTC</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-0%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>MCHP</td><td class='v'>47.0</td><td class='v'>58%</td><td class='v'>+7%</td><td class='v'>53</td><td class='v'>47</td></tr><tr><td>MPWR</td><td class='v'>73.8</td><td class='v'>55%</td><td class='v'>+26%</td><td class='v'>72</td><td class='v'>15</td></tr><tr><td>MRVL</td><td class='v'>96.8</td><td class='v'>51%</td><td class='v'>+42%</td><td class='v'>64</td><td class='v'>20</td></tr><tr><td>MU</td><td class='v'>9.8</td><td class='v'>81%</td><td class='v'>+256%</td><td class='v'>74</td><td class='v'>79</td></tr><tr><td>NVDA</td><td class='v'>17.6</td><td class='v'>71%</td><td class='v'>+65%</td><td class='v'>73</td><td class='v'>58</td></tr><tr><td>NXPI</td><td class='v'>21.1</td><td class='v'>55%</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>69</td></tr><tr><td>ON</td><td class='v'>39.8</td><td class='v'>33%</td><td class='v'>-15%</td><td class='v'>56</td><td class='v'>61</td></tr><tr><td>QCOM</td><td class='v'>12.8</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>48</td><td class='v'>79</td></tr><tr><td>SWKS</td><td class='v'>71.7</td><td class='v'>41%</td><td class='v'>-3%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>TSM</td><td class='v'>n/a*</td><td class='v'>56%</td><td class='v'>+34%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr><td>TXN</td><td class='v'>36.5</td><td class='v'>57%</td><td class='v'>+13%</td><td class='v'>64</td><td class='v'>32</td></tr></table>
+<p class="mut">Peers are every Semiconductors name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$15.2B</div><div class="mut">+37.7% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">67%</div><div class="mut">Operating 39%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$5.5B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">15%</div><div class="mut">Debt is 2.03 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="ADI-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>34.3</td><td class='mut'>Sector peer median 47.0</td></tr>
+<tr><td>Value Score</td><td class='v'>44 of 100</td><td class='mut'>Sector-relative price: P/E 34.3 · price/sales 11.2 · FCF yield 3.2%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 2.0 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-21%</td><td class="mut">Price vs 200-day average: -7%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 34.3x, against a peer median of 47.0x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$323</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:6.1%;width:3.9%;background:#f85149"></div><div class="rrpct" style="left:calc(6.1% - 8px);transform:translateX(-100%);color:#f85149">-8%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$438</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:12.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(22.5% + 8px);color:#58a6ff">+25%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$575</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:32.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(42.1% + 8px);color:#3fb950">+64%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $350</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$323 (-8%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$438 (+25%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$575 (+64%)</td></tr>
+</table>
+<p class="mut">38 analysts: 12 strong buy · 23 buy · 3 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 57% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 17, 2027</b> (yfinance). Consensus expects about $3.82 of EPS on $4.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 360 sessions old. RSI is 44; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 21% from its high and 3% in three months.</li><li><b>Violence of movement.</b> Volatility is 92% annualized (92th percentile of this board), beta 1.9: position size matters more than usual.</li><li><b>Still priced for greatness on sales.</b> At 11.2x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>ADI: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $350.09, against a base target of $438 (+25%), a bear target of $323 (-8%) and a bull target of $575.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRVL pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="MRVL.html">Overview</a> · <a href="MRVL-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>MRVL <span style="color:#8b949e;font-size:20px">Marvell Technology</span></h1>
+<div><span class="big">$151.91</span> <span style="color:#f85149">-5.9% today</span>
+<span class="mut">· Information Technology · Semiconductors · Wilmington, DE</span></div>
+<p>Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$285</b> (+88%) · Bear $170 (+12%) · Bull $450 (+196%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Profitable in only 1 of the last 5 years</div><div class="vwhy">▸ Down 52% from its high and in a downtrend</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>64 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>20 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 11 of 50 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,254 11,253 14,258 17,260 21,258 24,260 27,263 30,263 33,263 36,265 40,263 43,263 46,263 49,261 52,262 55,262 59,262 62,261 65,263 68,260 71,259 74,260 78,263 81,264 84,264 87,264 90,264 93,265 97,266 100,266 103,266 106,264 109,264 112,266 116,265 119,264 122,263 125,265 128,267 131,267 135,269 138,270 141,270 144,266 147,264 150,265 154,265 157,267 160,267 163,267 166,266 169,266 172,266 176,267 179,267 182,265 185,266 188,265 191,265 195,268 198,267 201,269 204,260 207,257 210,257 214,259 217,261 220,261 223,258 226,259 229,261 233,260 236,261 239,259 242,258 245,254 248,254 252,256 255,261 258,253 261,248 264,248 267,246 271,246 274,243 277,239 280,234 283,232 286,230 290,230 293,230 296,226 299,221 302,218 305,215 309,209 312,210 315,214 318,217 321,215 324,209 327,209 331,210 334,207 337,205 340,213 343,206 346,206 350,210 353,201 356,198 359,202 362,207 365,202 369,195 372,192 375,189 378,181 381,187 384,183 388,183 391,173 394,126 397,119 400,109 403,144 407,127 410,142 413,151 416,133 419,133 422,114 426,134 429,127 432,113 435,115 438,134 441,135 445,132 448,142 451,135 454,121 457,138 460,156 464,153 467,166 470,165 473,157 476,162 479,174 483,171 486,182 489,194 492,194 495,189 498,181 501,179 505,180 508,190 511,193 514,203 517,210 520,197 524,194 527,190 530,174 533,179 536,179 539,174 543,180 546,178 549,175 552,171 555,171 558,163 562,175 565,161 568,152 571,162 574,167 577,159 581,156 584,159 587,175 590,178 593,179 596,182 600,180 603,170 606,169 609,163 612,168 615,162 619,174 622,172 625,166 628,159 631,157 634,148 638,145 641,146 644,147 647,145 650,152 653,144 656,143 660,141 663,138 666,139 669,128 672,130 675,137 679,136 682,142 685,140 688,156 691,159 694,168 698,161 701,159 704,156 707,170 710,167 713,164 717,157 720,152 723,174 726,188 729,205 732,205 736,213 739,230 742,225 745,216 748,216 751,207 755,210 758,215 761,222 764,220 767,222 770,227 774,238 777,223 780,232 783,232 786,226 789,223 793,217 796,217 799,212 802,218" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="206" x2="802" y2="206" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="210" fill="#f85149" font-size="13" font-weight="700">Bear $170</text><line x1="8" y1="130" x2="802" y2="130" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="134" fill="#e6edf3" font-size="13" font-weight="700">Base $285</text><line x1="8" y1="20" x2="802" y2="20" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="24" fill="#3fb950" font-size="13" font-weight="700">Bull $450</text><circle cx="802" cy="218" r="4.5" fill="#e6edf3"/><text x="796" y="206" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $152</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Marvell Technology grew revenue +42.1% last year to $8.2B at a 51% gross margin, and turned $1.4B of it into free cash flow. The stock is 52% below its 52-week high and its trend is intact, -21% versus its 200-day average. Analysts remain firmly behind it: 11 of 50 strong buys, median target +88% away. Our call rests on the numbers: the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>This is not one bad quarter: net income was positive in only 1 of the last five years, so the earnings record itself is unreliable.</li><li>The price action agrees with the filing: 52% below the 52-week high with the trend turned down.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:87%"></i></div><b>87</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:66%"></i></div><b>66</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:63%"></i></div><b>63</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:52%"></i></div><b>52</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality.</p>
+<p class="mut">Wilmington, DE, United States · 7,480 employees · marvell.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="92" width="47" height="38" rx="3" fill="#58a6ff"/><text x="37" y="87" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.0B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="74" width="47" height="56" rx="3" fill="#58a6ff"/><text x="110" y="69" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="55" width="47" height="75" rx="3" fill="#58a6ff"/><text x="183" y="50" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.9B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="60" width="47" height="70" rx="3" fill="#58a6ff"/><text x="257" y="55" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.5B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="57" width="47" height="73" rx="3" fill="#58a6ff"/><text x="330" y="52" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.8B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ADI</td><td class='v'>34.3</td><td class='v'>67%</td><td class='v'>+38%</td><td class='v'>70</td><td class='v'>44</td></tr><tr><td>ALAB</td><td class='v'>80.2</td><td class='v'>76%</td><td class='v'>+115%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>AMD</td><td class='v'>98.1</td><td class='v'>50%</td><td class='v'>+34%</td><td class='v'>66</td><td class='v'>17</td></tr><tr><td>ARM</td><td class='v'>183.4</td><td class='v'>98%</td><td class='v'>+23%</td><td class='v'>58</td><td class='v'>9</td></tr><tr><td>AVGO</td><td class='v'>40.5</td><td class='v'>68%</td><td class='v'>+24%</td><td class='v'>64</td><td class='v'>30</td></tr><tr><td>CBRS</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>INTC</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-0%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>MCHP</td><td class='v'>47.0</td><td class='v'>58%</td><td class='v'>+7%</td><td class='v'>53</td><td class='v'>47</td></tr><tr><td>MPWR</td><td class='v'>73.8</td><td class='v'>55%</td><td class='v'>+26%</td><td class='v'>72</td><td class='v'>15</td></tr><tr class="hl"><td>MRVL</td><td class='v'>96.8</td><td class='v'>51%</td><td class='v'>+42%</td><td class='v'>64</td><td class='v'>20</td></tr><tr><td>MU</td><td class='v'>9.8</td><td class='v'>81%</td><td class='v'>+256%</td><td class='v'>74</td><td class='v'>79</td></tr><tr><td>NVDA</td><td class='v'>17.6</td><td class='v'>71%</td><td class='v'>+65%</td><td class='v'>73</td><td class='v'>58</td></tr><tr><td>NXPI</td><td class='v'>21.1</td><td class='v'>55%</td><td class='v'>-3%</td><td class='v'>50</td><td class='v'>69</td></tr><tr><td>ON</td><td class='v'>39.8</td><td class='v'>33%</td><td class='v'>-15%</td><td class='v'>56</td><td class='v'>61</td></tr><tr><td>QCOM</td><td class='v'>12.8</td><td class='v'>n/a</td><td class='v'>-3%</td><td class='v'>48</td><td class='v'>79</td></tr><tr><td>SWKS</td><td class='v'>71.7</td><td class='v'>41%</td><td class='v'>-3%</td><td class='v'>40</td><td class='v'>n/a</td></tr><tr><td>TSM</td><td class='v'>n/a*</td><td class='v'>56%</td><td class='v'>+34%</td><td class='v'>77</td><td class='v'>n/a</td></tr><tr><td>TXN</td><td class='v'>36.5</td><td class='v'>57%</td><td class='v'>+13%</td><td class='v'>64</td><td class='v'>32</td></tr></table>
+<p class="mut">Peers are every Semiconductors name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$8.2B</div><div class="mut">+42.1% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">51%</div><div class="mut">Operating 16%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.4B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">19%</div><div class="mut">Debt is 3.20 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="MRVL-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>96.8</td><td class='mut'>Sector peer median 47.0</td></tr>
+<tr><td>Value Score</td><td class='v'>20 of 100</td><td class='mut'>Sector-relative price: P/E 96.8 · price/sales 13.0 · FCF yield 1.2%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 3.2 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-52%</td><td class="mut">Price vs 200-day average: -21%</td></tr>
+</table>
+<p>At 96.8x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 96.8 · price/sales 13.0 · FCF yield 1.2%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$170</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.0%;background:#f85149"></div><div class="rrpct" style="left:calc(16.0% + 8px);color:#f85149">+12%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$285</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:43.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(53.8% + 8px);color:#58a6ff">+88%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$450</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:98.1%;background:#3fb950"></div><div class="rrpct" style="left:calc(108.1% + 8px);color:#3fb950">+196%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $152</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$170 (+12%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$285 (+88%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$450 (+196%)</td></tr>
+</table>
+<p class="mut">50 analysts: 11 strong buy · 33 buy · 6 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 98% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: March 04, 2027</b> (yfinance). Consensus expects about $1.10 of EPS on $3.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 279 sessions old. RSI is 45; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 52% from its high and 32% in three months.</li><li><b>Violence of movement.</b> Volatility is 127% annualized (98th percentile of this board), beta 3.5: position size matters more than usual.</li><li><b>Still priced for greatness on sales.</b> At 13.0x revenue, a merely good year can compress the multiple further.</li><li><b>Disagreement.</b> Analyst targets span $170 to $450: the future here is genuinely contested, not settled.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +88% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>MRVL: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $151.91, against a base target of $285 (+88%), a bear target of $170 (+12%) and a bull target of $450.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NI pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="NI.html">Overview</a> · <a href="NI-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>NI <span style="color:#8b949e;font-size:20px">NiSource</span></h1>
+<div><span class="big">$44.69</span> <span style="color:#f85149">-0.3% today</span>
+<span class="mut">· Utilities · Utilities - Regulated Gas · Merrillville, IN</span></div>
+<p>NiSource Inc., an energy holding company, operates as a regulated natural gas and electric utility company in the United States.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$49</b> (+10%) · Bear $43 (-4%) · Bull $53 (+19%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Business pillar 23 of 100, the model's lowest tier</div><div class="vwhy">▸ Z4 Score 41 of 100: below the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>41 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 8 of 26 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,217 11,215 14,225 17,224 21,225 24,220 27,224 30,218 33,224 36,226 40,223 43,231 46,223 49,221 52,217 55,219 59,216 62,215 65,219 68,213 71,222 74,217 78,222 81,222 84,215 87,209 90,209 93,196 97,192 100,187 103,194 106,189 109,193 112,194 116,187 119,180 122,181 125,176 128,181 131,185 135,182 138,181 141,182 144,179 147,174 150,170 154,171 157,163 160,146 163,140 166,161 169,154 172,145 176,148 179,145 182,143 185,140 188,131 191,135 195,140 198,128 201,135 204,144 207,136 210,142 214,147 217,141 220,130 223,129 226,132 229,142 233,141 236,166 239,159 242,156 245,156 248,159 252,151 255,143 258,141 261,137 264,129 267,134 271,126 274,120 277,114 280,120 283,133 286,133 290,130 293,125 296,116 299,124 302,137 305,138 309,117 312,121 315,118 318,113 321,118 324,112 327,115 331,115 334,114 337,124 340,131 343,136 346,131 350,129 353,131 356,125 359,142 362,138 365,125 369,131 372,121 375,119 378,120 381,124 384,135 388,143 391,160 394,149 397,154 400,149 403,137 407,149 410,142 413,137 416,137 419,128 422,124 426,121 429,135 432,128 435,122 438,128 441,122 445,119 448,100 451,114 454,123 457,133 460,119 464,131 467,124 470,134 473,137 476,133 479,131 483,137 486,151 489,143 492,147 495,156 498,156 501,138 505,135 508,136 511,150 514,151 517,165 520,161 524,166 527,164 530,164 533,189 536,182 539,194 543,206 546,203 549,203 552,202 555,195 558,197 562,201 565,208 568,208 571,224 574,220 577,223 581,216 584,218 587,224 590,219 593,218 596,216 600,208 603,212 606,204 609,208 612,212 615,212 619,217 622,224 625,223 628,219 631,224 634,225 638,235 641,244 644,246 647,242 650,247 653,243 656,248 660,241 663,242 666,240 669,223 672,225 675,225 679,222 682,215 685,211 688,214 691,214 694,192 698,203 701,191 704,188 707,177 710,183 713,181 717,178 720,174 723,161 726,159 729,155 732,158 736,148 739,161 742,166 745,152 748,148 751,144 755,140 758,137 761,146 764,162 767,154 770,159 774,164 777,153 780,151 783,151 786,150 789,152 793,153 796,151 799,155 802,157" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="183" x2="802" y2="183" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="187" fill="#f85149" font-size="13" font-weight="700">Bear $43</text><line x1="8" y1="91" x2="802" y2="91" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="95" fill="#e6edf3" font-size="13" font-weight="700">Base $49</text><line x1="8" y1="30" x2="802" y2="30" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="34" fill="#3fb950" font-size="13" font-weight="700">Bull $53</text><circle cx="802" cy="157" r="4.5" fill="#e6edf3"/><text x="796" y="145" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $45</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>NiSource grew revenue +23.5% last year to $6.5B, though free cash flow was negative in the latest year. The stock is 8% below its 52-week high and its trend has turned down (death cross, 67 sessions old). Analysts remain firmly behind it: 8 of 26 strong buys, median target +10% away. Our call rests on the numbers: the long-horizon grade is 41 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The Business pillar (margins, cash consistency, balance sheet) grades 23 of 100, which at 40% of the Z4 Score is what pulls the whole grade to 41.</li><li>The long-horizon grade is 41 of 100, below the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:59%"></i></div><b>59</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:44%"></i></div><b>44</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:23%"></i></div><b>23</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>NiSource Inc., an energy holding company, operates as a regulated natural gas and electric utility company in the United States. It operates in two segments, Columbia Operations and NIPSCO Operations.</p>
+<p class="mut">Merrillville, IN, United States · 7,668 employees · nisource.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="59" width="47" height="71" rx="3" fill="#58a6ff"/><text x="37" y="54" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.5B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="55" width="47" height="75" rx="3" fill="#58a6ff"/><text x="110" y="50" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.7B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="39" width="47" height="91" rx="3" fill="#58a6ff"/><text x="183" y="34" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.7B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="257" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="46" width="47" height="84" rx="3" fill="#58a6ff"/><text x="330" y="41" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.5B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 30 Utilities names on this board: 23% in golden trends, median 3-month return +5.2%, median RSI 59.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ATO</td><td class='v'>20.3</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>31</td><td class='v'>n/a</td></tr><tr class="hl"><td>NI</td><td class='v'>22.9</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>41</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Utilities - Regulated Gas name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$6.5B</div><div class="mut">+23.5% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-420M</div><div class="mut">Positive 0 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">10%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.47%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="NI-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>22.9</td><td class='mut'>Sector peer median 22.9</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-8%</td><td class="mut">Price vs 200-day average: 1%</td></tr>
+</table>
+<p>At 22.9x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$43</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:8.1%;width:1.9%;background:#f85149"></div><div class="rrpct" style="left:calc(8.1% - 8px);transform:translateX(-100%);color:#f85149">-4%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$49</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:4.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(14.8% + 8px);color:#58a6ff">+10%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$53</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.3%;background:#3fb950"></div><div class="rrpct" style="left:calc(19.3% + 8px);color:#3fb950">+19%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $45</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$43 (-4%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$49 (+10%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$53 (+19%)</td></tr>
+</table>
+<p class="mut">26 analysts: 8 strong buy · 13 buy · 5 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 21% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 10, 2027</b> (yfinance). Consensus expects about $0.58 of EPS on $1.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 67 sessions ago. RSI is 53; volume ran 1.0x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>NI: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $44.69, against a base target of $49 (+10%), a bear target of $43 (-4%) and a bull target of $53.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

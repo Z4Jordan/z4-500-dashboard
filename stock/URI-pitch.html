@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>URI pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="URI.html">Overview</a> · <a href="URI-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>URI <span style="color:#8b949e;font-size:20px">United Rentals</span></h1>
+<div><span class="big">$1,137.73</span> <span style="color:#f85149">-2.7% today</span>
+<span class="mut">· Industrials · Rental & Leasing Services · Stamford, CT</span></div>
+<p>United Rentals, Inc., through its subsidiaries, operates as an equipment rental company in the United States, Canada, Europe, Australia, and New Zealand.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$1,325</b> (+16%) · Bear $950 (-17%) · Bull $1,652 (+45%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Trend intact, +14% versus its 200-day average</div><div class="vwhy">▸ Z4 Score 67 of 100: above the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>67 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 6 of 27 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,240 11,243 14,246 17,245 21,239 24,234 27,238 30,240 33,238 36,244 40,242 43,239 46,238 49,238 52,236 55,235 59,237 62,238 65,240 68,231 71,220 74,219 78,222 81,212 84,207 87,205 90,207 93,213 97,210 100,212 103,214 106,207 109,203 112,212 116,214 119,215 122,216 125,246 128,247 131,248 135,244 138,230 141,230 144,217 147,223 150,223 154,223 157,224 160,224 163,226 166,222 169,219 172,214 176,221 179,217 182,228 185,227 188,232 191,237 195,233 198,229 201,231 204,239 207,237 210,248 214,247 217,259 220,258 223,256 226,256 229,261 233,262 236,265 239,259 242,255 245,255 248,257 252,259 255,264 258,260 261,259 264,259 267,258 271,259 274,252 277,250 280,249 283,247 286,249 290,251 293,248 296,243 299,239 302,240 305,241 309,194 312,197 315,201 318,200 321,203 324,201 327,204 331,210 334,208 337,200 340,205 343,207 346,207 350,202 353,207 356,197 359,200 362,205 365,209 369,207 372,208 375,206 378,200 381,193 384,193 388,192 391,191 394,192 397,176 400,169 403,173 407,169 410,166 413,176 416,173 419,171 422,169 426,173 429,178 432,171 435,167 438,174 441,169 445,155 448,159 451,159 454,157 457,162 460,165 464,165 467,176 470,172 473,168 476,166 479,169 483,174 486,178 489,172 492,179 495,187 498,187 501,181 505,155 508,154 511,158 514,167 517,176 520,173 524,170 527,161 530,152 533,149 536,149 539,149 543,155 546,154 549,157 552,159 555,151 558,148 562,160 565,160 568,166 571,165 574,169 577,176 581,175 584,180 587,182 590,180 593,193 596,195 600,192 603,187 606,186 609,183 612,193 615,193 619,192 622,193 625,188 628,189 631,186 634,182 638,179 641,182 644,184 647,178 650,179 653,186 656,190 660,181 663,169 666,171 669,169 672,180 675,177 679,176 682,175 685,175 688,181 691,178 694,182 698,184 701,179 704,172 707,162 710,165 713,159 717,149 720,145 723,139 726,146 729,145 732,145 736,158 739,179 742,176 745,157 748,163 751,151 755,154 758,158 761,165 764,168 767,167 770,174 774,196 777,179 780,182 783,186 786,179 789,169 793,158 796,157 799,146 802,154" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="202" x2="802" y2="202" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="206" fill="#f85149" font-size="13" font-weight="700">Bear $950</text><line x1="8" y1="106" x2="802" y2="106" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="110" fill="#e6edf3" font-size="13" font-weight="700">Base $1,325</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $1,652</text><circle cx="802" cy="154" r="4.5" fill="#e6edf3"/><text x="796" y="142" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $1,138</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>United Rentals grew revenue +3.0% last year to $3.7B at a 166% gross margin. The stock sits close to its 52-week high and its trend is intact, +14% versus its 200-day average. Analysts lean mildly positive (6 of 27 are holds), with median target +16% away. On quality against price, the balance favors owning it here, sized as a long-horizon position rather than a trade.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The chart is not fighting the call: the trend is golden and the price holds +14% over its 200-day average.</li><li>The long-horizon grade is 67 of 100, above the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:68%"></i></div><b>68</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:65%"></i></div><b>65</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:77%"></i></div><b>77</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>United Rentals, Inc., through its subsidiaries, operates as an equipment rental company in the United States, Canada, Europe, Australia, and New Zealand. It operates through two segments, General Rentals and Specialty.</p>
+<p class="mut">Stamford, CT, United States · 28,600 employees · unitedrentals.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="74" width="47" height="56" rx="3" fill="#58a6ff"/><text x="37" y="69" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.0B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="67" width="47" height="63" rx="3" fill="#58a6ff"/><text x="110" y="62" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="60" width="47" height="70" rx="3" fill="#58a6ff"/><text x="183" y="55" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.5B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="257" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="29" width="47" height="101" rx="3" fill="#58a6ff"/><text x="330" y="24" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.6B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>URI</td><td class='v'>25.7</td><td class='v'>166%</td><td class='v'>+3%</td><td class='v'>67</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Rental & Leasing Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$3.7B</div><div class="mut">+3.0% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">166%</div><div class="mut">Operating 108%</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">28%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.66%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="URI-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>25.7</td><td class='mut'>Sector peer median 25.7</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-5%</td><td class="mut">Price vs 200-day average: 14%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 25.7x, against a peer median of 25.7x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$950</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:1.7%;width:8.3%;background:#f85149"></div><div class="rrpct" style="left:calc(1.7% - 8px);transform:translateX(-100%);color:#f85149">-17%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$1,325</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.2%;background:#58a6ff"></div><div class="rrpct" style="left:calc(18.2% + 8px);color:#58a6ff">+16%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$1,652</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:22.6%;background:#3fb950"></div><div class="rrpct" style="left:calc(32.6% + 8px);color:#3fb950">+45%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $1,138</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$950 (-17%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$1,325 (+16%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$1,652 (+45%)</td></tr>
+</table>
+<p class="mut">27 analysts: 6 strong buy · 14 buy · 6 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 54% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 27, 2027</b> (yfinance). Consensus expects about $14.37 of EPS on $4.8B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 128 sessions old. RSI is 56; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Still priced for greatness on sales.</b> At 82.6x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>URI: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $1,137.73, against a base target of $1,325 (+16%), a bear target of $950 (-17%) and a bull target of $1,652.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

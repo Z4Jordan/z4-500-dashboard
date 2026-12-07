@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="C.html">Overview</a> · <a href="C-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>C <span style="color:#8b949e;font-size:20px">Citigroup</span></h1>
+<div><span class="big">$116.59</span> <span style="color:#f85149">-0.9% today</span>
+<span class="mut">· Financials · Banks - Diversified · New York, NY</span></div>
+<p>Citigroup Inc., a diversified financial service holding company, provides various financial products and services to consumers, corporations, governments, and institutions.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$150</b> (+29%) · Bear $127 (+9%) · Bull $170 (+46%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ 7 of 30 analysts say Strong Buy</div><div class="vwhy">▸ Z4 Score 52 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>52 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>67 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.1 of 5 · 7 of 30 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,251 11,248 14,248 17,246 21,240 24,238 27,238 30,234 33,239 36,239 40,234 43,227 46,216 49,212 52,204 55,208 59,216 62,219 65,221 68,214 71,198 74,201 78,205 81,207 84,205 87,217 90,222 93,236 97,218 100,216 103,234 106,231 109,224 112,232 116,227 119,227 122,229 125,226 128,224 131,220 135,215 138,216 141,222 144,198 147,194 150,200 154,216 157,238 160,239 163,229 166,220 169,223 172,221 176,239 179,243 182,227 185,221 188,241 191,237 195,239 198,237 201,246 204,254 207,254 210,245 214,245 217,257 220,257 223,251 226,250 229,247 233,242 236,244 239,236 242,229 245,226 248,234 252,251 255,251 258,230 261,224 264,224 267,217 271,217 274,195 277,190 280,192 283,186 286,174 290,167 293,175 296,165 299,162 302,167 305,174 309,178 312,180 315,176 318,178 321,181 324,180 327,182 331,186 334,178 337,179 340,174 343,186 346,185 350,183 353,191 356,189 359,194 362,197 365,206 369,189 372,187 375,188 378,182 381,187 384,189 388,185 391,174 394,166 397,171 400,153 403,162 407,159 410,154 413,159 416,143 419,137 422,132 426,126 429,123 432,126 435,116 438,119 441,124 445,119 448,130 451,128 454,136 457,136 460,136 464,123 467,133 470,145 473,138 476,133 479,134 483,159 486,154 489,165 492,173 495,175 498,161 501,163 505,164 508,163 511,160 514,162 517,181 520,163 524,162 527,156 530,145 533,142 536,155 539,151 543,150 546,148 549,142 552,138 555,136 558,139 562,142 565,158 568,170 571,163 574,163 577,157 581,156 584,159 587,158 590,163 593,160 596,153 600,140 603,142 606,145 609,141 612,139 615,138 619,147 622,147 625,158 628,159 631,162 634,151 638,160 641,162 644,161 647,154 650,164 653,166 656,170 660,179 663,174 666,174 669,174 672,178 675,175 679,170 682,162 685,188 688,195 691,192 694,189 698,197 701,195 704,190 707,195 710,201 713,200 717,194 720,189 723,183 726,194 729,190 732,192 736,184 739,206 742,204 745,194 748,193 751,186 755,187 758,187 761,196 764,201 767,210 770,218 774,234 777,221 780,223 783,224 786,216 789,211 793,204 796,204 799,209 802,213" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="177" x2="802" y2="177" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="181" fill="#f85149" font-size="13" font-weight="700">Bear $127</text><line x1="8" y1="96" x2="802" y2="96" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="100" fill="#e6edf3" font-size="13" font-weight="700">Base $150</text><line x1="8" y1="26" x2="802" y2="26" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="30" fill="#3fb950" font-size="13" font-weight="700">Bull $170</text><circle cx="802" cy="213" r="4.5" fill="#e6edf3"/><text x="796" y="201" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $117</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Citigroup grew revenue +5.6% last year to $85.2B, though free cash flow was negative in the latest year. The stock is 19% below its 52-week high and its trend has turned down (death cross, 9 sessions old). Analysts remain firmly behind it: 7 of 30 strong buys, median target +29% away. Quality and price agree for once: the business grades 52 of 100 and its price, against sector peers, grades 67.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The street is aligned with the call: 7 of 30 analysts rate it Strong Buy and the median target is +29% away.</li><li>The long-horizon grade is 52 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:80%"></i></div><b>80</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:70%"></i></div><b>70</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:44%"></i></div><b>44</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:34%"></i></div><b>34</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Citigroup Inc., a diversified financial service holding company, provides various financial products and services to consumers, corporations, governments, and institutions. It operates through five segments: Services, Markets, Banking, U.S. Personal Banking, and Wealth.</p>
+<p class="mut">New York, NY, United States · 217,000 employees · citigroup.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="37" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$75.5B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="110" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$71.9B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="183" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$75.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="35" width="47" height="95" rx="3" fill="#58a6ff"/><text x="257" y="30" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$78.1B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="32" width="47" height="98" rx="3" fill="#58a6ff"/><text x="330" y="27" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$80.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$85.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>BAC</td><td class='v'>11.1</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>51</td><td class='v'>74</td></tr><tr><td>BNY</td><td class='v'>16.2</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>59</td><td class='v'>42</td></tr><tr class="hl"><td>C</td><td class='v'>16.7</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>52</td><td class='v'>67</td></tr><tr><td>JPM</td><td class='v'>13.3</td><td class='v'>n/a</td><td class='v'>+3%</td><td class='v'>49</td><td class='v'>49</td></tr><tr><td>WFC</td><td class='v'>11.4</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>46</td><td class='v'>66</td></tr></table>
+<p class="mut">Peers are every Banks - Diversified name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$85.2B</div><div class="mut">+5.6% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$-74.2B</div><div class="mut">Positive 2 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">7%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.52%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="C-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>16.7</td><td class='mut'>Sector peer median 13.3</td></tr>
+<tr><td>Value Score</td><td class='v'>67 of 100</td><td class='mut'>Sector-relative price: P/E 16.7 · price/book 1.0 · dividend yield 2.5%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 7%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-19%</td><td class="mut">Price vs 200-day average: -7%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 16.7x, against a peer median of 13.3x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$127</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:4.5%;background:#f85149"></div><div class="rrpct" style="left:calc(14.5% + 8px);color:#f85149">+9%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$150</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:14.3%;background:#58a6ff"></div><div class="rrpct" style="left:calc(24.3% + 8px);color:#58a6ff">+29%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$170</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:22.9%;background:#3fb950"></div><div class="rrpct" style="left:calc(32.9% + 8px);color:#3fb950">+46%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $117</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$127 (+9%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$150 (+29%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$170 (+46%)</td></tr>
+</table>
+<p class="mut">30 analysts: 7 strong buy · 18 buy · 5 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 29% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 14, 2027</b> (yfinance). Consensus expects about $2.29 of EPS on $22.9B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 9 sessions ago. RSI is 44; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>C: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $116.59, against a base target of $150 (+29%), a bear target of $127 (+9%) and a bull target of $170.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A close back above the 200-day average ($126) retires the falling-knife question entirely.</li><li>A break under the bear target ($127) with analysts cutting targets breaks the asymmetry this call rests on.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

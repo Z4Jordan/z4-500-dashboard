@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FTV pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="FTV.html">Overview</a> · <a href="FTV-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>FTV <span style="color:#8b949e;font-size:20px">Fortive</span></h1>
+<div><span class="big">$68.43</span> <span style="color:#3fb950">+0.6% today</span>
+<span class="mut">· Industrials · Scientific & Technical Instruments · Everett, WA</span></div>
+<p>Fortive Corporation designs, develops, manufactures, and markets products, software, and services in the United States, China, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$68</b> (-1%) · Bear $55 (-20%) · Bull $75 (+10%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ An excellent business: profitable, cash-generative, lightly indebted</div><div class="vwhy">▸ Nothing is broken: the trend is intact</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>56 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>48 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.4 of 5 · 3 of 22 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,245 11,241 14,237 17,242 21,231 24,224 27,229 30,225 33,232 36,226 40,232 43,230 46,222 49,222 52,224 55,222 59,217 62,219 65,227 68,225 71,240 74,224 78,237 81,227 84,229 87,224 90,232 93,221 97,224 100,229 103,251 106,234 109,231 112,233 116,231 119,247 122,250 125,248 128,250 131,241 135,235 138,178 141,178 144,178 147,173 150,161 154,192 157,219 160,210 163,211 166,196 169,201 172,196 176,207 179,202 182,196 185,181 188,187 191,193 195,199 198,199 201,199 204,205 207,215 210,221 214,216 217,230 220,235 223,240 226,220 229,230 233,223 236,226 239,224 242,229 245,230 248,230 252,239 255,242 258,225 261,219 264,217 267,211 271,210 274,185 277,177 280,195 283,181 286,182 290,185 293,182 296,174 299,169 302,169 305,170 309,168 312,168 315,159 318,161 321,162 324,181 327,188 331,178 334,172 337,175 340,170 343,175 346,176 350,176 353,185 356,189 359,191 362,189 365,197 369,188 372,188 375,187 378,176 381,180 384,187 388,195 391,191 394,177 397,173 400,164 403,166 407,167 410,151 413,178 416,180 419,178 422,176 426,165 429,172 432,169 435,162 438,175 441,174 445,161 448,164 451,172 454,168 457,161 460,152 464,143 467,153 470,166 473,167 476,157 479,155 483,172 486,173 489,154 492,161 495,169 498,172 501,176 505,172 508,155 511,149 514,138 517,183 520,193 524,186 527,184 530,173 533,165 536,170 539,161 543,161 546,162 549,163 552,160 555,162 558,172 562,184 565,189 568,184 571,178 574,174 577,183 581,176 584,179 587,181 590,190 593,210 596,212 600,202 603,208 606,212 609,219 612,232 615,230 619,225 622,213 625,224 628,226 631,227 634,226 638,218 641,214 644,223 647,216 650,219 653,223 656,229 660,219 663,202 666,203 669,198 672,212 675,213 679,205 682,203 685,197 688,205 691,199 694,199 698,202 701,194 704,191 707,177 710,175 713,170 717,162 720,137 723,120 726,126 729,110 732,110 736,95 739,124 742,125 745,108 748,101 751,100 755,100 758,99 761,103 764,118 767,111 770,124 774,137 777,121 780,121 783,117 786,117 789,111 793,102 796,99 799,98 802,94" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="226" x2="802" y2="226" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="230" fill="#f85149" font-size="13" font-weight="700">Bear $55</text><line x1="8" y1="103" x2="802" y2="103" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="107" fill="#e6edf3" font-size="13" font-weight="700">Base $68</text><line x1="8" y1="29" x2="802" y2="29" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="33" fill="#3fb950" font-size="13" font-weight="700">Bull $75</text><circle cx="802" cy="94" r="4.5" fill="#e6edf3"/><text x="796" y="82" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $68</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Fortive grew revenue +1.9% last year to $4.2B at a 64% gross margin, and turned $978M of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +14% versus its 200-day average. Analysts are lukewarm, with median target -1% away. Quality is not the question here; price is. The business grades 56 of 100 while the price, against its sector, grades 48: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The business case is not in dispute: a 64% gross margin, free cash flow positive 5 of the last 5 years, and debt of just 3.3 years of that cash flow.</li><li>The stock trades +14% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:78%"></i></div><b>78</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:18%"></i></div><b>18</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:59%"></i></div><b>59</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:61%"></i></div><b>61</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Fortive Corporation designs, develops, manufactures, and markets products, software, and services in the United States, China, and internationally. It operates through Intelligent Operating Solutions and Advanced Healthcare Solutions segments.</p>
+<p class="mut">Everett, WA, United States · 10,000 employees · fortive.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="37" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="37" width="47" height="93" rx="3" fill="#58a6ff"/><text x="110" y="32" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="183" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.8B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="60" width="47" height="70" rx="3" fill="#58a6ff"/><text x="257" y="55" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.9B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="57" width="47" height="73" rx="3" fill="#58a6ff"/><text x="330" y="52" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.1B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="56" width="47" height="74" rx="3" fill="#58a6ff"/><text x="403" y="51" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 82 Industrials names on this board: 46% in golden trends, median 3-month return +4.4%, median RSI 57.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>COHR</td><td class='v'>50.6</td><td class='v'>n/a</td><td class='v'>+23%</td><td class='v'>54</td><td class='v'>n/a</td></tr><tr class="hl"><td>FTV</td><td class='v'>32.6</td><td class='v'>64%</td><td class='v'>+2%</td><td class='v'>56</td><td class='v'>48</td></tr><tr><td>GRMN</td><td class='v'>27.9</td><td class='v'>59%</td><td class='v'>+15%</td><td class='v'>62</td><td class='v'>15</td></tr><tr><td>KEYS</td><td class='v'>40.0</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>69</td><td class='v'>44</td></tr><tr><td>TDY</td><td class='v'>30.8</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>56</td><td class='v'>58</td></tr><tr><td>TRMB</td><td class='v'>n/a</td><td class='v'>69%</td><td class='v'>-3%</td><td class='v'>47</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Scientific & Technical Instruments name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.2B</div><div class="mut">+1.9% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">64%</div><div class="mut">Operating 17%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$978M</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">8%</div><div class="mut">Debt is 3.28 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="FTV-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>32.6</td><td class='mut'>Sector peer median 32.6</td></tr>
+<tr><td>Value Score</td><td class='v'>48 of 100</td><td class='mut'>Sector-relative price: P/E 32.6 · price/sales 4.7 · FCF yield 4.7%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 3.3 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">0%</td><td class="mut">Price vs 200-day average: 14%</td></tr>
+</table>
+<p>At 32.6x trailing earnings against a peer median of 32.6x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$55</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:0.2%;width:9.8%;background:#f85149"></div><div class="rrpct" style="left:calc(0.2% - 8px);transform:translateX(-100%);color:#f85149">-20%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$68</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:9.3%;width:0.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(9.3% - 8px);transform:translateX(-100%);color:#58a6ff">-1%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$75</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:4.8%;background:#3fb950"></div><div class="rrpct" style="left:calc(14.8% + 8px);color:#3fb950">+10%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $68</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$55 (-20%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$68 (-1%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$75 (+10%)</td></tr>
+</table>
+<p class="mut">22 analysts: 3 strong buy · 4 buy · 13 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 30% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 03, 2027</b> (yfinance). Consensus expects about $0.91 of EPS on $1.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 15 sessions old. RSI is 66; volume ran 0.9x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Growth has stalled.</b> Revenue grew +1.9% last year; at this price, the story needs growth the filing does not currently show.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>FTV: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $68.43, against a base target of $68 (-1%), a bear target of $55 (-20%) and a bull target of $75.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($55), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIMS pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="HIMS.html">Overview</a> · <a href="HIMS-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>HIMS <span style="color:#8b949e;font-size:20px">Hims & Hers Health, Inc.</span></h1>
+<div><span class="big">$14.87</span> <span style="color:#f85149">-3.4% today</span>
+<span class="mut">· Health Care · Drug Manufacturers - Specialty & Generic · San Francisco, CA</span></div>
+<p>Hims & Hers Health, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$24</b> (+61%) · Bear $18 (+21%) · Bull $40 (+169%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Profitable in only 2 of the last 5 years</div><div class="vwhy">▸ Down 63% from its high and in a downtrend</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>38 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>No score</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.5 of 5 · 2 of 22 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,22 11,30 14,30 17,24 21,42 24,43 27,49 30,58 33,52 36,70 40,72 43,64 46,69 49,72 52,73 55,76 59,79 62,89 65,94 68,85 71,73 74,65 78,65 81,81 84,102 87,95 90,97 93,105 97,106 100,105 103,113 106,129 109,113 112,121 116,115 119,121 122,131 125,119 128,146 131,152 135,161 138,172 141,180 144,185 147,220 150,240 154,246 157,254 160,249 163,250 166,254 169,254 172,256 176,257 179,257 182,254 185,256 188,266 191,248 195,254 198,248 201,253 204,255 207,193 210,181 214,157 217,177 220,168 223,167 226,166 229,184 233,174 236,194 239,190 242,201 245,206 248,206 252,220 255,226 258,207 261,215 264,222 267,211 271,219 274,220 277,216 280,219 283,203 286,201 290,173 293,147 296,129 299,108 302,120 305,127 309,136 312,112 315,124 318,138 321,153 324,145 327,143 331,144 334,153 337,148 340,160 343,134 346,126 350,166 353,174 356,173 359,165 362,192 365,190 369,185 372,175 375,178 378,177 381,164 384,162 388,155 391,139 394,142 397,142 400,137 403,154 407,145 410,128 413,139 416,129 419,148 422,116 426,104 429,100 432,65 435,84 438,89 441,92 445,92 448,80 451,85 454,73 457,45 460,53 464,38 467,59 470,60 473,66 476,76 479,76 483,68 486,49 489,83 492,91 495,92 498,92 501,102 505,92 508,136 511,116 514,124 517,166 520,146 524,139 527,110 530,97 533,102 536,121 539,103 543,101 546,113 549,118 552,130 555,136 558,131 562,143 565,107 568,100 571,82 574,107 577,101 581,119 584,102 587,129 590,122 593,133 596,131 600,139 603,140 606,135 609,138 612,142 615,142 619,129 622,138 625,137 628,138 631,137 634,124 638,114 641,133 644,125 647,123 650,130 653,130 656,120 660,125 663,127 666,121 669,123 672,122 675,136 679,109 682,112 685,121 688,140 691,124 694,136 698,136 701,125 704,125 707,126 710,140 713,141 717,138 720,124 723,121 726,140 729,164 732,159 736,150 739,175 742,156 745,186 748,222 751,206 755,216 758,216 761,228 764,237 767,242 770,252 774,266 777,261 780,264 783,265 786,262 789,258 793,257 796,260 799,258 802,263" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="233" x2="802" y2="233" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="237" fill="#f85149" font-size="13" font-weight="700">Bear $18</text><line x1="8" y1="175" x2="802" y2="175" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="179" fill="#e6edf3" font-size="13" font-weight="700">Base $24</text><line x1="8" y1="22" x2="802" y2="22" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="26" fill="#3fb950" font-size="13" font-weight="700">Bull $40</text><circle cx="802" cy="263" r="4.5" fill="#e6edf3"/><text x="796" y="251" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $15</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Hims & Hers Health, Inc. grew revenue +59.0% last year to $2.3B at a 74% gross margin, and turned $57M of it into free cash flow. The stock is 63% below its 52-week high and its trend has turned down (death cross, 8 sessions old). Analysts lean mildly positive (13 of 22 are holds), with median target +61% away. Our call rests on the numbers: the long-horizon grade is 38 of 100, below the middle of this board; the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>This is not one bad quarter: net income was positive in only 2 of the last five years, so the earnings record itself is unreliable.</li><li>The price action agrees with the filing: 63% below the 52-week high with the trend turned down.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:18%"></i></div><b>18</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:42%"></i></div><b>42</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:37%"></i></div><b>37</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally. The company offers a range of curated prescription and non-prescription health and wellness products and services available to purchase on its websites and mobile application directly by customers.</p>
+<p class="mut">San Francisco, CA, United States · 2,442 employees · hims.com</p>
+<p><b>Customer concentration:</b> in fiscal 2025, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="123" width="47" height="7" rx="3" fill="#58a6ff"/><text x="37" y="118" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$149M</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="118" width="47" height="12" rx="3" fill="#58a6ff"/><text x="110" y="113" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$272M</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="107" width="47" height="23" rx="3" fill="#58a6ff"/><text x="183" y="102" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$527M</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="92" width="47" height="38" rx="3" fill="#58a6ff"/><text x="257" y="87" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$872M</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="65" width="47" height="65" rx="3" fill="#58a6ff"/><text x="330" y="60" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.5B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.3B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 55 Health Care names on this board: 91% in golden trends, median 3-month return +8.6%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>HIMS</td><td class='v'>n/a</td><td class='v'>74%</td><td class='v'>+59%</td><td class='v'>38</td><td class='v'>n/a</td></tr><tr><td>VTRS</td><td class='v'>n/a</td><td class='v'>35%</td><td class='v'>-3%</td><td class='v'>61</td><td class='v'>n/a</td></tr><tr><td>ZTS</td><td class='v'>13.7</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>37</td><td class='v'>78</td></tr></table>
+<p class="mut">Peers are every Drug Manufacturers - Specialty & Generic name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$2.3B</div><div class="mut">+59.0% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">74%</div><div class="mut">Operating 4%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$57M</div><div class="mut">Positive 3 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">24%</div><div class="mut"></div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="HIMS-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>no score</td><td class='mut'>Not enough priced inputs against its sector yet</td></tr>
+
+<tr><td>Price vs 52-week high</td><td class="v">-63%</td><td class="mut">Price vs 200-day average: -44%</td></tr>
+</table>
+<p>There is no honest P/E to quote: trailing earnings are negative. What screens as cheapness is the market pricing a recovery that the filing has not yet delivered.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$18</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:10.5%;background:#f85149"></div><div class="rrpct" style="left:calc(20.5% + 8px);color:#f85149">+21%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$24</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:30.7%;background:#58a6ff"></div><div class="rrpct" style="left:calc(40.7% + 8px);color:#58a6ff">+61%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$40</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:84.5%;background:#3fb950"></div><div class="rrpct" style="left:calc(94.5% + 8px);color:#3fb950">+169%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $15</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$18 (+21%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$24 (+61%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$40 (+169%)</td></tr>
+</table>
+<p class="mut">22 analysts: 2 strong buy · 7 buy · 13 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 84% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: March 01, 2027</b> (yfinance). Consensus expects about $0.16 of EPS on $888M of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 8 sessions ago. RSI is 30; volume ran 0.6x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 63% from its high and 46% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 96% annualized (94th percentile of this board), beta 2.4: position size matters more than usual.</li><li><b>Disagreement.</b> Analyst targets span $18 to $40: the future here is genuinely contested, not settled.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +61% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>HIMS: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $14.87, against a base target of $24 (+61%), a bear target of $18 (+21%) and a bull target of $40.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

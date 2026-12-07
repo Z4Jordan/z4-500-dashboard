@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRWD pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="CRWD.html">Overview</a> · <a href="CRWD-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>CRWD <span style="color:#8b949e;font-size:20px">CrowdStrike</span></h1>
+<div><span class="big">$267.31</span> <span style="color:#f85149">-1.6% today</span>
+<span class="mut">· Information Technology · Software - Infrastructure · Austin, TX</span></div>
+<p>CrowdStrike Holdings, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$250</b> (-6%) · Bear $174 (-35%) · Bull $320 (+20%)</p>
+</div>
+<div class="vpanel vp-sell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">SELL</div>
+<div class="vwhy">▸ Lost $0.16 a share last year</div><div class="vwhy">▸ Profitable in only 1 of the last 5 years</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>53 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>5 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 12 of 58 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,225 11,225 14,224 17,224 21,223 24,224 27,227 30,232 33,231 36,236 40,234 43,233 46,233 49,234 52,235 55,233 59,235 62,235 65,237 68,241 71,240 74,240 78,234 81,238 84,236 87,237 90,237 93,239 97,240 100,241 103,244 106,243 109,241 112,241 116,237 119,235 122,237 125,243 128,244 131,245 135,249 138,251 141,261 144,256 147,253 150,251 154,251 157,252 160,247 163,251 166,251 169,249 172,258 176,268 179,268 182,265 185,260 188,262 191,259 195,257 198,253 201,248 204,247 207,246 210,245 214,244 217,244 220,244 223,249 226,246 229,245 233,248 236,253 239,251 242,257 245,259 248,257 252,263 255,260 258,258 261,257 264,255 267,255 271,249 274,248 277,256 280,261 283,254 286,255 290,252 293,250 296,249 299,246 302,242 305,237 309,243 312,242 315,240 318,240 321,241 324,243 327,240 331,237 334,235 337,237 340,227 343,221 346,217 350,216 353,212 356,207 359,203 362,197 365,197 369,188 372,189 375,185 378,183 381,190 384,183 388,167 391,153 394,157 397,163 400,170 403,183 407,186 410,190 413,189 416,177 419,180 422,177 426,181 429,180 432,179 435,182 438,180 441,182 445,181 448,175 451,164 454,158 457,156 460,155 464,149 467,154 470,158 473,150 476,162 479,161 483,137 486,141 489,145 492,145 495,150 498,158 501,161 505,166 508,166 511,170 514,168 517,171 520,164 524,158 527,146 530,137 533,138 536,141 539,133 543,122 546,125 549,125 552,121 555,131 558,134 562,135 565,147 568,159 571,157 574,158 577,164 581,160 584,119 587,129 590,116 593,133 596,145 600,133 603,135 606,138 609,140 612,139 615,141 619,111 622,103 625,105 628,100 631,108 634,96 638,95 641,82 644,85 647,93 650,85 653,82 656,80 660,78 663,74 666,71 669,65 672,79 675,81 679,69 682,81 685,83 688,96 691,101 694,119 698,119 701,119 704,107 707,108 710,87 713,83 717,76 720,78 723,83 726,95 729,104 732,101 736,105 739,130 742,131 745,118 748,121 751,118 755,117 758,120 761,124 764,128 767,109 770,102 774,117 777,139 780,137 783,139 786,130 789,111 793,113 796,107 799,72 802,77" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="176" x2="802" y2="176" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="180" fill="#f85149" font-size="13" font-weight="700">Bear $174</text><line x1="8" y1="95" x2="802" y2="95" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="99" fill="#e6edf3" font-size="13" font-weight="700">Base $250</text><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $320</text><circle cx="802" cy="77" r="4.5" fill="#e6edf3"/><text x="796" y="65" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $267</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>CrowdStrike grew revenue +21.7% last year to $4.8B at a 75% gross margin, and turned $1.3B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +47% versus its 200-day average. Analysts lean mildly positive (11 of 58 are holds), with median target -6% away. Our call rests on the numbers: .</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The latest filed year is a loss: EPS of −$0.16, a net loss of $161M, an operating margin of -6%, return on equity of -4%. There is no trailing P/E because there are no trailing earnings.</li><li>This is not one bad quarter: net income was positive in only 1 of the last five years, so the earnings record itself is unreliable.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:52%"></i></div><b>52</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:45%"></i></div><b>45</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:79%"></i></div><b>79</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:44%"></i></div><b>44</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model.</p>
+<p class="mut">Austin, TX, United States · 12,092 employees · crowdstrike.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="111" width="47" height="19" rx="3" fill="#58a6ff"/><text x="37" y="106" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$874M</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="99" width="47" height="31" rx="3" fill="#58a6ff"/><text x="110" y="94" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="82" width="47" height="48" rx="3" fill="#58a6ff"/><text x="183" y="77" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="64" width="47" height="66" rx="3" fill="#58a6ff"/><text x="257" y="59" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.1B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="330" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.0B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.8B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>AKAM</td><td class='v'>42.3</td><td class='v'>n/a</td><td class='v'>+5%</td><td class='v'>56</td><td class='v'>66</td></tr><tr><td>CPAY</td><td class='v'>25.6</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>59</td><td class='v'>13</td></tr><tr class="hl"><td>CRWD</td><td class='v'>2673.1</td><td class='v'>75%</td><td class='v'>+22%</td><td class='v'>53</td><td class='v'>5</td></tr><tr><td>CRWV</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+168%</td><td class='v'>26</td><td class='v'>n/a</td></tr><tr><td>FFIV</td><td class='v'>31.6</td><td class='v'>82%</td><td class='v'>+11%</td><td class='v'>57</td><td class='v'>55</td></tr><tr><td>FTNT</td><td class='v'>58.1</td><td class='v'>80%</td><td class='v'>+14%</td><td class='v'>60</td><td class='v'>24</td></tr><tr><td>GDDY</td><td class='v'>13.8</td><td class='v'>n/a</td><td class='v'>+8%</td><td class='v'>41</td><td class='v'>91</td></tr><tr><td>GEN</td><td class='v'>16.3</td><td class='v'>78%</td><td class='v'>+27%</td><td class='v'>43</td><td class='v'>82</td></tr><tr><td>MDB</td><td class='v'>176.9</td><td class='v'>72%</td><td class='v'>+23%</td><td class='v'>46</td><td class='v'>35</td></tr><tr><td>MSFT</td><td class='v'>23.5</td><td class='v'>68%</td><td class='v'>+18%</td><td class='v'>63</td><td class='v'>44</td></tr><tr><td>NET</td><td class='v'>n/a</td><td class='v'>75%</td><td class='v'>+30%</td><td class='v'>50</td><td class='v'>n/a</td></tr><tr><td>NTAP</td><td class='v'>22.0</td><td class='v'>71%</td><td class='v'>+5%</td><td class='v'>59</td><td class='v'>71</td></tr><tr><td>OKTA</td><td class='v'>109.3</td><td class='v'>77%</td><td class='v'>+12%</td><td class='v'>40</td><td class='v'>27</td></tr><tr><td>ORCL</td><td class='v'>15.3</td><td class='v'>n/a</td><td class='v'>+17%</td><td class='v'>46</td><td class='v'>n/a</td></tr><tr><td>PANW</td><td class='v'>933.2</td><td class='v'>70%</td><td class='v'>+24%</td><td class='v'>51</td><td class='v'>9</td></tr><tr><td>PLTR</td><td class='v'>124.4</td><td class='v'>82%</td><td class='v'>+56%</td><td class='v'>50</td><td class='v'>8</td></tr><tr><td>SNPS</td><td class='v'>71.2</td><td class='v'>77%</td><td class='v'>+15%</td><td class='v'>49</td><td class='v'>37</td></tr><tr><td>TWLO</td><td class='v'>23.7</td><td class='v'>49%</td><td class='v'>+14%</td><td class='v'>57</td><td class='v'>n/a</td></tr><tr><td>VRSN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr><td>XYZ</td><td class='v'>104.0</td><td class='v'>43%</td><td class='v'>+0%</td><td class='v'>44</td><td class='v'>26</td></tr><tr><td>ZS</td><td class='v'>n/a</td><td class='v'>77%</td><td class='v'>+25%</td><td class='v'>31</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Software - Infrastructure name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$4.8B</div><div class="mut">+21.7% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">75%</div><div class="mut">Operating -6%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$1.3B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">-4%</div><div class="mut">Debt is 0.57 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="CRWD-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>2673.1</td><td class='mut'>Sector peer median 42.3</td></tr>
+<tr><td>Value Score</td><td class='v'>5 of 100</td><td class='mut'>Sector-relative price: P/E 2673.1 · price/sales 47.7 · FCF yield 0.5%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 0.6 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-4%</td><td class="mut">Price vs 200-day average: 47%</td></tr>
+</table>
+<p>At 2673.1x trailing earnings the stock looks cheap against its sector. The gate exists for this exact shape: cheapness that depends on earnings coming back.</p>
+<p><b>Why the price grade is low:</b> Sector-relative price: P/E 2673.1 · price/sales 47.7 · FCF yield 0.5%. Nothing here is broken; the grade is low because the price is high, which is a statement about the entry, not the company.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$174</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-7.5%;width:17.5%;background:#f85149"></div><div class="rrpct" style="left:calc(-7.5% - 8px);transform:translateX(-100%);color:#f85149">-35%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$250</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:6.8%;width:3.2%;background:#58a6ff"></div><div class="rrpct" style="left:calc(6.8% - 8px);transform:translateX(-100%);color:#58a6ff">-6%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$320</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:9.9%;background:#3fb950"></div><div class="rrpct" style="left:calc(19.9% + 8px);color:#3fb950">+20%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $267</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$174 (-35%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$250 (-6%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$320 (+20%)</td></tr>
+</table>
+<p class="mut">58 analysts: 12 strong buy · 33 buy · 11 hold · 1 sell · 1 strong sell (Finnhub, monthly). Targets span 59% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: March 02, 2027</b> (yfinance). Consensus expects about $0.36 of EPS on $1.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 134 sessions old. RSI is 63; volume ran 1.0x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Still priced for greatness on sales.</b> At 47.7x revenue, a merely good year can compress the multiple further.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>CRWD: Sell</h2>
+<p><span class="zb zb4">Sell</span> at $267.31, against a base target of $250 (-6%), a bear target of $174 (-35%) and a bull target of $320.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

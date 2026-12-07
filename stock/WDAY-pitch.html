@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WDAY pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="WDAY.html">Overview</a> · <a href="WDAY-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>WDAY <span style="color:#8b949e;font-size:20px">Workday, Inc.</span></h1>
+<div><span class="big">$173.52</span> <span style="color:#3fb950">+1.7% today</span>
+<span class="mut">· Information Technology · Software - Application · Pleasanton, CA</span></div>
+<p>Workday, Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$203</b> (+17%) · Bear $92 (-47%) · Bull $275 (+58%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ P/E 35 against peers at 28: priced for perfection</div><div class="vwhy">▸ Nothing is broken: the trend is intact</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>34 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>68 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 10 of 49 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,100 11,95 14,94 17,92 21,92 24,90 27,89 30,102 33,100 36,101 40,98 43,97 46,98 49,101 52,99 55,94 59,97 62,99 65,102 68,114 71,110 74,108 78,107 81,109 84,112 87,111 90,123 93,130 97,132 100,140 103,145 106,144 109,138 112,136 116,134 119,137 122,137 125,156 128,155 131,158 135,174 138,162 141,177 144,172 147,183 150,185 154,197 157,197 160,197 163,198 166,199 169,203 172,206 176,217 179,216 182,212 185,204 188,211 191,211 195,198 198,199 201,193 204,188 207,192 210,199 214,206 217,210 220,212 223,211 226,209 229,213 233,212 236,208 239,207 242,217 245,220 248,219 252,224 255,218 258,216 261,217 264,213 267,216 271,219 274,231 277,239 280,240 283,230 286,232 290,224 293,223 296,224 299,219 302,217 305,221 309,237 312,230 315,232 318,228 321,226 324,226 327,220 331,219 334,218 337,226 340,215 343,219 346,228 350,231 353,234 356,231 359,223 362,218 365,217 369,221 372,227 375,219 378,224 381,223 384,216 388,194 391,179 394,191 397,193 400,192 403,197 407,198 410,202 413,206 416,215 419,215 422,217 426,220 429,227 432,234 435,239 438,236 441,232 445,238 448,224 451,225 454,226 457,216 460,209 464,205 467,198 470,205 473,205 476,204 479,196 483,203 486,200 489,195 492,196 495,193 498,201 501,213 505,219 508,209 511,192 514,176 517,165 520,178 524,175 527,169 530,161 533,161 536,162 539,149 543,143 546,147 549,155 552,113 555,124 558,134 562,135 565,124 568,126 571,122 574,123 577,130 581,134 584,131 587,116 590,125 593,124 596,121 600,113 603,128 606,140 609,141 612,142 615,141 619,130 622,135 625,139 628,123 631,130 634,133 638,138 641,132 644,134 647,136 650,137 653,137 656,135 660,140 663,141 666,137 669,140 672,143 675,138 679,140 682,138 685,141 688,137 691,127 694,134 698,129 701,117 704,118 707,109 710,109 713,111 717,115 720,116 723,128 726,125 729,125 732,125 736,120 739,122 742,132 745,135 748,137 751,134 755,135 758,127 761,130 764,145 767,152 770,158 774,156 777,154 780,150 783,148 786,146 789,152 793,158 796,154 799,162 802,158" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="267" x2="802" y2="267" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="271" fill="#f85149" font-size="13" font-weight="700">Bear $92</text><line x1="8" y1="118" x2="802" y2="118" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="122" fill="#e6edf3" font-size="13" font-weight="700">Base $203</text><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $275</text><circle cx="802" cy="158" r="4.5" fill="#e6edf3"/><text x="796" y="146" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $174</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Workday, Inc. grew revenue +13.1% last year to $9.6B, and turned $2.8B of it into free cash flow. The stock is 23% below its 52-week high and its trend is intact, +10% versus its 200-day average. Analysts lean mildly positive (22 of 49 are holds), with median target +17% away. Quality is not the question here; price is. The business grades 34 of 100 while the price, against its sector, grades 68: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>At 35.0x trailing earnings against a peer median of 28.4x, the price already pays for years of flawless execution.</li><li>The stock trades +10% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:18%"></i></div><b>18</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:39%"></i></div><b>39</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:34%"></i></div><b>34</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:40%"></i></div><b>40</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Workday, Inc. provides enterprise cloud applications in the United States and internationally. The company offers a suite of financial management applications to maintain accounting information; manage financial processes, such as payables and receivables; identify real-time financial, operational, and management insights; perform financial consolidation; reduce time-to-close; promote internal control and auditability; and achieve consistency across finance operations.</p>
+<p class="mut">Pleasanton, CA, United States · 20,941 employees · workday.com</p>
+<p><b>Customer concentration:</b> in fiscal 2026, no single customer was 10% or more of revenue (annual filing, SEC EDGAR).</p></div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="83" width="47" height="47" rx="3" fill="#58a6ff"/><text x="37" y="78" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.3B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="87" y="74" width="47" height="56" rx="3" fill="#58a6ff"/><text x="110" y="69" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$5.1B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="160" y="63" width="47" height="67" rx="3" fill="#58a6ff"/><text x="183" y="58" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="233" y="51" width="47" height="79" rx="3" fill="#58a6ff"/><text x="257" y="46" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.3B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="307" y="38" width="47" height="92" rx="3" fill="#58a6ff"/><text x="330" y="33" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.4B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.6B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY26</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 89 Information Technology names on this board: 57% in golden trends, median 3-month return -10.3%, median RSI 47.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ADBE</td><td class='v'>12.2</td><td class='v'>89%</td><td class='v'>+11%</td><td class='v'>49</td><td class='v'>89</td></tr><tr><td>ADP</td><td class='v'>28.4</td><td class='v'>n/a</td><td class='v'>+7%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr><td>ADSK</td><td class='v'>27.5</td><td class='v'>91%</td><td class='v'>+18%</td><td class='v'>53</td><td class='v'>64</td></tr><tr><td>ANT</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>n/a</td></tr><tr><td>CDNS</td><td class='v'>58.2</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>55</td><td class='v'>25</td></tr><tr><td>CRM</td><td class='v'>16.4</td><td class='v'>78%</td><td class='v'>+10%</td><td class='v'>56</td><td class='v'>85</td></tr><tr><td>DDOG</td><td class='v'>259.1</td><td class='v'>80%</td><td class='v'>+28%</td><td class='v'>55</td><td class='v'>17</td></tr><tr><td>FICO</td><td class='v'>18.0</td><td class='v'>n/a</td><td class='v'>+27%</td><td class='v'>35</td><td class='v'>75</td></tr><tr><td>INTU</td><td class='v'>15.8</td><td class='v'>n/a</td><td class='v'>+14%</td><td class='v'>44</td><td class='v'>86</td></tr><tr><td>MSTR</td><td class='v'>n/a</td><td class='v'>69%</td><td class='v'>+3%</td><td class='v'>34</td><td class='v'>n/a</td></tr><tr><td>NOW</td><td class='v'>50.6</td><td class='v'>78%</td><td class='v'>+21%</td><td class='v'>50</td><td class='v'>50</td></tr><tr><td>PAYX</td><td class='v'>23.1</td><td class='v'>n/a</td><td class='v'>+16%</td><td class='v'>50</td><td class='v'>55</td></tr><tr><td>PTC</td><td class='v'>22.0</td><td class='v'>83%</td><td class='v'>-0%</td><td class='v'>47</td><td class='v'>58</td></tr><tr><td>ROP</td><td class='v'>19.4</td><td class='v'>69%</td><td class='v'>+12%</td><td class='v'>47</td><td class='v'>n/a</td></tr><tr><td>SHOP</td><td class='v'>85.9</td><td class='v'>48%</td><td class='v'>+30%</td><td class='v'>42</td><td class='v'>22</td></tr><tr><td>SNOW</td><td class='v'>n/a</td><td class='v'>67%</td><td class='v'>+29%</td><td class='v'>44</td><td class='v'>n/a</td></tr><tr><td>TYL</td><td class='v'>53.7</td><td class='v'>46%</td><td class='v'>+9%</td><td class='v'>48</td><td class='v'>48</td></tr><tr><td>UBER</td><td class='v'>37.8</td><td class='v'>n/a</td><td class='v'>+18%</td><td class='v'>38</td><td class='v'>58</td></tr><tr class="hl"><td>WDAY</td><td class='v'>35.0</td><td class='v'>n/a</td><td class='v'>+13%</td><td class='v'>34</td><td class='v'>68</td></tr></table>
+<p class="mut">Peers are every Software - Application name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$9.6B</div><div class="mut">+13.1% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.8B</div><div class="mut">Positive 4 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">9%</div><div class="mut">Debt is 1.08 years of FCF</div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+15.4%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="WDAY-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>35.0</td><td class='mut'>Sector peer median 28.4</td></tr>
+<tr><td>Value Score</td><td class='v'>68 of 100</td><td class='mut'>Sector-relative price: P/E 35.0 · price/sales 4.0 · FCF yield 7.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 4 of the last 5 years, debt 1.1 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-23%</td><td class="mut">Price vs 200-day average: 10%</td></tr>
+</table>
+<p>At 35.0x trailing earnings against a peer median of 28.4x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$92</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-13.5%;width:23.5%;background:#f85149"></div><div class="rrpct" style="left:calc(-13.5% - 8px);transform:translateX(-100%);color:#f85149">-47%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$203</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.6%;background:#58a6ff"></div><div class="rrpct" style="left:calc(18.6% + 8px);color:#58a6ff">+17%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$275</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:29.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(39.2% + 8px);color:#3fb950">+58%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $174</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$92 (-47%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$203 (+17%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$275 (+58%)</td></tr>
+</table>
+<p class="mut">49 analysts: 10 strong buy · 15 buy · 22 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 91% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 23, 2027</b> (yfinance). Consensus expects about $2.93 of EPS on $2.8B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 66 sessions old. RSI is 39; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The fall itself.</b> Down 23% from its high and 11% in three months.</li><li><b>Disagreement.</b> Analyst targets span $92 to $275: the future here is genuinely contested, not settled.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>WDAY: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $173.52, against a base target of $203 (+17%), a bear target of $92 (-47%) and a bull target of $275.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($92), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

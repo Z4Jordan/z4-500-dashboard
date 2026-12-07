@@ -1,3 +1,33 @@
+### v0.20 - Dec 6, 2026
+
+- Pitch decks are live: every graded stock (495 of 500) gains a
+  third page, linked from its Overview and Fundamentals pages.
+  The deck is an executive-summary pitch in the equity one-pager
+  style: a cover whose verdict panel states the call (Buy / Hold /
+  Sell family) in the call's own color with three plain-language
+  points that argue it, then thesis, company, industry & peers,
+  financials, valuation, scenarios drawn as risk/reward bars from
+  today's price, catalysts, risks, and a closing recommendation
+  slide with "what would change our mind" triggers.
+- The verdict rule (Scheme E, tuned with Jordan over the NVDA /
+  Ford / West Pharmaceutical finals): the Z4 Score sets the base
+  call, the Value Score upgrades or downgrades one notch, a value
+  trap caps the call at Hold, a death-cross trend gate caps it at
+  Hold, and a scenario-skew override (bear target within 10% of
+  the price, median target +40% or more, no trap) lifts the gate.
+  Board-wide on Dec 4 data: 8 Strong Buy, 92 Buy, 192 Hold,
+  171 Sell, 32 Strong Sell. The five ungraded names (fewer than
+  two Z4 pillars) get no deck, the same honest rule as the score
+  itself. Three names with no published analyst targets (ERIE,
+  FOX, L) get decks whose scenario slide says so instead of
+  inventing a range. Every call is a long-horizon judgment; the
+  model has no short-term signal, by design, and the deck footer
+  says so.
+- Nightly job: pitch deck build added after the fundamentals
+  pages (earnings dates prefetched in parallel from yfinance;
+  a build that produces under 95% of graded decks fails the run
+  loudly rather than publishing a partial set).
+
 ### v0.19 - Dec 3, 2026
 
 - Stock pages rebuilt on Jordan's approved layout (was the WST

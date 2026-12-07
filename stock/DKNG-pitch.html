@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DKNG pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="DKNG.html">Overview</a> · <a href="DKNG-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#f85149"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>DKNG <span style="color:#8b949e;font-size:20px">DraftKings Inc.</span></h1>
+<div><span class="big">$17.66</span> <span style="color:#f85149">-1.2% today</span>
+<span class="mut">· Consumer Discretionary · Gambling · Boston, MA</span></div>
+<p>DraftKings Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$24</b> (+39%) · Bear $16 (-9%) · Bull $58 (+228%)</p>
+</div>
+<div class="vpanel vp-ssell">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">STRONG SELL</div>
+<div class="vwhy">▸ Lost $0.01 a share last year</div><div class="vwhy">▸ Profitable in only 1 of the last 5 years</div><div class="vwhy">▸ It screens cheap and fails the quality gate</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>22 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>Trap flagged</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.9 of 5 · 11 of 46 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,154 11,161 14,152 17,156 21,158 24,156 27,153 30,152 33,158 36,161 40,160 43,160 46,156 49,158 52,159 55,156 59,158 62,157 65,159 68,152 71,148 74,156 78,158 81,150 84,155 87,156 90,161 93,160 97,153 100,170 103,172 106,176 109,175 112,185 116,181 119,184 122,184 125,185 128,199 131,200 135,204 138,201 141,211 144,205 147,201 150,202 154,207 157,213 160,233 163,228 166,225 169,229 172,230 176,233 179,230 182,226 185,223 188,221 191,221 195,217 198,212 201,211 204,213 207,213 210,213 214,211 217,211 220,209 223,215 226,213 229,213 233,215 236,222 239,220 242,224 245,235 248,236 252,239 255,238 258,234 261,231 264,225 267,226 271,226 274,220 277,230 280,230 283,229 286,226 290,222 293,222 296,227 299,227 302,226 305,229 309,231 312,225 315,223 318,224 321,225 324,224 327,226 331,223 334,219 337,220 340,213 343,211 346,217 350,216 353,214 356,213 359,214 362,210 365,211 369,214 372,212 375,213 378,221 381,214 384,217 388,217 391,206 394,212 397,214 400,212 403,215 407,215 410,199 413,192 416,185 419,191 422,192 426,194 429,206 432,206 435,210 438,213 441,217 445,225 448,210 451,209 454,213 457,210 460,209 464,207 467,203 470,201 473,207 476,206 479,206 483,213 486,213 489,215 492,215 495,218 498,221 501,227 505,227 508,226 511,219 514,216 517,217 520,222 524,223 527,223 530,222 533,233 536,231 539,220 543,218 546,212 549,211 552,212 555,207 558,212 562,220 565,212 568,214 571,207 574,208 577,210 581,215 584,219 587,213 590,218 593,223 596,219 600,219 603,220 606,221 609,222 612,222 615,216 619,215 622,216 625,218 628,229 631,233 634,232 638,233 641,236 644,236 647,232 650,237 653,246 656,249 660,247 663,252 666,246 669,245 672,248 675,244 679,246 682,245 685,245 688,250 691,248 694,250 698,245 701,241 704,240 707,238 710,238 713,236 717,239 720,242 723,239 726,238 729,233 732,232 736,225 739,223 742,252 745,251 748,247 751,246 755,249 758,250 761,253 764,255 767,256 770,262 774,268 777,268 780,266 783,257 786,256 789,256 793,257 796,260 799,256 802,257" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="267" x2="802" y2="267" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="271" fill="#f85149" font-size="13" font-weight="700">Bear $16</text><line x1="8" y1="217" x2="802" y2="217" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="221" fill="#e6edf3" font-size="13" font-weight="700">Base $24</text><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $58</text><circle cx="802" cy="257" r="4.5" fill="#e6edf3"/><text x="796" y="245" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $18</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>DraftKings Inc. grew revenue +27.0% last year to $6.1B, and turned $648M of it into free cash flow. The stock is 51% below its 52-week high and its trend has turned down (death cross, 274 sessions old). Analysts lean mildly positive (14 of 46 are holds), with median target +39% away. Our call rests on the numbers: the quality gate fails on the filing itself (trailing earnings are not positive, so there is no meaningful P/E); the street's median target sits above the price, so this call is deliberately against the consensus: the variant view is that the filing matters more than the story.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The latest filed year is a loss: EPS of −$0.01, a net loss of $4M, an operating margin of -0%, return on equity of 1%. There is no trailing P/E because there are no trailing earnings.</li><li>This is not one bad quarter: net income was positive in only 1 of the last five years, so the earnings record itself is unreliable.</li><li>The Value model flags it as a trap: the cheapness depends on earnings coming back, and the quality gate (positive trailing earnings, consistent cash profits, manageable debt) says the filing does not support that yet. The valuation slide shows the gate in detail.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:1%"></i></div><b>1</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:47%"></i></div><b>47</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:7%"></i></div><b>7</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>DraftKings Inc. operates as a digital sports entertainment and gaming company in the United States and internationally. The company offers online and retail sports betting, daily fantasy sports, digital lottery couriers, prediction markets, and other products, as well as retails sportsbooks. It also provides iGaming, or online casino products, which includes blackjack, roulette, baccarat and slot machines.</p>
+<p class="mut">Boston, MA, United States · 5,500 employees · draftkings.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="119" width="47" height="11" rx="3" fill="#58a6ff"/><text x="37" y="114" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$615M</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="108" width="47" height="22" rx="3" fill="#58a6ff"/><text x="110" y="103" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$1.3B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="92" width="47" height="38" rx="3" fill="#58a6ff"/><text x="183" y="87" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$2.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="67" width="47" height="63" rx="3" fill="#58a6ff"/><text x="257" y="62" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$3.7B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="330" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$4.8B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.1B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 44 Consumer Discretionary names on this board: 48% in golden trends, median 3-month return +4.8%, median RSI 52.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>DKNG</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+27%</td><td class='v'>22</td><td class='v'>n/a</td></tr></table>
+<p class="mut">Peers are every Gambling name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$6.1B</div><div class="mut">+27.0% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$648M</div><div class="mut">Positive 2 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">1%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+39.3%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="DKNG-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>trap flagged</td><td class='mut'>Sector-relative price: price/sales 1.4 · FCF yield 8.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Failed</td><td class='mut'>Quality gate failed: trailing earnings are not positive, so there is no meaningful P/E; free cash flow was positive in fewer than 3 of the last 5 years.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-51%</td><td class="mut">Price vs 200-day average: -24%</td></tr>
+</table>
+<p>There is no honest P/E to quote: trailing earnings are negative. What screens as cheapness is the market pricing a recovery that the filing has not yet delivered.</p>
+<p><b>Why the trap flag:</b> Quality gate failed: trailing earnings are not positive, so there is no meaningful P/E; free cash flow was positive in fewer than 3 of the last 5 years. The latest filed year shows EPS of −$0.01 and a net loss of $4M, while free cash flow stayed positive at $648M. The stock screens cheap on cash flow; the gate fails it on earnings, because a price built on a recovery the filing has not delivered is how value traps work.</p>
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$16</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:5.3%;width:4.7%;background:#f85149"></div><div class="rrpct" style="left:calc(5.3% - 8px);transform:translateX(-100%);color:#f85149">-9%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$24</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:19.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(29.4% + 8px);color:#58a6ff">+39%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$58</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:114.2%;background:#3fb950"></div><div class="rrpct" style="left:calc(124.2% + 8px);color:#3fb950">+228%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $18</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$16 (-9%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$24 (+39%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$58 (+228%)</td></tr>
+</table>
+<p class="mut">46 analysts: 11 strong buy · 20 buy · 14 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 163% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 11, 2027</b> (yfinance). Consensus expects about $0.39 of EPS on $2.0B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> death cross, the 50-day average crossed below the 200-day 274 sessions ago. RSI is 44; volume ran 0.5x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>The filing itself.</b> Quality gate failed: trailing earnings are not positive, so there is no meaningful P/E; free cash flow was positive in fewer than 3 of the last 5 years. A stock can screen cheap for years on numbers like these; value traps are named for exactly this shape.</li><li><b>The fall itself.</b> Down 51% from its high and 26% in three months, in a confirmed downtrend. Cheap can get cheaper for months.</li><li><b>Violence of movement.</b> Volatility is 87% annualized (91th percentile of this board), beta 0.5: position size matters more than usual.</li><li><b>Disagreement.</b> Analyst targets span $16 to $58: the future here is genuinely contested, not settled.</li><li><b>We could be wrong, against the street.</b> The median analyst target is +39% above the price. If the consensus is right about the recovery, this call is early, not just contrarian.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>DKNG: Strong Sell</h2>
+<p><span class="zb zb5">Strong Sell</span> at $17.66, against a base target of $24 (+39%), a bear target of $16 (-9%) and a bull target of $58.</p>
+<p>An exit-or-avoid call, not a short recommendation: the deck does not size short positions. Holders should weigh the tax and timing cost of an exit against the gate failure above.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>Trailing earnings back in positive territory clears the quality gate and forces a fresh look.</li><li>A Z4 Score back above 45 with the trend repaired retires this call.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

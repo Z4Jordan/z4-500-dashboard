@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIIB pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="BIIB.html">Overview</a> · <a href="BIIB-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>BIIB <span style="color:#8b949e;font-size:20px">Biogen</span></h1>
+<div><span class="big">$301.54</span> <span style="color:#f85149">-2.2% today</span>
+<span class="mut">· Health Care · Drug Manufacturers - General · Cambridge, MA</span></div>
+<p>Biogen Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$272</b> (-10%) · Bear $175 (-42%) · Bull $350 (+16%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ P/E 130 against peers at 46: priced for perfection</div><div class="vwhy">▸ Nothing is broken: the trend is intact</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>65 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>44 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>4.0 of 5 · 12 of 44 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,241 11,242 14,243 17,249 21,246 24,253 27,251 30,249 33,254 36,254 40,256 43,250 46,250 49,250 52,248 55,247 59,247 62,248 65,248 68,246 71,250 74,240 78,234 81,236 84,233 87,236 90,245 93,257 97,258 100,263 103,262 106,253 109,251 112,254 116,252 119,251 122,250 125,248 128,243 131,244 135,247 138,236 141,236 144,216 147,225 150,232 154,229 157,223 160,222 163,223 166,225 169,228 172,228 176,222 179,224 182,229 185,233 188,228 191,233 195,238 198,230 201,233 204,237 207,233 210,232 214,230 217,237 220,241 223,239 226,236 229,240 233,239 236,241 239,239 242,238 245,231 248,229 252,238 255,233 258,239 261,238 264,247 267,253 271,249 274,243 277,247 280,252 283,248 286,245 290,243 293,248 296,247 299,239 302,236 305,230 309,233 312,238 315,242 318,239 321,225 324,231 327,234 331,234 334,231 337,229 340,229 343,226 346,220 350,218 353,212 356,229 359,227 362,228 365,230 369,233 372,231 375,225 378,226 381,221 384,222 388,223 391,227 394,232 397,223 400,222 403,223 407,227 410,219 413,225 416,217 419,217 422,219 426,223 429,219 432,222 435,218 438,221 441,218 445,215 448,197 451,196 454,197 457,205 460,197 464,206 467,210 470,217 473,219 476,218 479,206 483,228 486,221 489,206 492,210 495,217 498,213 501,220 505,217 508,215 511,217 514,210 517,205 520,207 524,214 527,215 530,206 533,209 536,209 539,207 543,208 546,212 549,206 552,204 555,205 558,206 562,201 565,189 568,199 571,196 574,194 577,190 581,190 584,190 587,193 590,196 593,197 596,188 600,186 603,190 606,201 609,203 612,197 615,195 619,195 622,196 625,197 628,193 631,197 634,193 638,185 641,182 644,183 647,182 650,180 653,182 656,184 660,188 663,192 666,187 669,188 672,189 675,194 679,184 682,179 685,180 688,175 691,172 694,175 698,174 701,162 704,164 707,148 710,152 713,150 717,149 720,160 723,153 726,148 729,154 732,154 736,147 739,160 742,155 745,146 748,148 751,148 755,152 758,148 761,150 764,152 767,151 770,156 774,153 777,144 780,128 783,138 786,134 789,139 793,145 796,140 799,77 802,86" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="250" x2="802" y2="250" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="254" fill="#f85149" font-size="13" font-weight="700">Bear $175</text><line x1="8" y1="125" x2="802" y2="125" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="129" fill="#e6edf3" font-size="13" font-weight="700">Base $272</text><line x1="8" y1="23" x2="802" y2="23" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="27" fill="#3fb950" font-size="13" font-weight="700">Bull $350</text><circle cx="802" cy="86" r="4.5" fill="#e6edf3"/><text x="796" y="74" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $302</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Biogen grew revenue +2.2% last year to $9.9B, and turned $2.1B of it into free cash flow. The stock sits close to its 52-week high and its trend is intact, +43% versus its 200-day average. Analysts lean mildly positive (12 of 44 are holds), with median target -10% away. Quality is not the question here; price is. The business grades 65 of 100 while the price, against its sector, grades 44: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>At 130.0x trailing earnings against a peer median of 46.2x, the price already pays for years of flawless execution.</li><li>The stock trades +43% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:96%"></i></div><b>96</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:62%"></i></div><b>62</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Biogen Inc. discovers, develops, manufactures, and delivers therapies in the United States, Europe, Germany, Asia, and internationally.</p>
+<p class="mut">Cambridge, MA, United States · 7,500 employees · biogen.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="37" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$13.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="110" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.0B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="52" width="47" height="78" rx="3" fill="#58a6ff"/><text x="183" y="47" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$10.2B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="54" width="47" height="76" rx="3" fill="#58a6ff"/><text x="257" y="49" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="55" width="47" height="75" rx="3" fill="#58a6ff"/><text x="330" y="50" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="54" width="47" height="76" rx="3" fill="#58a6ff"/><text x="403" y="49" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.9B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 55 Health Care names on this board: 91% in golden trends, median 3-month return +8.6%, median RSI 55.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>ABBV</td><td class='v'>49.8</td><td class='v'>n/a</td><td class='v'>+9%</td><td class='v'>56</td><td class='v'>28</td></tr><tr><td>AMGN</td><td class='v'>28.1</td><td class='v'>n/a</td><td class='v'>+10%</td><td class='v'>59</td><td class='v'>44</td></tr><tr class="hl"><td>BIIB</td><td class='v'>130.0</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>65</td><td class='v'>44</td></tr><tr><td>BMY</td><td class='v'>14.3</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>59</td><td class='v'>85</td></tr><tr><td>GILD</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>+2%</td><td class='v'>67</td><td class='v'>n/a</td></tr><tr><td>JNJ</td><td class='v'>40.8</td><td class='v'>68%</td><td class='v'>+6%</td><td class='v'>66</td><td class='v'>32</td></tr><tr><td>LLY</td><td class='v'>46.2</td><td class='v'>n/a</td><td class='v'>+45%</td><td class='v'>71</td><td class='v'>n/a</td></tr><tr><td>MRK</td><td class='v'>149.0</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>66</td><td class='v'>32</td></tr><tr><td>PFE</td><td class='v'>41.2</td><td class='v'>n/a</td><td class='v'>-2%</td><td class='v'>46</td><td class='v'>59</td></tr></table>
+<p class="mut">Peers are every Drug Manufacturers - General name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$9.9B</div><div class="mut">+2.2% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.1B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">7%</div><div class="mut">Debt is 3.07 years of FCF</div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">-0.9%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="BIIB-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>130.0</td><td class='mut'>Sector peer median 46.2</td></tr>
+<tr><td>Value Score</td><td class='v'>44 of 100</td><td class='mut'>Sector-relative price: P/E 130.0 · price/sales 4.3 · FCF yield 5.4%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 5 of the last 5 years, debt 3.1 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-2%</td><td class="mut">Price vs 200-day average: 43%</td></tr>
+</table>
+<p>At 130.0x trailing earnings against a peer median of 46.2x, the price already pays for the quality the Z4 Score measures. Nothing here is mispriced enough to act on, in either direction.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$175</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-11.0%;width:21.0%;background:#f85149"></div><div class="rrpct" style="left:calc(-11.0% - 8px);transform:translateX(-100%);color:#f85149">-42%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$272</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:5.0%;width:5.0%;background:#58a6ff"></div><div class="rrpct" style="left:calc(5.0% - 8px);transform:translateX(-100%);color:#58a6ff">-10%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$350</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.0%;background:#3fb950"></div><div class="rrpct" style="left:calc(18.0% + 8px);color:#3fb950">+16%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $302</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$175 (-42%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$272 (-10%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$350 (+16%)</td></tr>
+</table>
+<p class="mut">44 analysts: 12 strong buy · 19 buy · 12 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 65% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 05, 2027</b> (yfinance). Consensus expects about $2.76 of EPS on $2.6B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 300 sessions old. RSI is 72; volume ran 1.5x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>BIIB: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $301.54, against a base target of $272 (-10%), a bear target of $175 (-42%) and a bull target of $350.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($175), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

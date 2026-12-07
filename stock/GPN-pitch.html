@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPN pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="GPN.html">Overview</a> · <a href="GPN-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#d29922"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>GPN <span style="color:#8b949e;font-size:20px">Global Payments</span></h1>
+<div><span class="big">$94.57</span> <span style="color:#f85149">-1.1% today</span>
+<span class="mut">· Financials · Specialty Business Services · Atlanta, GA</span></div>
+<p>Global Payments Inc.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$108</b> (+14%) · Bear $70 (-26%) · Bull $194 (+105%)</p>
+</div>
+<div class="vpanel vp-hold">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">HOLD</div>
+<div class="vwhy">▸ Nothing is broken: the trend is intact</div><div class="vwhy">▸ Z4 Score 46 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>46 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>51 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 10 of 43 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,236 11,238 14,240 17,240 21,235 24,232 27,232 30,232 33,233 36,231 40,231 43,234 46,233 49,235 52,233 55,235 59,235 62,237 65,240 68,244 71,241 74,241 78,240 81,238 84,236 87,236 90,240 93,240 97,245 100,247 103,251 106,248 109,243 112,244 116,244 119,247 122,250 125,251 128,251 131,250 135,259 138,252 141,252 144,249 147,251 150,248 154,250 157,256 160,257 163,254 166,233 169,235 172,231 176,236 179,238 182,239 185,239 188,242 191,239 195,240 198,240 201,239 204,242 207,245 210,247 214,248 217,253 220,256 223,257 226,249 229,254 233,257 236,256 239,251 242,252 245,252 248,253 252,261 255,260 258,258 261,262 264,264 267,263 271,267 274,263 277,261 280,262 283,257 286,256 290,253 293,252 296,249 299,248 302,250 305,250 309,257 312,258 315,257 318,257 321,252 324,250 327,249 331,250 334,254 337,254 340,253 343,255 346,256 350,256 353,259 356,258 359,258 362,256 365,257 369,252 372,249 375,247 378,247 381,247 384,246 388,243 391,243 394,246 397,257 400,257 403,260 407,264 410,265 413,267 416,262 419,257 422,258 426,256 429,260 432,259 435,262 438,264 441,258 445,256 448,253 451,251 454,248 457,244 460,237 464,239 467,239 470,247 473,245 476,242 479,240 483,242 486,238 489,233 492,238 495,230 498,234 501,236 505,238 508,233 511,227 514,220 517,219 520,222 524,227 527,223 530,219 533,220 536,220 539,223 543,223 546,223 549,218 552,207 555,210 558,215 562,215 565,212 568,211 571,209 574,208 577,209 581,210 584,211 587,212 590,214 593,216 596,210 600,212 603,211 606,217 609,221 612,218 615,218 619,215 622,217 625,222 628,224 631,224 634,224 638,225 641,226 644,224 647,222 650,225 653,228 656,231 660,233 663,237 666,230 669,231 672,232 675,229 679,230 682,230 685,230 688,232 691,226 694,227 698,225 701,225 704,227 707,223 710,229 713,230 717,231 720,227 723,223 726,202 729,197 732,200 736,204 739,206 742,201 745,201 748,194 751,196 755,219 758,212 761,216 764,224 767,223 770,227 774,212 777,213 780,207 783,204 786,202 789,206 793,209 796,205 799,205 802,207" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="253" x2="802" y2="253" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="257" fill="#f85149" font-size="13" font-weight="700">Bear $70</text><line x1="8" y1="183" x2="802" y2="183" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="187" fill="#e6edf3" font-size="13" font-weight="700">Base $108</text><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $194</text><circle cx="802" cy="207" r="4.5" fill="#e6edf3"/><text x="796" y="195" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $95</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Global Payments grew revenue -0.4% last year to $7.7B, and turned $2.0B of it into free cash flow. The stock is 7% below its 52-week high and its trend is intact, +19% versus its 200-day average. Analysts lean mildly positive (20 of 43 are holds), with median target +14% away. Quality is not the question here; price is. The business grades 46 of 100 while the price, against its sector, grades 51: most of the good news is already in the tag. Owners can hold with a clear conscience; new money waits for a better entry.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The stock trades +19% over its 200-day average in a golden trend. There is no distress here to bargain-hunt, and no discount either.</li><li>The long-horizon grade is 46 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:25%"></i></div><b>25</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:51%"></i></div><b>51</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:42%"></i></div><b>42</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:56%"></i></div><b>56</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Global Payments Inc. provides payment technology and software solutions for card, check, and digital-based payments in the Americas, Europe, and the Asia-Pacific. It offers authorization, settlement and funding, customer support, chargeback resolution, reconciliation and dispute management, terminal rental, sales and deployment, payment security, and consolidated billing and reporting services.</p>
+<p class="mut">Atlanta, GA, United States · 26,000 employees · globalpayments.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="37" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.4B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="110" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$8.5B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="47" width="47" height="83" rx="3" fill="#58a6ff"/><text x="183" y="42" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$6.8B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="40" width="47" height="90" rx="3" fill="#58a6ff"/><text x="257" y="35" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.4B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="330" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.7B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="36" width="47" height="94" rx="3" fill="#58a6ff"/><text x="403" y="31" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$7.7B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>CPRT</td><td class='v'>18.3</td><td class='v'>n/a</td><td class='v'>+0%</td><td class='v'>48</td><td class='v'>63</td></tr><tr><td>CTAS</td><td class='v'>43.9</td><td class='v'>51%</td><td class='v'>+9%</td><td class='v'>54</td><td class='v'>13</td></tr><tr class="hl"><td>GPN</td><td class='v'>n/a</td><td class='v'>n/a</td><td class='v'>-0%</td><td class='v'>46</td><td class='v'>51</td></tr></table>
+<p class="mut">Peers are every Specialty Business Services name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$7.7B</div><div class="mut">-0.4% year over year</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$2.0B</div><div class="mut">Positive 5 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">6%</div><div class="mut">Debt is 10.53 years of FCF</div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">0.95%</div><div class="mut">Payout 12% of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="GPN-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>none</td><td class='mut'>Trailing earnings are negative, so the ratio would mislead</td></tr>
+<tr><td>Value Score</td><td class='v'>51 of 100</td><td class='mut'>Sector-relative price: price/book 1.1 · dividend yield 0.9%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 6%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-7%</td><td class="mut">Price vs 200-day average: 19%</td></tr>
+</table>
+<p>There are no trailing earnings to put a P/E on, and no price signal strong enough to act on in either direction. That combination is what a Hold is for.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$70</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:-3.0%;width:13.0%;background:#f85149"></div><div class="rrpct" style="left:calc(-3.0% - 8px);transform:translateX(-100%);color:#f85149">-26%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$108</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:6.8%;background:#58a6ff"></div><div class="rrpct" style="left:calc(16.8% + 8px);color:#58a6ff">+14%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$194</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:52.6%;background:#3fb950"></div><div class="rrpct" style="left:calc(62.6% + 8px);color:#3fb950">+105%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $95</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$70 (-26%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$108 (+14%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$194 (+105%)</td></tr>
+</table>
+<p class="mut">43 analysts: 10 strong buy · 11 buy · 20 hold · 2 sell · 0 strong sell (Finnhub, monthly). Targets span 113% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 17, 2027</b> (yfinance). Consensus expects about $3.67 of EPS on $3.2B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 86 sessions old. RSI is 54; volume ran 0.3x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Disagreement.</b> Analyst targets span $70 to $194: the future here is genuinely contested, not settled.</li><li><b>Growth has stalled.</b> Revenue grew -0.4% last year; at this price, the story needs growth the filing does not currently show.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>GPN: Hold</h2>
+<p><span class="zb zb3">Hold</span> at $94.57, against a base target of $108 (+14%), a bear target of $70 (-26%) and a bull target of $194.</p>
+<p>No new position at this price. Existing holders: the business case is intact, the entry case is not.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>A move toward the bear target ($70), or a Value Score back over 40, reopens the buy conversation.</li><li>A Z4 Score sliding under 55, or the quality gate failing, turns this into a sell conversation.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

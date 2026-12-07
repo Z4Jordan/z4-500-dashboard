@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EG pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="EG.html">Overview</a> · <a href="EG-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>EG <span style="color:#8b949e;font-size:20px">Everest Group</span></h1>
+<div><span class="big">$416.28</span> <span style="color:#3fb950">+0.3% today</span>
+<span class="mut">· Financials · Insurance - Reinsurance · Hamilton</span></div>
+<p>Everest Group, Ltd., together with subsidiaries, provides reinsurance and insurance products in the United States, Europe, and internationally.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$438</b> (+5%) · Bear $378 (-9%) · Bull $530 (+27%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ Trend intact, +15% versus its 200-day average</div><div class="vwhy">▸ Z4 Score 49 of 100: the middle of this board</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>49 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>77 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.7 of 5 · 5 of 27 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,254 11,258 14,259 17,257 21,252 24,243 27,240 30,239 33,240 36,239 40,235 43,236 46,232 49,230 52,231 55,230 59,227 62,226 65,228 68,233 71,226 74,235 78,236 81,229 84,234 87,239 90,248 93,242 97,246 100,249 103,248 106,245 109,246 112,244 116,240 119,244 122,243 125,238 128,236 131,236 135,238 138,234 141,242 144,239 147,246 150,237 154,235 157,231 160,229 163,221 166,222 169,224 172,225 176,230 179,228 182,232 185,230 188,232 191,228 195,232 198,233 201,235 204,233 207,240 210,240 214,246 217,245 220,245 223,245 226,243 229,246 233,250 236,250 239,241 242,242 245,242 248,242 252,248 255,242 258,239 261,242 264,238 267,237 271,238 274,232 277,230 280,236 283,232 286,224 290,220 293,221 296,214 299,214 302,215 305,220 309,214 312,222 315,222 318,218 321,221 324,208 327,211 331,218 334,215 337,213 340,213 343,213 346,214 350,213 353,217 356,217 359,213 362,209 365,208 369,206 372,208 375,212 378,213 381,222 384,232 388,242 391,241 394,245 397,248 400,246 403,231 407,235 410,234 413,229 416,229 419,224 422,225 426,225 429,226 432,228 435,224 438,220 441,217 445,220 448,207 451,202 454,205 457,203 460,191 464,189 467,189 470,191 473,191 476,192 479,184 483,190 486,198 489,189 492,179 495,183 498,185 501,189 505,187 508,177 511,172 514,163 517,168 520,187 524,188 527,190 530,193 533,189 536,192 539,187 543,192 546,197 549,199 552,196 555,192 558,197 562,195 565,199 568,194 571,192 574,185 577,187 581,182 584,184 587,185 590,188 593,183 596,184 600,176 603,181 606,193 609,192 612,189 615,189 619,180 622,180 625,182 628,180 631,185 634,191 638,189 641,188 644,188 647,190 650,190 653,191 656,195 660,192 663,192 666,194 669,194 672,198 675,187 679,192 682,188 685,185 688,185 691,179 694,171 698,169 701,166 704,165 707,151 710,161 713,162 717,168 720,173 723,159 726,148 729,141 732,148 736,137 739,141 742,148 745,146 748,136 751,135 755,138 758,133 761,127 764,136 767,141 770,139 774,139 777,137 780,133 783,127 786,124 789,130 793,136 796,133 799,144 802,142" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="182" x2="802" y2="182" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="186" fill="#f85149" font-size="13" font-weight="700">Bear $378</text><line x1="8" y1="121" x2="802" y2="121" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="125" fill="#e6edf3" font-size="13" font-weight="700">Base $438</text><line x1="8" y1="25" x2="802" y2="25" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="29" fill="#3fb950" font-size="13" font-weight="700">Bull $530</text><circle cx="802" cy="142" r="4.5" fill="#e6edf3"/><text x="796" y="130" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $416</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Everest Group grew revenue +1.2% last year to $17.5B. The stock sits close to its 52-week high and its trend is intact, +15% versus its 200-day average. Analysts lean mildly positive (13 of 27 are holds), with median target +5% away. Quality and price agree for once: the business grades 49 of 100 and its price, against sector peers, grades 77.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>The chart is not fighting the call: the trend is golden and the price holds +15% over its 200-day average.</li><li>The long-horizon grade is 49 of 100, the middle of this board, blending the business, its price persistence, analyst agreement and steadiness.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:54%"></i></div><b>54</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:42%"></i></div><b>42</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:44%"></i></div><b>44</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:51%"></i></div><b>51</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Everest Group, Ltd., together with subsidiaries, provides reinsurance and insurance products in the United States, Europe, and internationally. It operates in two segment, Insurance and Reinsurance.</p>
+<p class="mut">Hamilton, Bermuda · 3,064 employees · everestglobal.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="73" width="47" height="57" rx="3" fill="#58a6ff"/><text x="37" y="68" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="60" width="47" height="70" rx="3" fill="#58a6ff"/><text x="110" y="55" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$11.9B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="59" width="47" height="71" rx="3" fill="#58a6ff"/><text x="183" y="54" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$12.1B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="257" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$14.6B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="28" width="47" height="102" rx="3" fill="#58a6ff"/><text x="330" y="23" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.3B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="403" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.5B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 76 Financials names on this board: 63% in golden trends, median 3-month return -1.7%, median RSI 49.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr class="hl"><td>EG</td><td class='v'>8.8</td><td class='v'>n/a</td><td class='v'>+1%</td><td class='v'>49</td><td class='v'>77</td></tr></table>
+<p class="mut">Peers are every Insurance - Reinsurance name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$17.5B</div><div class="mut">+1.2% year over year</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">10%</div><div class="mut"></div></div><div class="stat"><div class="k">Dividend yield</div><div class="n">2.14%</div><div class="mut"></div></div><div class="stat"><div class="k">Revenue growth, 3y</div><div class="n">+13.2%/yr</div><div class="mut">Compound annual rate</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="EG-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>8.8</td><td class='mut'>Sector peer median 8.8</td></tr>
+<tr><td>Value Score</td><td class='v'>77 of 100</td><td class='mut'>Sector-relative price: P/E 8.8 · price/book 1.1 · dividend yield 2.1%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: earnings positive 5 of the last 5 years, ROE 10%.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-4%</td><td class="mut">Price vs 200-day average: 15%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 8.8x, against a peer median of 8.8x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$378</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:5.4%;width:4.6%;background:#f85149"></div><div class="rrpct" style="left:calc(5.4% - 8px);transform:translateX(-100%);color:#f85149">-9%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$438</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:2.5%;background:#58a6ff"></div><div class="rrpct" style="left:calc(12.5% + 8px);color:#58a6ff">+5%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$530</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:13.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(23.7% + 8px);color:#3fb950">+27%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $416</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$378 (-9%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$438 (+5%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$530 (+27%)</td></tr>
+</table>
+<p class="mut">27 analysts: 5 strong buy · 9 buy · 13 hold · 0 sell · 0 strong sell (Finnhub, monthly). Targets span 35% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: February 03, 2027</b> (yfinance). Consensus expects about $13.94 of EPS on $3.1B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 162 sessions old. RSI is 50; volume ran 0.7x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>Growth has stalled.</b> Revenue grew +1.2% last year; at this price, the story needs growth the filing does not currently show.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>EG: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $416.28, against a base target of $438 (+5%), a bear target of $378 (-9%) and a bull target of $530.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STLD pitch deck - Z4 500</title>
+<style>
+ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
+ a { color: #58a6ff; }
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
+ .sub { color: #8b949e; margin-bottom: 14px; }
+ .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
+ .slide h2 { font-size: 16px; margin: 0 0 10px; }
+ .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+ .hero { padding: 0; overflow: hidden; }
+ .hero-top { height: 6px; }
+ .hero-flex { display: flex; flex-wrap: wrap; }
+ .hero-main { flex: 1.5; min-width: 320px; padding: 20px 22px; }
+ .vpanel { flex: 1; min-width: 250px; padding: 22px; color: #fff; }
+ .vp-sbuy { background: linear-gradient(160deg, #0f7a33, #052e13); }
+ .vp-buy { background: linear-gradient(160deg, #128040, #083d1a); }
+ .vp-hold { background: linear-gradient(160deg, #b07d10, #5f4200); }
+ .vp-sell { background: linear-gradient(160deg, #c22e22, #57120d); }
+ .vp-ssell { background: linear-gradient(160deg, #a11c12, #3d0a07); }
+ .vword { font-size: 56px; font-weight: 800; letter-spacing: 1px; line-height: 1.05; margin: 2px 0 8px; }
+ .vrow { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.28); padding: 7px 0; font-size: 14px; }
+ .vrow b { font-variant-numeric: tabular-nums; }
+ .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
+ .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ .big { font-size: 26px; font-weight: 700; }
+ .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+ .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
+ .zb3 { background: #eceff1; color: #37474f; } .zb4 { background: #fdeec9; color: #7a5200; }
+ .zb5 { background: #fbd9d9; color: #8c1d18; }
+ .hl td { background: #1c2530; font-weight: 600; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+ .stat { background: #0d1117; border: 1px solid #21262d; border-radius: 8px; padding: 10px 12px; }
+ .stat .k { color: #8b949e; font-size: 12px; } .stat .n { font-size: 18px; font-weight: 700; }
+ .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+ .pill span { width: 92px; color: #8b949e; }
+ .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
+ .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
+ .pill b { width: 28px; text-align: right; }
+ .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+ .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
+ .rrlab b { color: #e6edf3; font-size: 14px; }
+ .rrtrack { position: relative; flex: 1; height: 24px; }
+ .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
+ .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
+ .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
+ ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+</style></head><body>
+<div class="sub"><a href="../index.html">Full dashboard</a> · <a href="STLD.html">Overview</a> · <a href="STLD-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
+
+<div class="slide hero">
+<div class="hero-top" style="background:#2ea043"></div>
+<div class="hero-flex">
+<div class="hero-main">
+<div class="snum"><span class="brandmark">Z4</span> &nbsp;Z4 500 · Stock pitch · December 04, 2026</div>
+<h1>STLD <span style="color:#8b949e;font-size:20px">Steel Dynamics</span></h1>
+<div><span class="big">$232.91</span> <span style="color:#3fb950">+3.5% today</span>
+<span class="mut">· Materials · Steel · Fort Wayne, IN</span></div>
+<p>Steel Dynamics, Inc., together with its subsidiaries, operates as a steel producer and metal recycler in the United States.</p>
+<p class="mut">Base target <b style="color:#e6edf3">$273</b> (+17%) · Bear $205 (-12%) · Bull $300 (+29%)</p>
+</div>
+<div class="vpanel vp-buy">
+<div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
+<div class="vword">BUY</div>
+<div class="vwhy">▸ P/E 17 against peers at 17</div><div class="vwhy">▸ Trend intact, +2% versus its 200-day average</div>
+<div class="vrow" style="margin-top:10px"><span>Z4 Score</span><b>53 of 100</b></div>
+<div class="vrow"><span>Value Score</span><b>66 of 100</b></div>
+<div class="vrow" style="border-bottom:1px solid rgba(255,255,255,.28)"><span>Analysts</span><b>3.8 of 5 · 4 of 22 strong buys</b></div>
+</div>
+</div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,255 11,259 14,258 17,259 21,249 24,246 27,248 30,253 33,253 36,247 40,243 43,244 46,241 49,239 52,242 55,242 59,246 62,250 65,251 68,240 71,247 74,246 78,254 81,247 84,252 87,252 90,251 93,249 97,242 100,244 103,247 106,234 109,235 112,231 116,245 119,241 122,243 125,230 128,234 131,222 135,211 138,201 141,211 144,195 147,194 150,197 154,189 157,200 160,213 163,213 166,212 169,215 172,210 176,206 179,215 182,214 185,212 188,211 191,197 195,204 198,210 201,216 204,231 207,229 210,230 214,226 217,242 220,249 223,243 226,246 229,253 233,255 236,261 239,256 242,251 245,245 248,243 252,249 255,247 258,232 261,228 264,232 267,238 271,237 274,219 277,215 280,214 283,206 286,206 290,208 293,205 296,198 299,182 302,163 305,151 309,155 312,152 315,155 318,152 321,156 324,149 327,148 331,147 334,134 337,126 340,142 343,138 346,136 350,142 353,135 356,139 359,148 362,149 365,158 369,150 372,144 375,130 378,112 381,98 384,94 388,95 391,93 394,76 397,69 400,66 403,81 407,83 410,78 413,81 416,62 419,56 422,74 426,71 429,78 432,113 435,111 438,123 441,127 445,111 448,120 451,139 454,147 457,160 460,162 464,151 467,146 470,148 473,159 476,149 479,139 483,140 486,136 489,137 492,136 495,145 498,140 501,131 505,128 508,116 511,111 514,95 517,107 520,107 524,109 527,97 530,86 533,84 536,92 539,90 543,80 546,88 549,89 552,93 555,102 558,97 562,112 565,144 568,165 571,148 574,147 577,144 581,136 584,136 587,138 590,141 593,139 596,116 600,118 603,125 606,128 609,127 612,134 615,129 619,138 622,130 625,132 628,119 631,137 634,146 638,139 641,138 644,137 647,140 650,145 653,160 656,159 660,151 663,141 666,126 669,131 672,138 675,138 679,130 682,129 685,127 688,123 691,126 694,127 698,119 701,120 704,114 707,128 710,125 713,132 717,116 720,110 723,104 726,109 729,107 732,114 736,127 739,159 742,157 745,149 748,134 751,129 755,133 758,146 761,152 764,154 767,157 770,165 774,186 777,170 780,170 783,167 786,159 789,163 793,149 796,159 799,153 802,140" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="187" x2="802" y2="187" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="191" fill="#f85149" font-size="13" font-weight="700">Bear $205</text><line x1="8" y1="71" x2="802" y2="71" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="75" fill="#e6edf3" font-size="13" font-weight="700">Base $273</text><line x1="8" y1="24" x2="802" y2="24" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="28" fill="#3fb950" font-size="13" font-weight="700">Bull $300</text><circle cx="802" cy="140" r="4.5" fill="#e6edf3"/><text x="796" y="128" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $233</text></svg>
+<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+</div>
+
+<div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
+<p>Steel Dynamics grew revenue +3.6% last year to $18.2B at a 13% gross margin, and turned $502M of it into free cash flow. The stock is 17% below its 52-week high and its trend is intact, +2% versus its 200-day average. Analysts lean mildly positive (7 of 22 are holds), with median target +17% away. Quality and price agree for once: the business grades 53 of 100 and its price, against sector peers, grades 66.</p>
+<p style="margin-bottom:4px"><b>The case, in brief:</b></p>
+<ul><li>On trailing earnings the stock is cheaper than its own peer group (17.2x against a 17.5x median), unusual for the fastest grower in the set.</li><li>The chart is not fighting the call: the trend is golden and the price holds +2% over its 200-day average.</li></ul>
+<div class="pill"><span>Persistence</span><div class="pbar"><i style="width:91%"></i></div><b>91</b></div><div class="pill"><span>Agreement</span><div class="pbar"><i style="width:46%"></i></div><b>46</b></div><div class="pill"><span>Steadiness</span><div class="pbar"><i style="width:53%"></i></div><b>53</b></div><div class="pill"><span>Business</span><div class="pbar"><i style="width:37%"></i></div><b>37</b></div>
+<p class="mut">The four pillars of the Z4 Score: where this stock's long-horizon grade comes from.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 2</div><h2>The company</h2>
+<div style="display:flex;gap:18px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><p>Steel Dynamics, Inc., together with its subsidiaries, operates as a steel producer and metal recycler in the United States. It operates through four segments: Steel Operations, Metals Recycling Operations, Steel Fabrication Operations, and Aluminum Operations.</p>
+<p class="mut">Fort Wayne, IN, United States · 14,400 employees · steeldynamics.com</p>
+</div>
+<div style="flex:1;min-width:280px"><div class="mut" style="margin-bottom:4px">Revenue, last six fiscal years (SEC EDGAR)</div><svg viewBox="0 0 440 150" style="width:100%;max-width:460px;height:auto" role="img" aria-label="Annual revenue"><rect x="13" y="85" width="47" height="45" rx="3" fill="#58a6ff"/><text x="37" y="80" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$9.6B</text><text x="37" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY20</text><rect x="87" y="44" width="47" height="86" rx="3" fill="#58a6ff"/><text x="110" y="39" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$18.4B</text><text x="110" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY21</text><rect x="160" y="26" width="47" height="104" rx="3" fill="#58a6ff"/><text x="183" y="21" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$22.3B</text><text x="183" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY22</text><rect x="233" y="43" width="47" height="87" rx="3" fill="#58a6ff"/><text x="257" y="38" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$18.8B</text><text x="257" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY23</text><rect x="307" y="48" width="47" height="82" rx="3" fill="#58a6ff"/><text x="330" y="43" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$17.5B</text><text x="330" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY24</text><rect x="380" y="45" width="47" height="85" rx="3" fill="#58a6ff"/><text x="403" y="40" fill="#e6edf3" font-size="11.5" font-weight="700" text-anchor="middle">$18.2B</text><text x="403" y="145" fill="#8b949e" font-size="11" text-anchor="middle">FY25</text></svg></div>
+</div>
+</div>
+
+<div class="slide"><div class="snum">Slide 3</div><h2>Industry &amp; peers</h2>
+<p>Across the 22 Materials names on this board: 59% in golden trends, median 3-month return +3.6%, median RSI 56.</p>
+<table><tr><th>Peer</th><th class="v">P/E</th><th class="v">Gross margin</th><th class="v">Revenue growth</th><th class="v">Z4</th><th class="v">Value</th></tr><tr><td>NUE</td><td class='v'>17.5</td><td class='v'>n/a</td><td class='v'>+6%</td><td class='v'>58</td><td class='v'>n/a</td></tr><tr class="hl"><td>STLD</td><td class='v'>17.2</td><td class='v'>13%</td><td class='v'>+4%</td><td class='v'>53</td><td class='v'>66</td></tr></table>
+<p class="mut">Peers are every Steel name in the Z4 500. *TSM's P/E is not shown where it appears: its filed EPS is in Taiwan dollars against a US-dollar price.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 4</div><h2>Financials (latest fiscal year)</h2>
+<div class="grid"><div class="stat"><div class="k">Revenue</div><div class="n">$18.2B</div><div class="mut">+3.6% year over year</div></div><div class="stat"><div class="k">Gross margin</div><div class="n">13%</div><div class="mut">Operating 8%</div></div><div class="stat"><div class="k">Free cash flow</div><div class="n">$502M</div><div class="mut">Positive 4 of the last 5 years</div></div><div class="stat"><div class="k">Return on equity</div><div class="n">13%</div><div class="mut">Debt is 8.40 years of FCF</div></div></div>
+<p class="mut">Highlights only. The full statements live on the <a href="STLD-fundamentals.html">fundamentals page</a>. Fundamentals: SEC EDGAR.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 5</div><h2>Valuation</h2>
+<table>
+<tr><td>Trailing P/E</td><td class='v'>17.2</td><td class='mut'>Sector peer median 17.5</td></tr>
+<tr><td>Value Score</td><td class='v'>66 of 100</td><td class='mut'>Sector-relative price: P/E 17.2 · price/sales 1.5 · FCF yield 3.3%</td></tr>
+<tr><td>Quality gate</td><td class='v'>Passed</td><td class='mut'>Quality gate passed: free cash flow positive 4 of the last 5 years, debt 8.4 years of FCF.</td></tr>
+<tr><td>Price vs 52-week high</td><td class="v">-17%</td><td class="mut">Price vs 200-day average: 2%</td></tr>
+</table>
+<p>On trailing earnings the stock trades at 17.2x, against a peer median of 17.5x. The valuation case is in the scenario slide: the range of analyst outcomes is lopsided from here.</p>
+
+</div>
+
+
+<div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
+<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
+<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$205</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:4.1%;width:5.9%;background:#f85149"></div><div class="rrpct" style="left:calc(4.1% - 8px);transform:translateX(-100%);color:#f85149">-12%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$273</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:8.6%;background:#58a6ff"></div><div class="rrpct" style="left:calc(18.6% + 8px);color:#58a6ff">+17%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$300</b></div><div class="rrtrack"><div class="rrzero" style="left:10.0%"></div><div class="rrbar" style="left:10.0%;width:14.4%;background:#3fb950"></div><div class="rrpct" style="left:calc(24.4% + 8px);color:#3fb950">+29%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:10.0%;transform:translateX(-50%);color:#e6edf3">Today $233</div></div></div></div>
+<table>
+<tr><td>Bear case (lowest target)</td><td class="v">$205 (-12%)</td></tr>
+<tr><td>Base case (median target)</td><td class="v">$273 (+17%)</td></tr>
+<tr><td>Bull case (highest target)</td><td class="v">$300 (+29%)</td></tr>
+</table>
+<p class="mut">22 analysts: 4 strong buy · 10 buy · 7 hold · 1 sell · 0 strong sell (Finnhub, monthly). Targets span 35% of their own mean. Targets: yfinance.</p>
+</div>
+
+<div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>
+<ul>
+<li><b>Next earnings: January 25, 2027</b> (yfinance). Consensus expects about $5.93 of EPS on $6.4B of revenue: the next real information event for this stock.</li>
+<li><b>Trend state:</b> golden, the 50-day average sits above the 200-day in a configuration 375 sessions old. RSI is 54; volume ran 0.8x its recent average.</li>
+<li><b>What this deck cannot see:</b> product launches, contract announcements and other news catalysts are not in the current data. Earnings and price events only, for now.</li>
+</ul>
+</div>
+
+<div class="slide"><div class="snum">Slide 8</div><h2>Risks</h2>
+<ul><li><b>No single dominant risk in the data.</b> The exposures here are the ordinary ones for its sector; the full filing detail is on the fundamentals page.</li></ul>
+</div>
+
+<div class="slide"><div class="snum">The recommendation</div><h2>STLD: Buy</h2>
+<p><span class="zb zb2">Buy</span> at $232.91, against a base target of $273 (+17%), a bear target of $205 (-12%) and a bull target of $300.</p>
+<p>A long-horizon call: the course framing is an outright share position or one-year LEAPS at today's price, sized so a bear-case outcome is survivable. Not a short-term trade signal.</p>
+<p style="margin-bottom:4px"><b>What would change our mind:</b></p>
+<ul><li>The call weakens if the trend breaks: a death cross with the price 15%+ under its 200-day average moves this to Hold, whatever the targets say.</li></ul>
+</div>
+
+<footer>Every number is drawn from the same stored data as the rest of the site: prices Alpaca (SIP), ratings Finnhub, targets and earnings calendar yfinance, fundamentals and customer data SEC EDGAR. The call is a mechanical opinion of the Z4 model (quality x price, a trend gate, and the scenario range), shown with its inputs on every slide. Every call this model makes is a long-horizon judgment, 12 months or more; it has no short-term signal, by design. For information and education only. Not investment advice.</footer>
+</body></html>
