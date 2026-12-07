@@ -1,3 +1,8 @@
+## v0.22 — Dec 6, 2026: two-night confirmation for the Call
+- **Published vs raw verdicts**: verdict_snapshots keeps the model's raw call every night; a new table (verdict_published) holds the call the site shows. A new call publishes only when the same verdict repeats on the next nightly run (the confirmation rule proposed by the v0.21 stability study and adopted by Jordan the same evening). One-night blips and alternating edge-sitters never reach the site; a genuine move publishes one night late.
+- Decks, the dashboard Call column and the Answers cards all read the published call; each deck's stance record is computed on the published series and now says so ("A new call publishes only after it repeats on the next nightly run, so one loud day cannot flip a call"). Glossary's "The Call" term updated to match.
+- First publication (tonight) equals the raw call for all 495 names, so nothing visibly changed; the rule starts differentiating from the next nightly run.
+
 ## v0.21 — Dec 6, 2026: the Call goes board-wide, stance records, headlines
 - **Call column on the dashboard**: every graded stock's pitch-deck verdict (Strong Buy / Buy / Hold / Sell / Strong Sell) as a color chip after the Value column, sorted by call strength. Ungraded names show "no call".
 - **Two new Answers cards**: "What is the model buying?" and "What is it selling?", each row linking to the stock's pitch.
