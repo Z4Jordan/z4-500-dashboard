@@ -5,8 +5,15 @@
 <style>
  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
  a { color: #58a6ff; }
- h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
  .sub { color: #8b949e; margin-bottom: 14px; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
  .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
  .slide h2 { font-size: 16px; margin: 0 0 10px; }
  .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
@@ -25,12 +32,8 @@
  .vrow b { font-variant-numeric: tabular-nums; }
  .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
  .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
- table { border-collapse: collapse; width: 100%; font-size: 14px; }
- .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
- td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
- tr:first-child td, tr:first-child th { border-top: none; }
+ td, th { text-align: left; }
  td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
- .mut { color: #8b949e; font-size: 12.5px; }
  .big { font-size: 26px; font-weight: 700; }
  .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
  .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
@@ -45,16 +48,13 @@
  .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
  .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
  .pill b { width: 28px; text-align: right; }
- .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
- .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
- .rrlab b { color: #e6edf3; font-size: 14px; }
- .rrtrack { position: relative; flex: 1; height: 24px; }
- .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
- .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
- .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .tstrip { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+ .tcell { flex: 1; min-width: 140px; background: #0d1117; border: 1px solid #30363d; border-left: 3px solid #30363d; border-radius: 8px; padding: 9px 12px; }
+ .tlab { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; }
+ .tprice { font-size: 20px; font-weight: 800; margin: 1px 0; font-variant-numeric: tabular-nums; }
+ .tpct { color: #8b949e; font-size: 12px; }
  .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
  ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
- footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
 </style></head><body>
 <div class="sub"><a href="../index.html">Full dashboard</a> · <a href="ERIE.html">Overview</a> · <a href="ERIE-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
 
@@ -79,8 +79,9 @@
 <div style="margin-top:9px;font-size:12px;opacity:.85">This call since Dec 04 · tracking began Dec 04</div>
 </div>
 </div>
-<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,29 11,37 14,76 17,84 21,90 24,80 27,59 30,60 33,59 36,56 40,55 43,68 46,62 49,68 52,68 55,72 59,59 62,58 65,61 68,83 71,73 74,60 78,69 81,61 84,73 87,68 90,70 93,64 97,66 100,66 103,57 106,74 109,61 112,84 116,73 119,93 122,90 125,69 128,66 131,69 135,72 138,58 141,60 144,55 147,100 150,77 154,73 157,67 160,76 163,64 166,80 169,87 172,91 176,114 179,131 182,99 185,102 188,100 191,107 195,93 198,93 201,99 204,124 207,134 210,163 214,166 217,166 220,156 223,155 226,156 229,164 233,171 236,172 239,159 242,172 245,183 248,165 252,171 255,153 258,145 261,156 264,150 267,138 271,148 274,136 277,127 280,135 283,117 286,146 290,158 293,166 296,158 299,136 302,135 305,145 309,147 312,186 315,192 318,195 321,220 324,222 327,232 331,243 334,216 337,236 340,228 343,230 346,227 350,223 353,238 356,236 359,237 362,216 365,212 369,214 372,208 375,209 378,212 381,218 384,224 388,237 391,240 394,251 397,251 400,221 403,202 407,210 410,198 413,190 416,205 419,203 422,209 426,205 429,215 432,217 435,240 438,217 441,196 445,195 448,173 451,176 454,170 457,147 460,122 464,127 467,125 470,138 473,147 476,137 479,148 483,170 486,241 489,201 492,198 495,204 498,227 501,239 505,230 508,207 511,196 514,160 517,145 520,182 524,161 527,174 530,155 533,139 536,131 539,135 543,135 546,125 549,121 552,127 555,126 558,147 562,124 565,98 568,110 571,104 574,94 577,121 581,123 584,118 587,115 590,127 593,126 596,120 600,120 603,134 606,158 609,157 612,165 615,154 619,131 622,140 625,152 628,155 631,169 634,176 638,180 641,202 644,219 647,209 650,212 653,210 656,219 660,211 663,214 666,209 669,205 672,218 675,196 679,208 682,200 685,185 688,187 691,166 694,153 698,157 701,147 704,152 707,120 710,128 713,134 717,145 720,146 723,135 726,108 729,77 732,87 736,61 739,47 742,79 745,85 748,81 751,81 755,87 758,75 761,72 764,79 767,71 770,89 774,80 777,90 780,71 783,62 786,60 789,68 793,80 796,67 799,74 802,67" fill="none" stroke="#58a6ff" stroke-width="2"/><circle cx="802" cy="67" r="4.5" fill="#e6edf3"/><text x="796" y="55" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $278</text></svg>
-<p class="mut" style="margin:4px 0 0">One year of price. No analyst targets exist for this name, so no scenario lines are drawn.</p></div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="One-year price chart"><polyline points="8,24 12,32 15,74 19,83 22,89 26,79 29,57 33,57 37,56 40,53 44,52 47,66 51,60 54,66 58,65 62,70 65,56 69,55 72,58 76,82 79,71 83,57 87,67 90,58 94,71 97,66 101,68 104,62 108,64 112,63 115,54 119,72 122,58 126,83 129,71 133,92 137,89 140,66 144,64 147,67 151,70 154,55 158,57 161,52 165,100 169,76 172,71 176,64 179,74 183,62 186,79 190,86 194,91 197,115 201,133 204,99 208,102 211,100 215,107 219,93 222,93 226,99 229,126 233,137 236,168 240,171 244,170 247,160 251,159 254,160 258,168 261,176 265,177 269,163 272,177 276,189 279,170 283,176 286,157 290,148 294,160 297,153 301,140 304,152 308,139 311,129 315,138 319,118 322,150 326,163 329,171 333,162 336,138 340,138 344,148 347,151 351,192 354,198 358,202 361,229 365,231 369,242 372,253 376,225 379,246 383,237 386,239 390,236 394,232 397,248 401,246 404,247 408,224 411,220 415,223 419,216 422,217 426,220 429,226 433,233 436,247 440,251 444,262 447,262 451,230 454,209 458,218 461,205 465,196 468,212 472,210 476,217 479,213 483,224 486,225 490,251 493,225 497,203 501,202 504,178 508,181 511,175 515,150 518,123 522,129 526,127 529,141 533,150 536,139 540,152 543,175 547,251 551,209 554,205 558,211 561,236 565,250 568,240 572,215 576,203 579,165 583,148 586,188 590,166 593,180 597,159 601,142 604,133 608,137 611,138 615,126 618,122 622,128 626,128 629,150 633,125 636,97 640,110 643,104 647,94 651,123 654,125 658,119 661,116 665,129 668,128 672,122 676,122 679,137 683,162 686,161 690,170 693,158 697,134 701,143 704,156 708,159 711,174 715,182 718,186 722,209 726,228 729,217 733,220 736,218 740,227 743,219 747,222 751,217 754,212 758,227 761,203 765,215 768,207 772,192 775,194 779,170 783,157 786,161 790,151 793,156 797,121 800,130 804,136 808,148 811,149 815,138 818,109 822,75 825,86 829,59 833,43 836,77 840,84 843,80 847,80 850,86 854,73 858,70 861,78 865,69 868,88 872,79 875,89 879,69 883,59 886,57 890,66 893,79 897,64 900,72 904,65" fill="none" stroke="#58a6ff" stroke-width="2"/><circle cx="904" cy="65" r="4.5" fill="#e6edf3"/><text x="898" y="53" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $278</text></svg>
+
+<p class="mut" style="margin:8px 0 0">One year of price. No analyst targets exist for this name.</p></div>
 </div>
 
 <div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
@@ -124,7 +125,8 @@
 
 
 <div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
-<p>No analyst price targets are published for this name, so there is no bear / base / bull range to draw. The call on the cover rests on the quality and price grades alone, which is also why it carries no scenario asymmetry argument either way.</p>
+<p>No analyst price targets are published for this name, so there is no bear / base / bull range to draw. The field below shows only where the stock itself traded over the last year. The call on the cover rests on the quality and price grades alone, which is also why it carries no scenario asymmetry argument either way.</p>
+<div style="margin:14px 0 8px"><svg viewBox="0 0 920 100" style="width:100%;height:auto" role="img" aria-label="Football field: trading range and analyst targets"><defs><linearGradient id="tgrad" x1="0" x2="1"><stop offset="0" stop-color="#f85149"/><stop offset=".5" stop-color="#d29922"/><stop offset="1" stop-color="#3fb950"/></linearGradient></defs><line x1="725" y1="20" x2="725" y2="92" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="5 4"/><text x="725" y="14" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="middle">Today $278</text><text x="8" y="36" fill="#8b949e" font-size="11.5" letter-spacing="1.2">52-WEEK TRADING RANGE</text><rect x="56" y="46" width="807" height="17" rx="4" fill="#21262d" stroke="#8b949e"/><text x="50" y="58" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="end">$205</text><text x="870" y="58" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="start">$293</text></svg></div>
 </div>
 
 <div class="slide"><div class="snum">Slide 7</div><h2>Catalysts &amp; events</h2>

@@ -5,8 +5,15 @@
 <style>
  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 24px auto; max-width: 980px; padding: 0 16px; background: #0d1117; color: #e6edf3; }
  a { color: #58a6ff; }
- h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
  .sub { color: #8b949e; margin-bottom: 14px; }
+ .mut { color: #8b949e; font-size: 12.5px; }
+ table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { padding: 6px 8px; border-top: 1px solid #21262d; }
+ tr:first-child td, tr:first-child th { border-top: none; }
+ .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+ footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
+
+ h1 { font-size: 40px; margin: 0 0 2px; letter-spacing: .5px; }
  .slide { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; line-height: 1.55; }
  .slide h2 { font-size: 16px; margin: 0 0 10px; }
  .snum { color: #58a6ff; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
@@ -25,12 +32,8 @@
  .vrow b { font-variant-numeric: tabular-nums; }
  .vwhy { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.28); font-size: 14.5px; line-height: 1.4; }
  .vstrip { margin-top: 12px; font-size: 12px; opacity: .85; letter-spacing: .3px; }
- table { border-collapse: collapse; width: 100%; font-size: 14px; }
- .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
- td, th { padding: 6px 8px; border-top: 1px solid #21262d; text-align: left; }
- tr:first-child td, tr:first-child th { border-top: none; }
+ td, th { text-align: left; }
  td.v, th.v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
- .mut { color: #8b949e; font-size: 12.5px; }
  .big { font-size: 26px; font-weight: 700; }
  .zb { padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 13px; white-space: nowrap; }
  .zb1 { background: #0d5c26; color: #fff; } .zb2 { background: #cdeeda; color: #0d5c26; }
@@ -45,16 +48,13 @@
  .pbar { flex: 1; background: #21262d; border-radius: 4px; height: 9px; }
  .pbar i { display: block; height: 9px; border-radius: 4px; background: #58a6ff; }
  .pill b { width: 28px; text-align: right; }
- .rr { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
- .rrlab { width: 92px; font-size: 12.5px; color: #8b949e; line-height: 1.3; flex-shrink: 0; }
- .rrlab b { color: #e6edf3; font-size: 14px; }
- .rrtrack { position: relative; flex: 1; height: 24px; }
- .rrzero { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #8b949e; }
- .rrbar { position: absolute; top: 3px; height: 18px; border-radius: 4px; }
- .rrpct { position: absolute; top: 2px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+ .tstrip { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+ .tcell { flex: 1; min-width: 140px; background: #0d1117; border: 1px solid #30363d; border-left: 3px solid #30363d; border-radius: 8px; padding: 9px 12px; }
+ .tlab { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; }
+ .tprice { font-size: 20px; font-weight: 800; margin: 1px 0; font-variant-numeric: tabular-nums; }
+ .tpct { color: #8b949e; font-size: 12px; }
  .brandmark { display: inline-block; background: #0d1117; border: 1px solid #30363d; color: #58a6ff; font-weight: 800; border-radius: 6px; padding: 1px 7px; font-size: 12.5px; letter-spacing: 1px; }
  ul { margin: 6px 0 6px 18px; padding: 0; } li { margin-bottom: 5px; }
- footer { color: #8b949e; font-size: 12.5px; margin-top: 22px; line-height: 1.55; }
 </style></head><body>
 <div class="sub"><a href="../index.html">Full dashboard</a> · <a href="COHR.html">Overview</a> · <a href="COHR-fundamentals.html">Fundamentals</a> · <b>Pitch deck</b></div>
 
@@ -67,7 +67,7 @@
 <div><span class="big">$244.30</span> <span style="color:#f85149">-9.5% today</span>
 <span class="mut">· Information Technology · Scientific & Technical Instruments · Saxonburg, PA</span></div>
 <p>Coherent Corp.</p>
-<p class="mut">Base target <b style="color:#e6edf3">$350</b> (+43%) · Bear $228 (-7%) · Bull $525 (+115%)</p>
+
 </div>
 <div class="vpanel vp-hold">
 <div style="letter-spacing:2px;font-size:11px;opacity:.85">THE CALL</div>
@@ -79,8 +79,9 @@
 <div style="margin-top:9px;font-size:12px;opacity:.85">This call since Dec 04 · tracking began Dec 04</div>
 </div>
 </div>
-<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="Price chart with scenario targets"><polyline points="8,262 11,259 14,256 17,251 21,248 24,247 27,261 30,261 33,264 36,267 40,263 43,256 46,253 49,252 52,252 55,252 59,254 62,255 65,257 68,250 71,256 74,250 78,252 81,265 84,262 87,257 90,253 93,257 97,249 100,253 103,251 106,245 109,244 112,248 116,248 119,237 122,232 125,235 128,238 131,231 135,226 138,239 141,240 144,227 147,217 150,227 154,230 157,235 160,234 163,233 166,230 169,224 172,213 176,212 179,208 182,199 185,212 188,206 191,178 195,190 198,195 201,209 204,222 207,210 210,204 214,211 217,218 220,217 223,214 226,215 229,207 233,194 236,209 239,208 242,196 245,196 248,216 252,216 255,233 258,220 261,213 264,206 267,209 271,208 274,190 277,188 280,172 283,172 286,168 290,171 293,158 296,146 299,144 302,147 305,142 309,151 312,152 315,162 318,174 321,174 324,163 327,157 331,156 334,152 337,146 340,164 343,153 346,122 350,126 353,105 356,104 359,120 362,134 365,140 369,137 372,123 375,123 378,121 381,122 384,124 388,135 391,134 394,89 397,96 400,93 403,124 407,106 410,138 413,139 416,133 419,118 422,98 426,120 429,122 432,115 435,90 438,121 441,113 445,103 448,121 451,114 454,112 457,130 460,154 464,152 467,167 470,165 473,158 476,160 479,172 483,170 486,178 489,193 492,193 495,187 498,165 501,169 505,168 508,189 511,197 514,216 517,231 520,212 524,203 527,185 530,161 533,158 536,153 539,122 543,160 546,157 549,139 552,158 555,159 558,142 562,173 565,186 568,184 571,184 574,194 577,185 581,181 584,180 587,191 590,192 593,196 596,199 600,202 603,190 606,176 609,175 612,182 615,173 619,200 622,197 625,184 628,180 631,165 634,162 638,170 641,177 644,184 647,180 650,189 653,182 656,186 660,164 663,151 666,154 669,151 672,153 675,175 679,168 682,185 685,184 688,202 691,211 694,224 698,224 701,224 704,220 707,241 710,240 713,231 717,222 720,219 723,221 726,239 729,246 732,241 736,250 739,267 742,251 745,229 748,236 751,222 755,224 758,234 761,244 764,239 767,237 770,236 774,255 777,235 780,249 783,249 786,230 789,217 793,201 796,204 799,198 802,216" fill="none" stroke="#58a6ff" stroke-width="2"/><line x1="8" y1="21" x2="802" y2="21" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="25" fill="#3fb950" font-size="13" font-weight="700">Bull $525</text><line x1="8" y1="142" x2="802" y2="142" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="146" fill="#e6edf3" font-size="13" font-weight="700">Base $350</text><line x1="8" y1="227" x2="802" y2="227" stroke="#f85149" stroke-width="1.4" stroke-dasharray="6 4"/><text x="810" y="231" fill="#f85149" font-size="13" font-weight="700">Bear $228</text><circle cx="802" cy="216" r="4.5" fill="#e6edf3"/><text x="796" y="204" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $244</text></svg>
-<p class="mut" style="margin:4px 0 0">One year of price, with the analysts' bear, base and bull targets drawn on the same chart (slide 6).</p></div>
+<div style="padding:0 22px 18px"><svg viewBox="0 0 920 280" style="width:100%;height:auto" role="img" aria-label="One-year price chart"><polyline points="8,255 12,251 15,247 19,241 22,237 26,236 29,254 33,254 37,257 40,262 44,257 47,248 51,243 54,242 58,242 62,242 65,245 69,247 72,249 76,240 79,247 83,240 87,242 90,259 94,255 97,248 101,244 104,249 108,238 112,243 115,240 119,233 122,232 126,237 129,236 133,221 137,215 140,220 144,223 147,214 151,207 154,224 158,226 161,209 165,195 169,208 172,212 176,219 179,218 183,216 186,212 190,204 194,190 197,189 201,183 204,171 208,188 211,180 215,142 219,159 222,165 226,184 229,201 233,186 236,178 240,187 244,196 247,195 251,190 254,192 258,181 261,164 265,185 269,183 272,167 276,167 279,194 283,194 286,216 290,199 294,190 297,180 301,185 304,183 308,158 311,156 315,134 319,134 322,129 326,134 329,115 333,100 336,97 340,101 344,95 347,106 351,108 354,121 358,138 361,137 365,123 369,114 372,114 376,108 379,100 383,124 386,109 390,67 394,73 397,45 401,44 404,65 408,83 411,92 415,87 419,69 422,69 426,66 429,67 433,70 436,84 440,83 444,24 447,32 451,28 454,70 458,47 461,89 465,91 468,82 472,62 476,36 479,65 483,68 486,58 490,25 493,66 497,56 501,42 504,67 508,57 511,54 515,78 518,110 522,108 526,128 529,126 533,116 536,119 540,135 543,131 547,142 551,163 554,162 558,155 561,125 565,130 568,129 572,158 576,168 579,194 583,214 586,189 590,176 593,152 597,119 601,115 604,110 608,68 611,118 615,115 618,90 622,116 626,117 629,94 633,135 636,153 640,151 643,151 647,164 651,152 654,147 658,146 661,161 665,162 668,167 672,171 676,175 679,158 683,140 686,138 690,148 693,136 697,173 701,168 704,151 708,145 711,125 715,121 718,132 722,141 726,150 729,145 733,158 736,149 740,153 743,124 747,107 751,110 754,106 758,109 761,139 765,130 768,153 772,151 775,176 779,187 783,204 786,205 790,205 793,199 797,227 800,226 804,214 808,201 811,198 815,200 818,225 822,234 825,227 829,239 833,262 836,241 840,211 843,221 847,202 850,205 854,217 858,231 861,224 865,222 868,220 872,246 875,220 879,238 883,238 886,212 890,195 893,173 897,178 900,169 904,193" fill="none" stroke="#58a6ff" stroke-width="2"/><circle cx="904" cy="193" r="4.5" fill="#e6edf3"/><text x="898" y="181" fill="#e6edf3" font-size="13" font-weight="700" text-anchor="end">Today $244</text></svg>
+<div class="tstrip"><div class="tcell" style="border-left-color:#f85149"><div class="tlab" style="color:#f85149">Bear target</div><div class="tprice">$228</div><div class="tpct">-7% vs today</div></div><div class="tcell" style="border-left-color:#58a6ff"><div class="tlab" style="color:#58a6ff">Base target</div><div class="tprice">$350</div><div class="tpct">+43% vs today</div></div><div class="tcell" style="border-left-color:#3fb950"><div class="tlab" style="color:#3fb950">Bull target</div><div class="tprice">$525</div><div class="tpct">+115% vs today</div></div></div>
+<p class="mut" style="margin:8px 0 0">One year of price. The analyst targets are the strip below, and drawn to scale against the year's trading range on slide 6.</p></div>
 </div>
 
 <div class="slide"><div class="snum">Slide 1</div><h2>The thesis</h2>
@@ -124,8 +125,8 @@
 
 
 <div class="slide"><div class="snum">Slide 6</div><h2>Scenarios (analyst price targets)</h2>
-<p class="mut">Every bar starts at today's price, the grey line. Red runs left: the downside to the bear target. Blue and green run right: the upside to the base and bull targets.</p>
-<div style="margin:14px 0 8px"><div class="rr"><div class="rrlab">Bear<br><b>$228</b></div><div class="rrtrack"><div class="rrzero" style="left:16.5%"></div><div class="rrbar" style="left:12.3%;width:4.2%;background:#f85149"></div><div class="rrpct" style="left:calc(12.3% + 8px);color:#ffffff">-7%</div></div></div><div class="rr"><div class="rrlab">Base<br><b>$350</b></div><div class="rrtrack"><div class="rrzero" style="left:16.5%"></div><div class="rrbar" style="left:16.5%;width:27.4%;background:#58a6ff"></div><div class="rrpct" style="left:calc(43.9% + 8px);color:#58a6ff">+43%</div></div></div><div class="rr"><div class="rrlab">Bull<br><b>$525</b></div><div class="rrtrack"><div class="rrzero" style="left:16.5%"></div><div class="rrbar" style="left:16.5%;width:72.7%;background:#3fb950"></div><div class="rrpct" style="left:calc(89.2% - 8px);transform:translateX(-100%);color:#ffffff">+115%</div></div></div><div class="rr"><div class="rrlab"></div><div class="rrtrack"><div class="rrpct" style="left:16.5%;transform:translateX(-50%);color:#e6edf3">Today $244</div></div></div></div>
+<p class="mut">Two ranges on one axis, drawn the way a banker's football field draws them. The grey bar is where the stock actually traded over the last year. The colored bar is the full spread of analyst targets, lowest to highest, with the white tick at the median, the base case. The dashed line is today's price: where it cuts the colored bar is the whole scenario story in one look.</p>
+<div style="margin:14px 0 8px"><svg viewBox="0 0 920 156" style="width:100%;height:auto" role="img" aria-label="Football field: trading range and analyst targets"><defs><linearGradient id="tgrad" x1="0" x2="1"><stop offset="0" stop-color="#f85149"/><stop offset=".5" stop-color="#d29922"/><stop offset="1" stop-color="#3fb950"/></linearGradient></defs><line x1="226" y1="20" x2="226" y2="148" stroke="#e6edf3" stroke-width="1.4" stroke-dasharray="5 4"/><text x="226" y="14" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="middle">Today $244</text><text x="8" y="36" fill="#8b949e" font-size="11.5" letter-spacing="1.2">52-WEEK TRADING RANGE</text><rect x="56" y="46" width="584" height="17" rx="4" fill="#21262d" stroke="#8b949e"/><text x="50" y="58" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="end">$170</text><text x="647" y="58" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="start">$427</text><text x="8" y="92" fill="#8b949e" font-size="11.5" letter-spacing="1.2">ANALYST PRICE TARGETS</text><rect x="189" y="102" width="675" height="17" rx="4" fill="url(#tgrad)" opacity="0.9"/><line x1="466" y1="98" x2="466" y2="123" stroke="#ffffff" stroke-width="2.5"/><text x="466" y="94" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">Base $350</text><text x="183" y="114" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="end">$228</text><text x="870" y="114" fill="#e6edf3" font-size="12.5" font-weight="700" text-anchor="start">$525</text></svg></div>
 <table>
 <tr><td>Bear case (lowest target)</td><td class="v">$228 (-7%)</td></tr>
 <tr><td>Base case (median target)</td><td class="v">$350 (+43%)</td></tr>
