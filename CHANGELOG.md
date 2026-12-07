@@ -1,3 +1,12 @@
+## v0.21 — Dec 6, 2026: the Call goes board-wide, stance records, headlines
+- **Call column on the dashboard**: every graded stock's pitch-deck verdict (Strong Buy / Buy / Hold / Sell / Strong Sell) as a color chip after the Value column, sorted by call strength. Ungraded names show "no call".
+- **Two new Answers cards**: "What is the model buying?" and "What is it selling?", each row linking to the stock's pitch.
+- **Stance record**: the verdict rule now lives in one shared module (src/calc/verdict.py) and every nightly run snapshots each name's verdict (verdict_snapshots). Each deck's panel shows how long the current call has stood ("This call since ... · was ... before that"), and the closing slide carries the full record with the reason for the last change. Tracking began Dec 6, 2026; nothing is backfilled or claimed before that date.
+- **Recent headlines** on every deck's Catalysts slide (yfinance, top 4 of the last 3 weeks, publisher + date), labeled as the press's words; headlines never feed the verdict. Pulled nightly for all 500.
+- **Stability study** (docs/verdict-stability.md): a 60-session point-in-time replay found half the board would never have changed call, 13 two-notch one-day jumps, and exactly one buy-to-sell family crossing; churn concentrates in edge-sitting names. A two-night confirmation rule is proposed (would have cut published changes ~60%); awaiting Jordan's decision.
+- Glossary: "The Call" term added (36 terms).
+- Nightly chain: verdict snapshots + news pull added after the Z4 step.
+
 ### v0.20 - Dec 6, 2026
 
 - Pitch decks are live: every graded stock (495 of 500) gains a
