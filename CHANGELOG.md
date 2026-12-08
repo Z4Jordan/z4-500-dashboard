@@ -1,3 +1,10 @@
+## v0.27 — Dec 7, 2026: the litigation overlay (built; final tier-2 scope awaiting Jordan's judgment)
+- **A new overlay on the Call, Jordan's design**: when a company's own filings flag hard litigation signals, the call is cut two notches (Strong Buy to Hold, Hold to Strong Sell); watch-level language (tier 1) shows on the deck but never moves a call; unflagged names are untouched. Detection reads filings only, never headlines (the decks' "headlines never move the call" line stays true), and the flag lifts on its own when a later clean filing supersedes it. Merger talk cannot trigger it by construction: the detector reads legal proceedings, contingencies, controls sections and NT notices, none of which carry deal speculation.
+- **Signals (tier 2)**: an NT 10-K/10-Q late-filing notice within 150 days; a material weakness disclosed as current in the controls section; a securities class action filed, per the legal proceedings; a government investigation disclosed as fact; or a loss contingency with a quantified reasonably-possible range whose top end reaches 1% of revenue. Tier 1: possible-material-adverse-effect proceedings language and unquantified reasonably-possible losses.
+- **Detector discipline (three false-positive waves audited before anything published)**: the phrase "material weakness" appears in nearly every 10-K as a definition and as years of remediated history, so the rule requires the controls section plus live-tense markers ("identified", "not yet remediated", a "not effective" conclusion) and rejects definitions, hypotheticals, negations, previously/remediated history and old fiscal years. Proceedings signals read only the legal proceedings item and the contingencies footnote, never Item 1A risk factors. First naive run flagged ~half the board; the audited rule flags 12 names at tier 2 and 73 at tier 1 (watch only).
+- **Effect on the current board (raw calls; nothing has published, the two-night rule applies)**: 11 of 495 published calls would change. NVDA Strong Buy to Hold (NT 10-Q filed Dec 4 plus material weaknesses identified in the notice, exactly the case the overlay was designed for); CPRT Buy to Sell (DOJ money-laundering investigation disclosed as ongoing); INTC Sell to Strong Sell (securities class action filed); the remaining eight all ride the quantified-range signal (GDDY, HBAN, HPE, NXPI, PNC, RSG, SWK, UNP) and several are ordinary-course contingencies (environmental remediation, railroad injury claims, tax audits, bank litigation ranges), which is why the range signal's place in tier 2 is the open question for Jordan. Known recall gap: SMCI's and AXON's live material weaknesses sit outside the slicer's controls section and are currently missed; precision was chosen over recall for a two-notch cut.
+- **Wiring**: litigation_flags (migration 020, monthly refresh in the nightly beside profiles/concentration); src/calc/verdict.py gains litigated() and final_call(), a "cut two notches by the litigation overlay" driver, and the snapshot writer uses the final call; decks gain the flow-strip overlay step, the panel driver line, and a risks bullet printing the filing's own words; glossary's "The Call" term documents the overlay.
+
 ## v0.25 — Dec 7, 2026: the presentation redesign (targets off the price chart, football field, shared chart module, nightly graphics QA)
 - **The cover chart shows price history only.** Analyst targets no longer share an axis with backward price data, the design flaw behind the week's run of graphics bugs (clamped lines, the "(off scale)" labels Jordan called broken-looking, and APH's Base printing above its Bull). Targets now appear as a **tear-sheet strip** under the chart: Bear / Base / Bull as ordered numbers with % vs today, which cannot collide, invert, or fall off a scale.
 - **Slide 6 is a football field**: the 52-week trading range and the analyst target range (low to high, white tick at the median) as bars on one axis fitted to the widest row, today's price as a dashed line through both. The scenario table and ratings mix stay below it. No-target names show the trading range alone with the honest explanation.
@@ -281,3 +288,48 @@ The public page is https://z4jordan.github.io/z4-500-dashboard/
   weekly analyst refresh, dashboard regeneration.
 - Dashboard: one self-contained HTML file, sortable, searchable,
   filterable, no external assets.
+
+## v0.26 - Dec 7, 2026 - The outside-review build
+An external review of the APH deck (Claude, via Jordan) landed five
+factual claims and a stack of design notes; every factual claim was
+checked against our own data first. Four held, one did not (the
+$10.6B quarterly revenue consensus is real: APH's filed quarters run
+$7.6B/$8.8B/$10.2B through 2026, so the consensus sits on the
+trajectory). Built, all on the pitch decks:
+- Headline filter: a stored headline that names a different board
+  company and never names this one is dropped at build time
+  (APH's deck led with a Celestica story; it now leads with
+  Amphenol stories and backfills from 8 stored rows).
+- The valuation peer median now EXCLUDES the stock itself and is a
+  true median (APH 26.7 -> 26.0), relabeled "Industry peer median".
+- Hero chart proves the thesis now: 50-day and 200-day average
+  lines drawn over the year (history pull extended to 460 sessions
+  so both are defined), price axis ticks with gridlines, date
+  labels, legend, and a halo behind the Today label.
+- Football field: the target bar's gradient is anchored at today's
+  price (red only below it, green only above; APH's bear target is
+  above the price, so its bar carries no red at all), plus axis
+  tick labels and gridlines. Both big SVGs sit in scroll wrappers
+  with a 640px minimum width so phones stay legible.
+- Risks gain a data rule: P/E at least 25x and at least 1.25x the
+  industry peer median fires "The multiple itself" (104 decks);
+  the no-risk fallback now says what was checked. (First calibration
+  at 1.4x missed APH itself, the case that motivated the rule.)
+- Slide 1: a "How this call was made" flow strip (Z4 band -> Value
+  adjustment -> trend gate -> the call, with the floor and skew
+  outcomes spelled out), one-line pillar definitions, and a white
+  board-median tick on every pillar bar. The verdict panel gains a
+  "Call path" line with the model's own driver phrase.
+- Peer table: cells shaded against the peer median (green the
+  better side), with a direction note for the Value Score.
+- Valuation slide: when a name is both the priciest of its scored
+  peers and at a 25%+ P/E premium, the deck says so itself
+  ("The expensive seat in its peer group", 39 decks), answering the
+  review's sharpest point: APH's Value 53 is the lowest of its
+  peers while the thesis called quality and price agreed.
+- Jargon: "Targets span X% of their own mean" is now "the highest
+  target is N% above the lowest".
+Not built (held from the same discussion): the forward target
+"cone" on the hero chart (Jordan's Dec 7 decision stands), pillar
+weights (the recipe never ships), and the computed P/E-reversion
+downside scenario (a separate decision).
