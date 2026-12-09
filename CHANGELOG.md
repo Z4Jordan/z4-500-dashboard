@@ -1,3 +1,13 @@
+## v0.28.2 — Dec 8, 2026: the stance line moves to the top right
+
+- The panel's change/updated line moved from the bottom of the
+  verdict panel to its top right corner, beside THE CALL, in
+  Jordan's phrasing: "Changed from Strong Buy on Dec 08" over
+  "Last updated Dec 08, 2026 at 9:04 PM PT" (unchanged calls
+  read "No change since Dec 04"). The bottom of the panel now
+  ends cleanly on the Analysts row; the footer keeps its own
+  last-updated stamp.
+
 ## v0.28.1 — Dec 8, 2026: the stance line, restated
 
 - Jordan's wording fix: the panel's stance line no longer says
