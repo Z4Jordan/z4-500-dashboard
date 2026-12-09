@@ -1,3 +1,26 @@
+## v0.29 — Dec 8, 2026: the panel is an executive summary again
+
+- Jordan's correction to v0.28: the deciding-reason row was a
+  paragraph wearing a row's clothes. The panel is an executive
+  summary: the verdict, ONE short flag row in the score rows'
+  own format, and the three score rows. Everything else moved
+  below.
+- The flag row, only when something beyond the grade decided
+  or haunts the call: Litigation in a few exact words (NVDA:
+  "Material weaknesses in financial reporting · Late 10-Q
+  filing"; CPRT: "DOJ money-laundering investigation"; INTC:
+  "Securities class action filed"), Value trap / Trend gate /
+  Target skew / Skew floor with their key figures, Value move
+  ("Cut one notch"), or, for grade-driven sells, the lead red
+  flag (Ford: "Earnings · Lost $2.06 a share last year").
+  A clean Buy like APH carries no flag row at all: the scores
+  are the why.
+- The full explanation now lives on slide 1 as "The deciding
+  factor" dive: the two-notch mechanics, the filing's own
+  words quoted in full, and what lifts the flag. The panel's
+  why-point rows are gone (their long versions remain in
+  "The case, in brief" on slide 1).
+
 ## v0.28.2 — Dec 8, 2026: the stance line moves to the top right
 
 - The panel's change/updated line moved from the bottom of the
