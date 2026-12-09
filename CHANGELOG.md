@@ -1,3 +1,14 @@
+## v0.28.1 — Dec 8, 2026: the stance line, restated
+
+- Jordan's wording fix: the panel's stance line no longer says
+  "This call since Dec 08 · was Strong Buy before that". It now
+  reads "Changed Dec 08 · from Strong Buy · Last updated
+  Dec 08, 2026 at 9:04 PM PT" (or "No change since Dec 04 ·
+  Last updated ..." when the call has never moved). The build
+  stamp is one Pacific-time timestamp per run, and the deck
+  footer carries it too, so every page states plainly when it
+  was last updated.
+
 ## v0.28 — Dec 8, 2026: the panel argues the call, in rows
 
 - Jordan's direction: every line in the verdict panel should
