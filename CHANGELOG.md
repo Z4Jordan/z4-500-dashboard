@@ -1,3 +1,33 @@
+## v0.28 — Dec 8, 2026: the panel argues the call, in rows
+
+- Jordan's direction: every line in the verdict panel should
+  look like the Z4 / Value score rows (one row system, nothing
+  in fine print), every point specific to the stock and to the
+  reason for the call, and the deciding reason (for NVDA, the
+  litigation) promoted from the smallest text on the panel to
+  its first row.
+- The panel now opens, under the verdict word, with a DECIDING
+  row generated from the actual step of the rule that produced
+  the call: Litigation (cut two notches, quoting the filing's
+  own material-weakness sentence), Value trap (with the gate
+  note), Trend gate, Target skew, Skew floor, Value lift / cut
+  (with the score), or The grade (score + band range). The old
+  12px "Call path:" line is gone; its content is the row.
+- The three why points follow in the same row system, each with
+  a category label (The setup, Growth, Cash flow, The business,
+  Earnings, Value trap, Trend, ...) and the stock-specific
+  point. Points that merely restate the deciding row are
+  dropped (the skew point under a skew decider, the Value point
+  under a Value decider).
+- When the published call is one night behind the computed one,
+  the deciding row is rebuilt from the snapshot that published
+  it and date-stamped ("When this call published on Dec 04:
+  Z4 75 of 100 sat in the Strong Buy band..."), so the row
+  never argues with today's score rows beside it.
+- Evidence selection for litigation now prefers the
+  material-weakness passage over the late-filing label, in the
+  panel row and the risks bullet alike.
+
 ## v0.27.1 — Dec 7, 2026 (evening): range signal demoted; IP price repair
 
 - Jordan's call on the detector's weak joint: the quantified
