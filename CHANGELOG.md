@@ -1,3 +1,23 @@
+## v0.30 — Dec 8, 2026: two story rows on every panel
+
+- Jordan's MU critique: a clean Buy showed only scores, which
+  say "trust the model" without telling the story. Two rows
+  now sit under the flag row on every panel, same labels, same
+  spots, pure facts (no indicators, no headline-guessing):
+  "Latest quarter" (freshest filed revenue vs a year ago) and
+  "Price lately" (distance from the 52-week high and the
+  12-month change). Side by side they let the reader judge
+  whether a drop looks overblown or earned: MU reads revenue
+  +379% on a year ago against down 45% from its high; Ford
+  reads revenue -2% against down 31%, and the Sell explains
+  itself.
+- Coverage: Price lately 495/495; Latest quarter 481/495 (the
+  14 gaps are foreign semiannual filers and a few bank rows
+  whose year-ago quarter carries no revenue figure; the row is
+  omitted rather than fudged). One build failure on the first
+  pass (BNY, a NULL year-ago revenue) was fixed with a NULL
+  guard and the full board rebuilt clean.
+
 ## v0.29 — Dec 8, 2026: the panel is an executive summary again
 
 - Jordan's correction to v0.28: the deciding-reason row was a
