@@ -1,3 +1,23 @@
+## v0.31 — Dec 10, 2026: the risk / reward cone, scenarios to slide 3
+
+- Jordan brought a Jefferies initiation report on SpaceX and
+  picked its Long View risk/reward exhibit as the one to steal:
+  a year of price, then a fan from today's price to the bear /
+  base / bull cases twelve months out, with an upside:downside
+  ratio in the headline. Built as risk_reward_cone() on the
+  scenarios slide of every deck with analyst targets (492 of
+  495; ERIE, L and FOX have no targets and keep the honest
+  no-target slide). The fan is drawn from the street's lowest /
+  median / highest targets and labeled as the street's numbers,
+  not the model's forecast; three case boxes sit under the
+  chart (price, % from today, what the number is). The football
+  field stays below it on the same slide.
+- At Jordan's direction the scenarios slide swapped places
+  with Industry & peers: scenarios are now Slide 3, peers
+  Slide 6. Cross-references updated to match (the cover chart
+  caption's football-field pointer and the premium paragraph's
+  "peers on slide 3" now point at the new numbers).
+
 ## v0.30 — Dec 8, 2026: two story rows on every panel
 
 - Jordan's MU critique: a clean Buy showed only scores, which
